@@ -301,5 +301,5 @@ export const agregarEquiposApi = {
 }
 
 export const terminalApi = {
-  config: () => api.get<{ requiereClave: boolean; gatewaySalto: string | null }>('/terminal/config').then((res) => res.data),
+  config: () => api.get<{ requiereClave: boolean; gatewaySalto: string | null; vrfSwitches?: string }>('/terminal/config').then((res) => res.data),
 }

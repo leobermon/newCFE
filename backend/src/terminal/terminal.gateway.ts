@@ -59,6 +59,16 @@ export function esLoopbackRdo(host: string): boolean {
   return !!m && Number(m[1]) <= 255 && Number(m[2]) <= 255;
 }
 
+/**
+ * Comando que se escribe en el gateway para brincar al equipo. Los switches solo tienen la loopback 1
+ * (28.1.x), que vive en el VRF de gestión: desde un router hay que decirle "ssh -vrf <vrf>" o no la
+ * encuentra. Los routers (28.0.x, loopback 0) están en la tabla global y van sin VRF.
+ */
+export function comandoSalto(usuario: string, destino: string, vrf: string): string {
+  const conVrf = destino.startsWith('28.1.') && vrf ? `-vrf ${vrf} ` : '';
+  return `ssh ${conVrf}-l ${usuario} ${destino}`;
+}
+
 /** Solo se permiten direcciones IPv4 de redes privadas (y loopback): la terminal no sirve para salir a Internet. */
 export function esIpPermitida(host: string): boolean {
   const m = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/.exec(host);
@@ -308,8 +318,15 @@ export class TerminalGateway {
     return host && usuario ? { host, puerto, usuario, contrasena } : null;
   }
 
+  /** VRF de gestión de los switches (loopback 1). Se puede cambiar con TERMINAL_SALTO_VRF en backend/.env. */
+  get vrfSwitches(): string {
+    const vrf = (this.config.get<string>('TERMINAL_SALTO_VRF') ?? '300').trim();
+    // Va dentro del comando: solo letras, números, guion y guion bajo.
+    return /^[\w-]{1,32}$/.test(vrf) ? vrf : '300';
+  }
+
   /**
-   * Ya dentro del gateway, escribe solo "ssh -l usuario 28.0.x.x" y la contraseña, como se haría a mano.
+   * Ya dentro del gateway, escribe solo "ssh -l usuario 28.0.x.x" (o "ssh -vrf 300 -l usuario 28.1.x.x" para switches) y la contraseña, como se haría a mano.
    * Devuelve una función que recibe lo que va mostrando la consola. Si el salto falla (no responde,
    * contraseña mala, vuelve el prompt del gateway) se avisa y se cierra; al salir del equipo con
    * "exit" también se cierra la ventana.
@@ -343,7 +360,7 @@ export class TerminalGateway {
       if (paso === 'prompt' && PROMPT.test(limpio)) {
         paso = 'password';
         reciente = '';
-        canal.write(`ssh -l ${usuario} ${destino}\r`);
+        canal.write(`${comandoSalto(usuario, destino, this.vrfSwitches)}\r`);
       } else if (paso === 'password') {
         if (/password:\s*$/i.test(limpio)) {
           paso = 'dentro';

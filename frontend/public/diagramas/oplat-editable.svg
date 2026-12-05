@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 1600 1020" width="1600px" height="1020px">
+  <title>Diagrama de conexiones OPLAT</title>
+  <defs>
+    <filter id="sombra" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1B2638" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" style="fill:#DCE3EC"/>
+    </pattern>
+  </defs>
+
+  <g id="capa-fondo" inkscape:groupmode="layer" inkscape:label="Fondo">
+    <rect width="1600" height="1020" style="fill:#ffffff"/>
+    <rect x="60" y="150" width="1480" height="765" rx="12" style="fill:#F6F8FB"/>
+    <rect x="60" y="150" width="1480" height="765" rx="12" style="fill:url(#puntos);stroke:#D5DCE5;stroke-width:1"/>
+  </g>
+
+  <g id="capa-encabezado" inkscape:groupmode="layer" inkscape:label="Encabezado">
+    <rect x="0" y="0" width="1600" height="8" style="fill:#0F6B3C"/>
+    <rect x="60" y="48" width="6" height="64" rx="3" style="fill:#1E8C52"/>
+    <text x="84" y="84" style="font-family:'Segoe UI', Arial, sans-serif;font-size:34px;font-weight:700;fill:#1B2638">DIAGRAMA DE CONEXIONES OPLAT</text>
+    <text x="86" y="110" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#5B6779">Onda portadora por líneas de alta tensión · enlaces entre subestaciones</text>
+    <text x="1540" y="76" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;font-weight:700;fill:#5B6779;letter-spacing:1.5px;text-anchor:end">RESUMEN</text>
+    <text x="1540" y="102" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#1B2638;text-anchor:end"><tspan style="font-weight:700">12</tspan> subestaciones · <tspan style="font-weight:700">14</tspan> enlaces</text>
+  </g>
+
+  <g id="capa-enlaces" inkscape:groupmode="layer" inkscape:label="Enlaces">
+    <path id="enlace-VAD-93050-BLM" d="M 520,255 L 960,255" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-VAD" inkscape:connection-end="#circulo-BLM"><title>VAD-93050-BLM</title></path>
+    <path id="enlace-VAD-93070-NIZ" d="M 520,255 L 810,445" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-VAD" inkscape:connection-end="#circulo-NIZ"><title>VAD-93070-NIZ</title></path>
+    <path id="enlace-NIZ-93060-BLM" d="M 810,445 L 960,255" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-BLM"><title>NIZ-93060-BLM</title></path>
+    <path id="enlace-CEX-73C80-TIN" d="M 220,445 L 520,445" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CEX" inkscape:connection-end="#circulo-TIN"><title>CEX-73C80-TIN</title></path>
+    <path id="enlace-TIN-73480-NIZ" d="M 520,445 L 810,445" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-TIN" inkscape:connection-end="#circulo-NIZ"><title>TIN-73480-NIZ</title></path>
+    <path id="enlace-NIZ-93040-RMY" d="M 817,445 L 817,635" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"><title>NIZ-93040-RMY</title></path>
+    <path id="enlace-NIZ-93170-RMY" d="M 803,445 L 803,635" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"><title>NIZ-93170-RMY</title></path>
+    <path id="enlace-DZT-A3R10-LEO" d="M 220,635 L 520,635" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-DZT" inkscape:connection-end="#circulo-LEO"><title>DZT-A3R10-LEO</title></path>
+    <path id="enlace-LEO-A3Q60-RMY" d="M 520,635 L 810,635" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-LEO" inkscape:connection-end="#circulo-RMY"><title>LEO-A3Q60-RMY</title></path>
+    <path id="enlace-DZT-A3R20-KNT" d="M 220,635 L 520,825" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-DZT" inkscape:connection-end="#circulo-KNT"><title>DZT-A3R20-KNT</title></path>
+    <path id="enlace-KNT-A3Q70-RMY" d="M 520,825 L 810,635" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-KNT" inkscape:connection-end="#circulo-RMY"><title>KNT-A3Q70-RMY</title></path>
+    <path id="enlace-RMY-93190-PCN" d="M 810,635 L 810,825" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-RMY" inkscape:connection-end="#circulo-PCN"><title>RMY-93190-PCN</title></path>
+    <path id="enlace-PCN-73790-CHY" d="M 810,825 L 1100,825" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-PCN" inkscape:connection-end="#circulo-CHY"><title>PCN-73790-CHY</title></path>
+    <path id="enlace-CHY-73840-TUM" d="M 1100,825 L 1380,825" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CHY" inkscape:connection-end="#circulo-TUM"><title>CHY-73840-TUM</title></path>
+  </g>
+
+  <g id="capa-identificadores" inkscape:groupmode="layer" inkscape:label="Identificadores">
+      <g id="etiqueta-VAD-93050-BLM">
+        <rect x="684" y="244" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="740" y="259.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">VAD-93050-BLM</text>
+      </g>
+      <g id="etiqueta-VAD-93070-NIZ">
+        <rect x="609" y="339" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="665" y="354.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">VAD-93070-NIZ</text>
+      </g>
+      <g id="etiqueta-NIZ-93060-BLM">
+        <rect x="829" y="339" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="885" y="354.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">NIZ-93060-BLM</text>
+      </g>
+      <g id="etiqueta-CEX-73C80-TIN">
+        <rect x="314" y="434" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="370" y="449.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">CEX-73C80-TIN</text>
+      </g>
+      <g id="etiqueta-TIN-73480-NIZ">
+        <rect x="609" y="434" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="665" y="449.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">TIN-73480-NIZ</text>
+      </g>
+      <g id="etiqueta-NIZ-93040-RMY">
+        <rect x="688" y="529" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="744" y="544.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">NIZ-93040-RMY</text>
+      </g>
+      <g id="etiqueta-NIZ-93170-RMY">
+        <rect x="820" y="529" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="876" y="544.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">NIZ-93170-RMY</text>
+      </g>
+      <g id="etiqueta-DZT-A3R10-LEO">
+        <rect x="314" y="624" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="370" y="639.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">DZT-A3R10-LEO</text>
+      </g>
+      <g id="etiqueta-LEO-A3Q60-RMY">
+        <rect x="609" y="624" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="665" y="639.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">LEO-A3Q60-RMY</text>
+      </g>
+      <g id="etiqueta-DZT-A3R20-KNT">
+        <rect x="314" y="719" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="370" y="734.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">DZT-A3R20-KNT</text>
+      </g>
+      <g id="etiqueta-KNT-A3Q70-RMY">
+        <rect x="609" y="719" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="665" y="734.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">KNT-A3Q70-RMY</text>
+      </g>
+      <g id="etiqueta-RMY-93190-PCN">
+        <rect x="754" y="719" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="810" y="734.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">RMY-93190-PCN</text>
+      </g>
+      <g id="etiqueta-PCN-73790-CHY">
+        <rect x="899" y="814" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="955" y="829.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">PCN-73790-CHY</text>
+      </g>
+      <g id="etiqueta-CHY-73840-TUM">
+        <rect x="1184" y="814" width="112" height="22" rx="11" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="1240" y="829.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">CHY-73840-TUM</text>
+      </g>
+  </g>
+
+  <g id="capa-nodos" inkscape:groupmode="layer" inkscape:label="Subestaciones">
+    <g id="nodo-VAD" inkscape:label="VAD">
+      <title>VAD</title>
+      <circle cx="520" cy="255" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-VAD" cx="520" cy="255" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 255)">
+      <g id="icono-VAD" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-VAD" x="520" y="304" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">VAD</text>
+    </g>
+    <g id="nodo-BLM" inkscape:label="BLM">
+      <title>BLM</title>
+      <circle cx="960" cy="255" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-BLM" cx="960" cy="255" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(960 255)">
+      <g id="icono-BLM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-BLM" x="999" y="261" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">BLM</text>
+    </g>
+    <g id="nodo-CEX" inkscape:label="CEX">
+      <title>CEX</title>
+      <circle cx="220" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CEX" cx="220" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(220 445)">
+      <g id="icono-CEX" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-CEX" x="220" y="494" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">CEX</text>
+    </g>
+    <g id="nodo-TIN" inkscape:label="TIN">
+      <title>TIN</title>
+      <circle cx="520" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-TIN" cx="520" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 445)">
+      <g id="icono-TIN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-TIN" x="520" y="494" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">TIN</text>
+    </g>
+    <g id="nodo-NIZ" inkscape:label="NIZ">
+      <title>NIZ</title>
+      <circle cx="810" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-NIZ" cx="810" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(810 445)">
+      <g id="icono-NIZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-NIZ" x="849" y="451" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">NIZ</text>
+    </g>
+    <g id="nodo-DZT" inkscape:label="DZT">
+      <title>DZT</title>
+      <circle cx="220" cy="635" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-DZT" cx="220" cy="635" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(220 635)">
+      <g id="icono-DZT" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-DZT" x="220" y="684" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">DZT</text>
+    </g>
+    <g id="nodo-LEO" inkscape:label="LEO">
+      <title>LEO</title>
+      <circle cx="520" cy="635" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-LEO" cx="520" cy="635" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 635)">
+      <g id="icono-LEO" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-LEO" x="520" y="684" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">LEO</text>
+    </g>
+    <g id="nodo-RMY" inkscape:label="RMY">
+      <title>RMY</title>
+      <circle cx="810" cy="635" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-RMY" cx="810" cy="635" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(810 635)">
+      <g id="icono-RMY" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-RMY" x="849" y="641" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">RMY</text>
+    </g>
+    <g id="nodo-KNT" inkscape:label="KNT">
+      <title>KNT</title>
+      <circle cx="520" cy="825" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-KNT" cx="520" cy="825" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 825)">
+      <g id="icono-KNT" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-KNT" x="520" y="874" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">KNT</text>
+    </g>
+    <g id="nodo-PCN" inkscape:label="PCN">
+      <title>PCN</title>
+      <circle cx="810" cy="825" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-PCN" cx="810" cy="825" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(810 825)">
+      <g id="icono-PCN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-PCN" x="810" y="874" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">PCN</text>
+    </g>
+    <g id="nodo-CHY" inkscape:label="CHY">
+      <title>CHY</title>
+      <circle cx="1100" cy="825" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CHY" cx="1100" cy="825" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1100 825)">
+      <g id="icono-CHY" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-CHY" x="1100" y="874" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">CHY</text>
+    </g>
+    <g id="nodo-TUM" inkscape:label="TUM">
+      <title>TUM</title>
+      <circle cx="1380" cy="825" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-TUM" cx="1380" cy="825" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1380 825)">
+      <g id="icono-TUM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="nombre-TUM" x="1380" y="874" style="font-family:'Segoe UI', Arial, sans-serif;font-size:17px;font-weight:700;fill:#1B2638;letter-spacing:0.4px;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">TUM</text>
+    </g>
+  </g>
+
+  <g id="capa-simbologia" inkscape:groupmode="layer" inkscape:label="Simbología" transform="translate(60 965)">
+    <rect x="0" y="-34" width="1480" height="68" rx="10" style="fill:#ffffff;stroke:#D5DCE5;stroke-width:1"/>
+    <text x="24" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638;font-size:12px;font-weight:700;fill:#5B6779;letter-spacing:1.4px">SIMBOLOGÍA</text>
+    <circle cx="175" cy="0" r="14" style="fill:#2563A8;stroke:#ffffff;stroke-width:2"/>
+    <g transform="translate(175 0) scale(0.6)">
+      <g id="icono-leyenda" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+    </g>
+    <text x="197" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Subestación con equipo OPLAT (12)</text>
+    <path d="M 470,0 L 516,0" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round"/>
+    <text x="528" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace OPLAT (14)</text>
+    <path d="M 700,-5 L 746,-5 M 700,5 L 746,5" style="fill:none;stroke:#2563A8;stroke-width:4;stroke-linecap:round"/>
+    <text x="758" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace doble entre subestaciones (1)</text>
+    <rect x="1060" y="-11" width="112" height="22" rx="11" style="fill:#1B2638"/>
+    <text x="1116" y="4.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle;letter-spacing:0.3px">ORI-#####-DES</text>
+    <text x="1184" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Identificador del enlace</text>
+  </g>
+</svg>

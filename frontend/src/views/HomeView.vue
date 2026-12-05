@@ -6,7 +6,7 @@ const options = [
   { to: '/directorio', title: 'DIRECTORIO TELEFONICO', icon: 'directorio' },
   { href: '/diagramas/otn.svg', title: 'ENLACES OTN', icon: 'otn' },
   { href: '/diagramas/eci.svg', title: 'ENLACES ECI', icon: 'eci' },
-  { to: '/enlaces-oplat', title: 'ENLACES OPLAT', icon: 'oplat' },
+  { href: '/diagramas/oplat.svg', title: 'ENLACES OPLAT', icon: 'oplat' },
   { to: '/equipos-r3', title: 'EQUIPOS R3', icon: 'r3' },
   { href: '/diagramas/rdo.svg', title: 'DIAGRAMA RDO ZOT', icon: 'rdo-zot' },
   { href: '/diagramas/visio.svg', title: 'ENLACES F.O GRTP', icon: 'fo-grtp' },

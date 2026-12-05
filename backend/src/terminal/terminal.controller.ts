@@ -8,6 +8,10 @@ export class TerminalController {
   /** Le dice a la página si debe pedir la clave de acceso. */
   @Get('config')
   config() {
-    return { requiereClave: this.gateway.requiereClave, gatewaySalto: this.gateway.salto?.host ?? null };
+    return {
+      requiereClave: this.gateway.requiereClave,
+      gatewaySalto: this.gateway.salto?.host ?? null,
+      vrfSwitches: this.gateway.vrfSwitches,
+    };
   }
 }

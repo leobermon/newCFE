@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, onBeforeUnmount, onMounted, reactive, ref } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref } from 'vue'
 import { API_URL, terminalApi } from '@/services/api'
 import { permisoActual } from '@/services/acceso'
 import { Terminal } from '@xterm/xterm'
@@ -28,12 +28,20 @@ function leerClaveGuardada() {
 const requiereClave = ref(true)
 // Gateway por el que se brinca a los equipos de la RDO (28.0.x); lo dice el backend.
 const gatewaySalto = ref('')
+// Los switches (loopback 1, 28.1.x) están en el VRF de gestión: el salto lleva "-vrf <vrf>".
+const vrfSwitches = ref('300')
+const comandoSalto = computed(() => {
+  const ip = form.ip.trim() || '28.0.x.x'
+  const vrf = ip.startsWith('28.1.') && vrfSwitches.value ? `-vrf ${vrfSwitches.value} ` : ''
+  return `ssh ${vrf}-l ${form.usuario || 'usuario'} ${ip}`
+})
 
 onMounted(async () => {
   try {
     const config = await terminalApi.config()
     requiereClave.value = config.requiereClave
     gatewaySalto.value = config.gatewaySalto ?? ''
+    if (config.vrfSwitches) vrfSwitches.value = config.vrfSwitches
   } catch {
     // Si no responde, se deja el campo visible; el error real saldrá al conectar.
   }
@@ -213,7 +221,7 @@ onBeforeUnmount(() => {
         </label>
         <p v-if="equipo.salto" class="salto ancho">
           Se entra primero al gateway <strong>{{ gatewaySalto || '(sin configurar)' }}</strong> y de ahí se brinca con
-          <code>ssh -l {{ form.usuario || 'usuario' }} {{ form.ip || '28.0.x.x' }}</code>.
+          <code>{{ comandoSalto }}</code>.
         </p>
         <label v-if="!equipo.salto">
           Puerto

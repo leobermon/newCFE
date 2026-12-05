@@ -1,408 +1,566 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="1600" height="960" viewBox="0 0 1600 960" xmlns="http://www.w3.org/2000/svg">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 1600 1040" width="100%" height="100%">
+  <title>Red de OTN ZTCNC — Diagrama de topología</title>
   <defs>
-    <!-- Fondo degradado sutil -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
-    </linearGradient>
-
-    <!-- Degradado para nodos activos -->
-    <linearGradient id="nodeActiveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#EFF6FF"/>
-    </linearGradient>
-
-    <!-- Degradado para nodos frontera / externos -->
-    <linearGradient id="nodeExtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
-    </linearGradient>
-
-    <!-- Patrón de cuadrícula técnica -->
-    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    <filter id="sombra" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1B2638" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" style="fill:#DCE3EC"/>
     </pattern>
-
-    <!-- Estilos globales editables -->
-    <style type="text/css">
-      .title-main { font-family: Arial, Helvetica, sans-serif; font-size: 26px; font-weight: bold; fill: #0F172A; }
-      .subtitle-main { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; fill: #475569; }
-      .meta-label { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; fill: #64748B; }
-      .meta-val { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; fill: #0F172A; }
-      .node-code { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; fill: #0F172A; text-anchor: middle; }
-      .node-tag { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #1D4ED8; text-anchor: middle; }
-      .node-tag-ext { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #64748B; text-anchor: middle; }
-      .node-tag-proj { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #B45309; text-anchor: middle; }
-      .link-label { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #334155; text-anchor: middle; }
-      .link-label-lim { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #B91C1C; text-anchor: middle; }
-      .link-label-fut { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #B45309; text-anchor: middle; }
-      .link-label-bg { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1; }
-      .legend-title { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; fill: #FFFFFF; }
-      .legend-text { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #1E293B; }
-      .legend-sub { font-family: Arial, Helvetica, sans-serif; font-size: 10px; fill: #64748B; }
-      
-      .link-ztcnc { stroke: #F59E0B; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-      .link-limite { stroke: #DC2626; stroke-width: 2.5; stroke-dasharray: 6, 5; fill: none; stroke-linecap: round; }
-      .link-futuro { stroke: #D97706; stroke-width: 2.5; stroke-dasharray: 4, 5; fill: none; stroke-linecap: round; }
-    </style>
   </defs>
 
-  <!-- CAPA 1: FONDO Y ENCABEZADO -->
-  <g id="Layer_Background">
-    <rect width="1600" height="960" fill="url(#bgGrad)"/>
-    <rect width="1600" height="960" fill="url(#gridPattern)"/>
-    
-    <!-- Marco exterior -->
-    <rect x="24" y="24" width="1552" height="912" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
-    
-    <!-- Barra superior -->
-    <rect x="24" y="24" width="1552" height="84" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <rect x="24" y="96" width="1552" height="12" fill="#FFFFFF"/>
-    <line x1="24" y1="108" x2="1576" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
-    
-    <rect x="48" y="42" width="6" height="48" rx="3" fill="#DC2626"/>
-    <text x="68" y="65" class="title-main">RED DE TRANSPORTE ÓPTICO — OTN ZTCNC</text>
-    <text x="68" y="86" class="subtitle-main">TOPOLOGÍA DE ENLACES TRONCALES, FRONTERAS DE ZONA Y PROYECCIONES</text>
+  <g id="capa-fondo" inkscape:groupmode="layer" inkscape:label="Fondo">
+    <rect width="1600" height="1040" style="fill:#ffffff"/>
+    <rect x="60" y="150" width="1480" height="785" rx="12" style="fill:#F6F8FB"/>
+    <rect x="60" y="150" width="1480" height="785" rx="12" style="fill:url(#puntos);stroke:#D5DCE5;stroke-width:1"/>
+  </g>
 
-    <!-- Cajetín de metadatos -->
-    <g transform="translate(1310, 40)">
-      <rect width="240" height="52" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="12" y="21" class="meta-label">ZONA DE TRANSMISIÓN:</text>
-      <text x="148" y="21" class="meta-val">ZTCNC</text>
-      <line x1="12" y1="28" x2="228" y2="28" stroke="#E2E8F0" stroke-width="1"/>
-      <text x="12" y="43" class="meta-label">NODOS / ENLACES:</text>
-      <text x="148" y="43" class="meta-val" style="fill:#1D4ED8;">24 Nodos / 24 Enlaces</text>
+  <g id="capa-encabezado" inkscape:groupmode="layer" inkscape:label="Encabezado">
+    <rect x="0" y="0" width="1600" height="8" style="fill:#0F6B3C"/>
+    <rect x="60" y="48" width="6" height="64" rx="3" style="fill:#1E8C52"/>
+    <text x="84" y="84" style="font-family:'Segoe UI', Arial, sans-serif;font-size:34px;font-weight:700;fill:#1B2638">RED DE OTN ZTCNC</text>
+    <text x="86" y="110" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#5B6779">Diagrama de topología · Zona de Transmisión Cancún</text>
+    <text x="1540" y="76" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;font-weight:700;fill:#5B6779;letter-spacing:1.5px;text-anchor:end">RESUMEN</text>
+    <text x="1540" y="102" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#1B2638;text-anchor:end"><tspan style="font-weight:700">24</tspan> equipos · <tspan style="font-weight:700">24</tspan> enlaces ZTCNC</text>
+  </g>
+
+  <g id="capa-enlaces" inkscape:groupmode="layer" inkscape:label="Enlaces">
+    <path id="enlace-HTGCNC-CNC" d="M 250,300 L 250,410" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTGCNC" inkscape:connection-end="#circulo-CNC"><title>HTGCNC ↔ CNC</title></path>
+    <path id="enlace-HTGCNC-BLM" d="M 250,300 H 330 V 520 H 250" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>HTGCNC ↔ BLM</title></path>
+    <path id="enlace-CNC-NIZ" d="M 250,410 H 135 V 630 H 250" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>CNC ↔ NIZ</title></path>
+    <path id="enlace-BLM-NIZ" d="M 250,520 L 250,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-BLM" inkscape:connection-end="#circulo-NIZ"><title>BLM ↔ NIZ</title></path>
+    <path id="enlace-NIZ-TIN" d="M 250,630 L 130,745" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-TIN"><title>NIZ ↔ TIN</title></path>
+    <path id="enlace-NIZ-PTP" d="M 250,630 L 330,745" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-PTP"><title>NIZ ↔ PTP</title></path>
+    <path id="enlace-PTP-MPA-a" d="M 325,745 L 325,860" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>PTP ↔ MPA</title></path>
+    <path id="enlace-PTP-MPA-b" d="M 335,745 L 335,860" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>PTP ↔ MPA</title></path>
+    <path id="enlace-TIN-CEX" d="M 130,745 L 130,860" style="fill:none;stroke-linejoin:round;stroke:#C62828;stroke-width:3;stroke-linecap:round;stroke-dasharray:2,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-TIN" inkscape:connection-end="#circulo-CEX"><title>TIN ↔ CEX</title></path>
+    <path id="enlace-NIZ-PCN01" d="M 250,630 L 720,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-PCN01"><title>NIZ ↔ PCN 01</title></path>
+    <path id="enlace-KHN-LEO" d="M 640,215 L 720,300" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-KHN" inkscape:connection-end="#circulo-LEO"><title>KHN ↔ LEO</title></path>
+    <path id="enlace-KEK-LEO" d="M 800,215 L 720,300" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-KEK" inkscape:connection-end="#circulo-LEO"><title>KEK ↔ LEO</title></path>
+    <path id="enlace-YXE-LEO" d="M 520,300 L 720,300" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-YXE" inkscape:connection-end="#circulo-LEO"><title>YXE ↔ LEO</title></path>
+    <path id="enlace-LEO-DZT" d="M 720,300 L 1060,300" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-LEO" inkscape:connection-end="#circulo-DZT"><title>LEO ↔ DZT</title></path>
+    <path id="enlace-LEO-RMY01" d="M 720,300 L 720,445" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-LEO" inkscape:connection-end="#circulo-RMY01"><title>LEO ↔ RMY 01</title></path>
+    <path id="enlace-RMY02-RMY01" d="M 520,445 L 720,445" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-RMY02" inkscape:connection-end="#circulo-RMY01"><title>RMY 02 ↔ RMY 01</title></path>
+    <path id="enlace-RMY01-PCN01" d="M 720,445 L 720,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-RMY01" inkscape:connection-end="#circulo-PCN01"><title>RMY 01 ↔ PCN 01</title></path>
+    <path id="enlace-RMY01-KNT" d="M 720,445 L 1060,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-RMY01" inkscape:connection-end="#circulo-KNT"><title>RMY 01 ↔ KNT</title></path>
+    <path id="enlace-DZT-KNT" d="M 1060,300 L 1060,630" style="fill:none;stroke-linejoin:round;stroke:#C62828;stroke-width:3;stroke-linecap:round;stroke-dasharray:2,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-DZT" inkscape:connection-end="#circulo-KNT"><title>DZT ↔ KNT</title></path>
+    <path id="enlace-PCN02-PCN01" d="M 520,545 L 720,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-PCN02" inkscape:connection-end="#circulo-PCN01"><title>PCN 02 ↔ PCN 01</title></path>
+    <path id="enlace-PCN01-KNT" d="M 720,630 L 1060,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-PCN01" inkscape:connection-end="#circulo-KNT"><title>PCN 01 ↔ KNT</title></path>
+    <path id="enlace-PCN01-CHY-a" d="M 715,630 L 715,745" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>PCN 01 ↔ CHY</title></path>
+    <path id="enlace-PCN01-CHY-b" d="M 725,630 L 725,745" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"><title>PCN 01 ↔ CHY</title></path>
+    <path id="enlace-CHY-TUM" d="M 720,745 L 720,860" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CHY" inkscape:connection-end="#circulo-TUM"><title>CHY ↔ TUM</title></path>
+    <path id="enlace-TUM-AKL" d="M 720,860 L 960,860" style="fill:none;stroke-linejoin:round;stroke:#C62828;stroke-width:3;stroke-linecap:round;stroke-dasharray:2,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-TUM" inkscape:connection-end="#circulo-AKL"><title>TUM ↔ AKL</title></path>
+    <path id="enlace-KNT-AVP" d="M 1060,630 L 1300,630" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-KNT" inkscape:connection-end="#circulo-AVP"><title>KNT ↔ AVP</title></path>
+    <path id="enlace-AVP-AUC" d="M 1300,630 L 1300,445" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-AVP" inkscape:connection-end="#circulo-AUC"><title>AVP ↔ AUC</title></path>
+    <path id="enlace-KNT-AUC" d="M 1060,630 L 1300,445" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:10,8" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-KNT" inkscape:connection-end="#circulo-AUC"><title>KNT ↔ AUC</title></path>
+    <path id="enlace-AUC-AKD" d="M 1300,445 L 1480,445" style="fill:none;stroke-linejoin:round;stroke:#D99A00;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:10,8" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-AUC" inkscape:connection-end="#circulo-AKD"><title>AUC ↔ AKD</title></path>
+  </g>
+
+  <g id="capa-nodos" inkscape:groupmode="layer" inkscape:label="Nodos">
+    <g id="nodo-HTGCNC" inkscape:label="HTGCNC">
+      <title>HTGCNC — HOTEL GRANDE CANCÚN</title>
+      <circle cx="250" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-HTGCNC" cx="250" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(250 300)">
+      <g id="icono-HTGCNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-HTGCNC" x="250" y="245" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="250" y="245" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">HTGCNC</tspan>
+        <tspan x="250" y="262" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">HOTEL GRANDE CANCÚN</tspan>
+      </text>
+    </g>
+    <g id="nodo-CNC" inkscape:label="CNC">
+      <title>CNC — CANCÚN</title>
+      <circle cx="250" cy="410" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CNC" cx="250" cy="410" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(250 410)">
+      <g id="icono-CNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CNC" x="250" y="457" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="250" y="457" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CNC</tspan>
+        <tspan x="250" y="474" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">CANCÚN</tspan>
+      </text>
+    </g>
+    <g id="nodo-BLM" inkscape:label="BLM">
+      <title>BLM — BALAM</title>
+      <circle cx="250" cy="520" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-BLM" cx="250" cy="520" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(250 520)">
+      <g id="icono-BLM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-BLM" x="211" y="517" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:end;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="211" y="517" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">BLM</tspan>
+        <tspan x="211" y="534" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">BALAM</tspan>
+      </text>
+    </g>
+    <g id="nodo-NIZ" inkscape:label="NIZ">
+      <title>NIZ — NIZUC</title>
+      <circle cx="250" cy="630" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-NIZ" cx="250" cy="630" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(250 630)">
+      <g id="icono-NIZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-NIZ" x="264" y="579" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="264" y="579" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">NIZ</tspan>
+        <tspan x="264" y="596" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">NIZUC</tspan>
+      </text>
+    </g>
+    <g id="nodo-TIN" inkscape:label="TIN">
+      <title>TIN — TINTAL</title>
+      <circle cx="130" cy="745" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-TIN" cx="130" cy="745" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(130 745)">
+      <g id="icono-TIN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-TIN" x="144" y="790" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="144" y="790" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">TIN</tspan>
+        <tspan x="144" y="807" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">TINTAL</tspan>
+      </text>
+    </g>
+    <g id="nodo-CEX" inkscape:label="CEX">
+      <title>CEX</title>
+      <circle cx="130" cy="860" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CEX" cx="130" cy="860" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(130 860)">
+      <g id="icono-CEX" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CEX" x="130" y="907" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="130" y="907" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CEX</tspan>
+      </text>
+    </g>
+    <g id="nodo-PTP" inkscape:label="PTP">
+      <title>PTP — PETEMPICH</title>
+      <circle cx="330" cy="745" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-PTP" cx="330" cy="745" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(330 745)">
+      <g id="icono-PTP" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-PTP" x="344" y="790" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="344" y="790" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">PTP</tspan>
+        <tspan x="344" y="807" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">PETEMPICH</tspan>
+      </text>
+    </g>
+    <g id="nodo-MPA" inkscape:label="MPA">
+      <title>MPA — MOON PALACE</title>
+      <circle cx="330" cy="860" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-MPA" cx="330" cy="860" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(330 860)">
+      <g id="icono-MPA" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-MPA" x="330" y="907" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="330" y="907" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">MPA</tspan>
+        <tspan x="330" y="924" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">MOON PALACE</tspan>
+      </text>
+    </g>
+    <g id="nodo-KHN" inkscape:label="KHN">
+      <title>KHN — KONHULICH</title>
+      <circle cx="640" cy="215" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-KHN" cx="640" cy="215" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(640 215)">
+      <g id="icono-KHN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-KHN" x="601" y="212" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:end;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="601" y="212" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">KHN</tspan>
+        <tspan x="601" y="229" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">KONHULICH</tspan>
+      </text>
+    </g>
+    <g id="nodo-KEK" inkscape:label="KEK">
+      <title>KEK — KEKEN</title>
+      <circle cx="800" cy="215" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-KEK" cx="800" cy="215" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(800 215)">
+      <g id="icono-KEK" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-KEK" x="839" y="212" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="839" y="212" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">KEK</tspan>
+        <tspan x="839" y="229" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">KEKEN</tspan>
+      </text>
+    </g>
+    <g id="nodo-YXE" inkscape:label="YXE">
+      <title>YXE — YAXCHÉ</title>
+      <circle cx="520" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-YXE" cx="520" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 300)">
+      <g id="icono-YXE" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-YXE" x="520" y="347" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="520" y="347" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">YXE</tspan>
+        <tspan x="520" y="364" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">YAXCHÉ</tspan>
+      </text>
+    </g>
+    <g id="nodo-LEO" inkscape:label="LEO">
+      <title>LEO — LEONA VICARIO</title>
+      <circle cx="720" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-LEO" cx="720" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(720 300)">
+      <g id="icono-LEO" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-LEO" x="706" y="345" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:end;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="706" y="345" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">LEO</tspan>
+        <tspan x="706" y="362" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">LEONA VICARIO</tspan>
+      </text>
+    </g>
+    <g id="nodo-DZT" inkscape:label="DZT">
+      <title>DZT</title>
+      <circle cx="1060" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-DZT" cx="1060" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1060 300)">
+      <g id="icono-DZT" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-DZT" x="1099" y="305" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1099" y="305" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">DZT</tspan>
+      </text>
+    </g>
+    <g id="nodo-RMY02" inkscape:label="RMY 02">
+      <title>RMY 02 — RIVIERA MAYA</title>
+      <circle cx="520" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-RMY02" cx="520" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 445)">
+      <g id="icono-RMY02" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-RMY02" x="520" y="492" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="520" y="492" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">RMY 02</tspan>
+        <tspan x="520" y="509" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">RIVIERA MAYA</tspan>
+      </text>
+    </g>
+    <g id="nodo-RMY01" inkscape:label="RMY 01">
+      <title>RMY 01 — RIVIERA MAYA</title>
+      <circle cx="720" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-RMY01" cx="720" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(720 445)">
+      <g id="icono-RMY01" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-RMY01" x="734" y="394" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="734" y="394" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">RMY 01</tspan>
+        <tspan x="734" y="411" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">RIVIERA MAYA</tspan>
+      </text>
+    </g>
+    <g id="nodo-PCN02" inkscape:label="PCN 02">
+      <title>PCN 02 — PLAYA DEL CARMEN</title>
+      <circle cx="520" cy="545" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-PCN02" cx="520" cy="545" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(520 545)">
+      <g id="icono-PCN02" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-PCN02" x="520" y="592" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="520" y="592" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">PCN 02</tspan>
+        <tspan x="520" y="609" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">PLAYA DEL CARMEN</tspan>
+      </text>
+    </g>
+    <g id="nodo-PCN01" inkscape:label="PCN 01">
+      <title>PCN 01 — PLAYA DEL CARMEN</title>
+      <circle cx="720" cy="630" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-PCN01" cx="720" cy="630" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(720 630)">
+      <g id="icono-PCN01" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-PCN01" x="734" y="675" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="734" y="675" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">PCN 01</tspan>
+        <tspan x="734" y="692" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">PLAYA DEL CARMEN</tspan>
+      </text>
+    </g>
+    <g id="nodo-CHY" inkscape:label="CHY">
+      <title>CHY — CHEMUYIL</title>
+      <circle cx="720" cy="745" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CHY" cx="720" cy="745" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(720 745)">
+      <g id="icono-CHY" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CHY" x="734" y="790" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="734" y="790" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CHY</tspan>
+        <tspan x="734" y="807" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">CHEMUYIL</tspan>
+      </text>
+    </g>
+    <g id="nodo-TUM" inkscape:label="TUM">
+      <title>TUM</title>
+      <circle cx="720" cy="860" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-TUM" cx="720" cy="860" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(720 860)">
+      <g id="icono-TUM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-TUM" x="720" y="907" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="720" y="907" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">TUM</tspan>
+      </text>
+    </g>
+    <g id="nodo-AKL" inkscape:label="AKL">
+      <title>AKL</title>
+      <circle cx="960" cy="860" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-AKL" cx="960" cy="860" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(960 860)">
+      <g id="icono-AKL" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-AKL" x="960" y="907" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="960" y="907" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AKL</tspan>
+      </text>
+    </g>
+    <g id="nodo-KNT" inkscape:label="KNT">
+      <title>KNT — KANTENAH</title>
+      <circle cx="1060" cy="630" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-KNT" cx="1060" cy="630" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1060 630)">
+      <g id="icono-KNT" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-KNT" x="1060" y="677" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1060" y="677" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">KNT</tspan>
+        <tspan x="1060" y="694" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">KANTENAH</tspan>
+      </text>
+    </g>
+    <g id="nodo-AUC" inkscape:label="AUC">
+      <title>AUC — AKTUN CHEN</title>
+      <circle cx="1300" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-AUC" cx="1300" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1300 445)">
+      <g id="icono-AUC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-AUC" x="1300" y="390" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1300" y="390" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AUC</tspan>
+        <tspan x="1300" y="407" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">AKTUN CHEN</tspan>
+      </text>
+    </g>
+    <g id="nodo-AVP" inkscape:label="AVP">
+      <title>AVP — AVENTURA PALACE</title>
+      <circle cx="1300" cy="630" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-AVP" cx="1300" cy="630" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1300 630)">
+      <g id="icono-AVP" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-AVP" x="1300" y="677" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1300" y="677" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AVP</tspan>
+        <tspan x="1300" y="694" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">AVENTURA PALACE</tspan>
+      </text>
+    </g>
+    <g id="nodo-AKD" inkscape:label="AKD">
+      <title>AKD — AKUMAL DOS</title>
+      <circle cx="1480" cy="445" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-AKD" cx="1480" cy="445" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1480 445)">
+      <g id="icono-AKD" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-AKD" x="1480" y="492" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1480" y="492" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AKD</tspan>
+        <tspan x="1480" y="509" style="font-size:11.5px;font-weight:400;fill:#5B6779;letter-spacing:0.2px">AKUMAL DOS</tspan>
+      </text>
     </g>
   </g>
 
-  <!-- CAPA 2: ENLACES DE RED -->
-  <g id="Layer_Links">
-    <!-- Sector Izquierdo -->
-    <path id="Link_HTGCNC_CNC" d="M 210 278 L 210 342" class="link-ztcnc"/>
-    <path id="Link_HTGCNC_NIZ" d="M 140 250 L 90 250 L 90 600 L 140 600" class="link-ztcnc"/>
-    <path id="Link_HTGCNC_BLM" d="M 280 250 L 330 250 L 330 480 L 280 480" class="link-ztcnc"/>
-    <path id="Link_BLM_NIZ" d="M 210 508 L 210 572" class="link-ztcnc"/>
-    <path id="Link_NIZ_TIN" d="M 175 628 L 110 702" class="link-ztcnc"/>
-    <path id="Link_NIZ_PTP" d="M 245 628 L 310 702" class="link-ztcnc"/>
-    <path id="Link_PTP_MPA_1" d="M 290 758 L 290 832" class="link-ztcnc"/>
-    <path id="Link_PTP_MPA_2" d="M 330 758 L 330 832" class="link-ztcnc"/>
-    <path id="Link_TIN_CEX" d="M 110 758 L 110 832" class="link-limite"/>
-
-    <!-- Troncal Horizontal NIZ - PCN 01 -->
-    <path id="Link_NIZ_PCN01" d="M 280 600 L 580 600" class="link-ztcnc"/>
-
-    <!-- Sector Central Norte -->
-    <path id="Link_KHN_LEO" d="M 550 198 L 620 232" class="link-ztcnc"/>
-    <path id="Link_KEK_LEO" d="M 750 198 L 680 232" class="link-ztcnc"/>
-    <path id="Link_YXE_LEO" d="M 520 260 L 580 260" class="link-ztcnc"/>
-    <path id="Link_LEO_DZT" d="M 720 260 L 930 260" class="link-ztcnc"/>
-    <path id="Link_LEO_RMY01" d="M 650 288 L 650 392" class="link-ztcnc"/>
-    <path id="Link_RMY02_RMY01" d="M 520 420 L 580 420" class="link-ztcnc"/>
-
-    <!-- Sector Central Sur -->
-    <path id="Link_RMY01_PCN01" d="M 650 448 L 650 572" class="link-ztcnc"/>
-    <path id="Link_PCN02_PCN01" d="M 520 520 L 595 572" class="link-ztcnc"/>
-    <path id="Link_PCN01_CHY_1" d="M 630 628 L 630 702" class="link-ztcnc"/>
-    <path id="Link_PCN01_CHY_2" d="M 670 628 L 670 702" class="link-ztcnc"/>
-    <path id="Link_CHY_TUM" d="M 650 758 L 650 832" class="link-ztcnc"/>
-    <path id="Link_TUM_AKL" d="M 720 860 L 830 860" class="link-limite"/>
-
-    <!-- Sector Este -->
-    <path id="Link_RMY01_KNT" d="M 720 432 L 945 572" class="link-ztcnc"/>
-    <path id="Link_PCN01_KNT" d="M 720 600 L 930 600" class="link-ztcnc"/>
-    <path id="Link_DZT_KNT" d="M 1000 288 L 1000 572" class="link-limite"/>
-    <path id="Link_KNT_AVP" d="M 1070 600 L 1190 600" class="link-ztcnc"/>
-    <path id="Link_AUC_AVP" d="M 1260 448 L 1260 572" class="link-ztcnc"/>
-    <path id="Link_KNT_AUC" d="M 1055 572 L 1205 448" class="link-futuro"/>
-    <path id="Link_AUC_AKD" d="M 1330 420 L 1410 420" class="link-futuro"/>
-  </g>
-
-  <!-- CAPA 3: ETIQUETAS DE ENLACE (EDITABLES) -->
-  <g id="Layer_Link_Labels">
-    <g transform="translate(90, 420)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-01</text>
+  <g id="capa-simbologia" inkscape:groupmode="layer" inkscape:label="Simbología" transform="translate(60 985)">
+    <rect x="0" y="-34" width="1480" height="68" rx="10" style="fill:#ffffff;stroke:#D5DCE5;stroke-width:1"/>
+    <text x="24" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638;font-size:12px;font-weight:700;fill:#5B6779;letter-spacing:1.4px">SIMBOLOGÍA</text>
+    <circle cx="190" cy="0" r="14" style="fill:#2563A8;stroke:#ffffff;stroke-width:2"/>
+    <g transform="translate(190 0) scale(0.6)">
+      <g id="icono-leyenda" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
     </g>
-    <g transform="translate(210, 310)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-02</text>
-    </g>
-    <g transform="translate(330, 365)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-03</text>
-    </g>
-    <g transform="translate(210, 540)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-04</text>
-    </g>
-    <g transform="translate(132, 662)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-05</text>
-    </g>
-    <g transform="translate(110, 795)">
-      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
-      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
-    </g>
-    <g transform="translate(288, 662)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-06</text>
-    </g>
-    <g transform="translate(310, 795)">
-      <rect x="-40" y="-10" width="80" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-07 (2x)</text>
-    </g>
-    <g transform="translate(430, 600)">
-      <rect x="-48" y="-10" width="96" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">TRONCAL OESTE</text>
-    </g>
-    <g transform="translate(825, 260)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-08</text>
-    </g>
-    <g transform="translate(650, 340)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-09</text>
-    </g>
-    <g transform="translate(650, 510)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-10</text>
-    </g>
-    <g transform="translate(650, 665)">
-      <rect x="-40" y="-10" width="80" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-11 (2x)</text>
-    </g>
-    <g transform="translate(650, 795)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-12</text>
-    </g>
-    <g transform="translate(775, 860)">
-      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
-      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
-    </g>
-    <g transform="translate(835, 502)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-13</text>
-    </g>
-    <g transform="translate(825, 600)">
-      <rect x="-46" y="-10" width="92" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">TRONCAL ESTE</text>
-    </g>
-    <g transform="translate(1000, 430)">
-      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
-      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
-    </g>
-    <g transform="translate(1130, 510)">
-      <rect x="-44" y="-10" width="88" height="20" rx="4" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
-      <text x="0" y="3" class="link-label-fut">PROYECTADO</text>
-    </g>
-    <g transform="translate(1130, 600)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-14</text>
-    </g>
-    <g transform="translate(1260, 510)">
-      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
-      <text x="0" y="3" class="link-label">ENL-15</text>
-    </g>
-    <g transform="translate(1370, 420)">
-      <rect x="-36" y="-10" width="72" height="20" rx="4" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
-      <text x="0" y="3" class="link-label-fut">FUTURO</text>
-    </g>
-  </g>
-
-  <!-- CAPA 4: NODOS DE RED (TARJETAS EDITABLES) -->
-  <g id="Layer_Nodes">
-    <g id="Node_HTGCNC" transform="translate(140, 222)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">HTGCNC</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_CNC" transform="translate(140, 342)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">CNC</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_BLM" transform="translate(140, 452)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">BLM</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_NIZ" transform="translate(140, 572)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">NIZ</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_TIN" transform="translate(40, 702)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">TIN</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_CEX" transform="translate(40, 832)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4,2"/>
-      <rect width="140" height="5" rx="2" fill="#DC2626"/>
-      <text x="70" y="28" class="node-code">CEX</text>
-      <text x="70" y="46" class="node-tag-ext">NODO FRONTERA</text>
-    </g>
-    <g id="Node_PTP" transform="translate(240, 702)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">PTP</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_MPA" transform="translate(240, 832)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">MPA</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_KHN" transform="translate(480, 142)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">KHN</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_KEK" transform="translate(680, 142)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">KEK</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_YXE" transform="translate(380, 232)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">YXE</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_LEO" transform="translate(580, 232)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">LEO</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_DZT" transform="translate(930, 232)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">DZT</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_RMY02" transform="translate(380, 392)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">RMY 02</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_RMY01" transform="translate(580, 392)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">RMY 01</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_PCN02" transform="translate(380, 492)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">PCN 02</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_PCN01" transform="translate(580, 572)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">PCN 01</text>
-      <text x="70" y="46" class="node-tag">NODO CONCENTRADOR</text>
-    </g>
-    <g id="Node_CHY" transform="translate(580, 702)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">CHY</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_TUM" transform="translate(580, 832)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">TUM</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_AKL" transform="translate(830, 832)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4,2"/>
-      <rect width="140" height="5" rx="2" fill="#DC2626"/>
-      <text x="70" y="28" class="node-code">AKL</text>
-      <text x="70" y="46" class="node-tag-ext">NODO FRONTERA</text>
-    </g>
-    <g id="Node_KNT" transform="translate(930, 572)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">KNT</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_AUC" transform="translate(1190, 392)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">AUC</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_AVP" transform="translate(1190, 572)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
-      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
-      <text x="70" y="28" class="node-code">AVP</text>
-      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
-    </g>
-    <g id="Node_AKD" transform="translate(1410, 392)">
-      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
-      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4,2"/>
-      <rect width="140" height="5" rx="2" fill="#D97706"/>
-      <text x="70" y="28" class="node-code">AKD</text>
-      <text x="70" y="46" class="node-tag-proj">NODO PROYECTADO</text>
-    </g>
-  </g>
-
-  <!-- CAPA 5: SIMBOLOGÍA Y LEYENDA -->
-  <g id="Layer_Legend" transform="translate(1160, 695)">
-    <rect x="2" y="3" width="390" height="215" rx="10" fill="#0F172A" fill-opacity="0.08"/>
-    <rect width="390" height="215" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-    <rect width="390" height="36" rx="10" fill="#0F172A"/>
-    <rect y="26" width="390" height="10" fill="#0F172A"/>
-    <text x="20" y="23" class="legend-title">SIMBOLOGÍA DE RED</text>
-
-    <line x1="20" y1="62" x2="85" y2="62" class="link-ztcnc"/>
-    <text x="100" y="60" class="legend-text">ENLACE ZTCNC</text>
-    <text x="100" y="75" class="legend-sub">Enlace óptico activo dentro de zona</text>
-
-    <line x1="20" y1="106" x2="85" y2="106" class="link-limite"/>
-    <text x="100" y="104" class="legend-text">LÍMITE DE ZONA</text>
-    <text x="100" y="119" class="legend-sub">Frontera operativa / interconexión externa</text>
-
-    <line x1="20" y1="150" x2="85" y2="150" class="link-futuro"/>
-    <text x="100" y="148" class="legend-text">ENLACE FUTURO</text>
-    <text x="100" y="163" class="legend-sub">Ruta óptica proyectada / en expansión</text>
-
-    <line x1="20" y1="180" x2="370" y2="180" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="20" y="198" class="legend-sub">Nota: Etiquetas de nodos y enlaces editables en capas SVG.</text>
+    <text x="212" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Equipo OTN (24)</text>
+    <path d="M 420,0 L 466,0" style="fill:none;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round"/>
+    <text x="478" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace ZTCNC (24)</text>
+    <path d="M 680,-4 L 726,-4 M 680,4 L 726,4" style="fill:none;stroke:#D99A00;stroke-width:4.5;stroke-linecap:round;stroke-width:3"/>
+    <text x="738" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace doble</text>
+    <path d="M 900,0 L 946,0" style="fill:none;stroke:#C62828;stroke-width:3;stroke-linecap:round;stroke-dasharray:2,7"/>
+    <text x="958" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Límite (3)</text>
+    <path d="M 1110,0 L 1156,0" style="fill:none;stroke:#D99A00;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:10,8"/>
+    <text x="1168" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace futuro (2)</text>
   </g>
 </svg>
