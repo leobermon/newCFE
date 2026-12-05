@@ -10,6 +10,8 @@ import { EstatusEquiposModule } from './estatus-equipos/estatus-equipos.module.j
 import { SubestacionesModule } from './subestaciones/subestaciones.module.js';
 import { AgregarEquiposModule } from './agregar-equipos/agregar-equipos.module.js';
 import { TerminalModule } from './terminal/terminal.module.js';
+import { RedesModule } from './redes/redes.module.js';
+import { AccesoModule } from './acceso/acceso.module.js';
 
 @Module({
   imports: [
@@ -43,6 +45,7 @@ import { TerminalModule } from './terminal/terminal.module.js';
         synchronize: false,
       }),
     }),
+    AccesoModule,
     ItemsModule,
     DirectorioModule,
     R3Module,
@@ -50,6 +53,7 @@ import { TerminalModule } from './terminal/terminal.module.js';
     SubestacionesModule,
     AgregarEquiposModule,
     TerminalModule,
+    RedesModule,
   ],
   controllers: [AppController],
   providers: [AppService],

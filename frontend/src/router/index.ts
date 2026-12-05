@@ -26,9 +26,14 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/directorio-telefonico',
-      name: 'directorio-telefonico',
+      path: '/directorio',
+      name: 'directorio',
       component: () => import('../views/DirectorioView.vue'),
+    },
+    // Ruta anterior: se conserva por si quedó guardada en algún marcador.
+    {
+      path: '/directorio-telefonico',
+      redirect: (to) => ({ name: 'directorio', query: to.query, hash: to.hash }),
     },
     {
       path: '/equipos-r3',
@@ -39,6 +44,12 @@ const router = createRouter({
       path: '/estatus-equipos',
       name: 'estatus-equipos',
       component: () => import('../views/EstatusEquiposView.vue'),
+    },
+    {
+      path: '/estatus-equipos/administrar',
+      name: 'administrar-equipos',
+      component: () => import('../views/AdministrarEquiposView.vue'),
+      meta: { title: 'Administrar equipos' },
     },
     {
       path: '/subestaciones',
@@ -54,6 +65,12 @@ const router = createRouter({
       path: '/redes',
       name: 'redes',
       component: () => import('../views/RedesView.vue'),
+    },
+    {
+      path: '/redes/administrar',
+      name: 'administrar-segmentos',
+      component: () => import('../views/AdministrarSegmentosView.vue'),
+      meta: { title: 'Administrar segmentos' },
     },
     {
       path: '/agregar-equipos',

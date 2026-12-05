@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import { computed, onMounted, reactive, ref } from 'vue'
+import { computed, onMounted, reactive, ref, watch } from 'vue'
+import CandadoAcceso from '@/components/CandadoAcceso.vue'
 import TerminalSsh from '@/components/TerminalSsh.vue'
-import { subestacionesApi } from '@/services/api'
-import { TIPOS, redEjemplo, redPrueba, type DispositivoRed, type RedSubestacion, type TipoDispositivo } from '@/data/redesEjemplo'
+import { desbloqueado } from '@/services/acceso'
+import { equiposRedApi, rdoApi, segmentosRedApi, subestacionesApi } from '@/services/api'
+import { TIPOS, prefijoDe, redesInventario, type DispositivoRed, type RedSubestacion } from '@/data/redes'
 
 const redes = ref<RedSubestacion[]>([])
 const loading = ref(true)
-const error = ref('')
+const errorDatos = ref('')
 const busqueda = ref('')
 const abiertas = reactive(new Set<string>())
-
-const TIPOS_LISTA = Object.keys(TIPOS) as TipoDispositivo[]
 
 const filtradas = computed(() => {
   const q = busqueda.value.trim().toLowerCase()
@@ -19,34 +19,86 @@ const filtradas = computed(() => {
     (r) =>
       r.alias.toLowerCase().includes(q) ||
       r.nombre.toLowerCase().includes(q) ||
-      r.segmento.includes(q) ||
+      r.segmentos.some(
+        (s) =>
+          s.vlan.includes(q) ||
+          s.nombre.toLowerCase().includes(q) ||
+          s.red.includes(q) ||
+          s.gateway.includes(q) ||
+          s.broadcast.includes(q),
+      ) ||
       r.dispositivos.some(
         (d) =>
-          d.ip.includes(q) || d.loopback1.includes(q) || d.loopback2.includes(q) || d.nombre.toLowerCase().includes(q),
+          d.ip.includes(q) || d.loopback0.includes(q) || d.loopback1.includes(q) || d.nombre.toLowerCase().includes(q),
       ),
   )
 })
 
-const totales = computed(() => {
-  const n: Record<TipoDispositivo, number> = { router: 0, switch: 0, ap: 0 }
-  for (const r of redes.value) for (const d of r.dispositivos) n[d.tipo]++
-  return n
-})
+const totales = computed(() => ({
+  subestaciones: redes.value.length,
+  segmentos: redes.value.reduce((n, r) => n + r.segmentos.length, 0),
+  equipos: redes.value.reduce((n, r) => n + r.dispositivos.length, 0),
+}))
 
-function cuenta(r: RedSubestacion, tipo: TipoDispositivo) {
-  return r.dispositivos.filter((d) => d.tipo === tipo).length
+/** Cada VLAN lleva su color para reconocerla de un vistazo. */
+function claseVlan(vlan: string) {
+  return ['330', '360', '320', '485', '480', '950', '980'].includes(vlan) ? `vlan-${vlan}` : 'vlan-otra'
 }
 
 // Consola SSH: se abre una terminal en la página para el equipo elegido.
-const consola = ref<{ nombre: string; ip: string; usuario: string; contrasena: string } | null>(null)
+const consola = ref<{ nombre: string; ip: string; usuario: string; contrasena: string; salto?: boolean } | null>(null)
+
+/**
+ * A qué loopback se brinca por el gateway cuando el equipo NO tiene IP: routers a la loopback 0 (28.0.x),
+ * switches a la loopback 1 (28.1.x). Con IP, el SSH va directo a esa IP y esto devuelve ''.
+ */
+function loopbackSalto(d: DispositivoRed) {
+  if (d.ip) return ''
+  if (d.tipo === 'router' && /^28\.0\./.test(d.loopback0)) return d.loopback0
+  if (d.tipo === 'switch' && /^28\.1\./.test(d.loopback1)) return d.loopback1
+  return ''
+}
 
 function abrirConsola(d: DispositivoRed) {
-  consola.value = { nombre: d.nombre, ip: d.ip, usuario: d.usuario, contrasena: d.contrasena }
+  const loopback = loopbackSalto(d)
+  consola.value = loopback
+    ? { nombre: d.nombre, ip: loopback, usuario: d.usuario, contrasena: d.contrasena, salto: true }
+    : { nombre: d.nombre, ip: d.ip, usuario: d.usuario, contrasena: d.contrasena }
 }
 
 // Las contraseñas se muestran ocultas; "Ver" la descubre solo en esa fila.
 const visibles = reactive(new Set<string>())
 const clave = (r: RedSubestacion, d: DispositivoRed) => `${r.alias}|${d.nombre}`
+
+// TEMPORAL: casilla para marcar los equipos a los que ya se pudo entrar por SSH. Se guarda en este
+// navegador (localStorage). Cuando ya se haya probado todo, se borra este bloque y la columna "Probado".
+const PROBADOS_KEY = 'redes_ssh_probados'
+const probados = reactive(
+  new Set<string>(
+    (() => {
+      try {
+        return JSON.parse(localStorage.getItem(PROBADOS_KEY) ?? '[]') as string[]
+      } catch {
+        return []
+      }
+    })(),
+  ),
+)
+
+function alternarProbado(r: RedSubestacion, d: DispositivoRed) {
+  const k = clave(r, d)
+  if (probados.has(k)) probados.delete(k)
+  else probados.add(k)
+  try {
+    localStorage.setItem(PROBADOS_KEY, JSON.stringify([...probados]))
+  } catch {
+    // Sin localStorage solo dura mientras la página esté abierta.
+  }
+}
+
+const totalProbados = computed(() =>
+  redes.value.reduce((n, r) => n + r.dispositivos.filter((d) => probados.has(clave(r, d))).length, 0),
+)
 
 function alternarClave(r: RedSubestacion, d: DispositivoRed) {
   const k = clave(r, d)
@@ -66,53 +118,62 @@ function alternarTodas() {
   else filtradas.value.forEach((r) => abiertas.add(r.alias))
 }
 
-onMounted(async () => {
-  try {
-    const subs = await subestacionesApi.list()
-    // El equipo de prueba (real) va primero; el resto sigue siendo de ejemplo.
-    redes.value = [
-      redPrueba,
-      ...[...subs]
-        .sort((a, b) => (a.nombre ?? '').localeCompare(b.nombre ?? '', 'es'))
-        .map((s, i) => redEjemplo(s.alias ?? '', s.nombre ?? s.alias ?? '', i)),
-    ]
-    if (redes.value[0]) abiertas.add(redes.value[0].alias)
-  } catch {
-    error.value = 'No se pudo conectar con el backend. ¿Está corriendo en el puerto 3000?'
-  } finally {
-    loading.value = false
-  }
+// Segmentos y equipos salen de los archivos del backend; de la base solo se toma el nombre largo
+// de cada subestación (si no responde, la página se muestra sin esos nombres).
+// Los equipos (solo routers, switches y APs) salen del archivo de Estatus equipos.
+async function cargar() {
+  const [subs, equipos, segmentos, rdo] = await Promise.allSettled([
+    subestacionesApi.list(),
+    equiposRedApi.list(),
+    segmentosRedApi.list(),
+    rdoApi.list(),
+  ])
+  const nombres: Record<string, string> = {}
+  if (subs.status === 'fulfilled') for (const s of subs.value) if (s.alias && s.nombre) nombres[s.alias] = s.nombre
+  if (equipos.status === 'rejected' || segmentos.status === 'rejected' || rdo.status === 'rejected')
+    errorDatos.value = 'No se pudieron leer los segmentos o los equipos; ¿está corriendo el backend?'
+  redes.value = redesInventario(
+    nombres,
+    equipos.status === 'fulfilled' ? equipos.value : [],
+    segmentos.status === 'fulfilled' ? segmentos.value : [],
+    rdo.status === 'fulfilled' ? rdo.value : [],
+  )
+  loading.value = false
+}
+
+onMounted(cargar)
+// Al desbloquear (o bloquear) se vuelve a pedir la lista: las contraseñas solo llegan desbloqueado.
+watch(desbloqueado, () => {
+  visibles.clear()
+  consola.value = null
+  void cargar()
 })
 </script>
 
 <template>
   <main class="redes">
+    <!-- Todo en una sola línea: título, totales, buscador y acciones. -->
     <header class="barra">
-      <h1>Redes por subestación</h1>
-      <span class="ejemplo" title="Las direcciones son inventadas, solo para ver el diseño">Datos de ejemplo</span>
+      <h1>Redes</h1>
+      <span v-if="!loading" class="resumen" aria-label="Totales">
+        <span class="dato" title="Subestaciones"><strong>{{ totales.subestaciones }}</strong> subest.</span>
+        <span class="dato" title="Segmentos de red"><strong>{{ totales.segmentos }}</strong> segmentos</span>
+        <span class="dato" title="Routers, switches y APs"><strong>{{ totales.equipos }}</strong> equipos</span>
+        <span class="dato probados" title="Equipos marcados como probados (temporal)"><strong>{{ totalProbados }}</strong> probados</span>
+      </span>
+      <input v-model="busqueda" type="search" placeholder="Buscar subestación, VLAN, IP o equipo..." />
+      <button type="button" class="enlace" @click="alternarTodas">
+        {{ todasAbiertas ? 'Contraer todas' : 'Expandir todas' }}
+      </button>
+      <RouterLink v-if="desbloqueado" :to="{ name: 'administrar-segmentos' }" class="administrar">Administrar segmentos</RouterLink>
+      <span v-else class="administrar bloqueado-btn" title="Desbloquea para administrar segmentos">🔒 Administrar segmentos</span>
+      <CandadoAcceso />
     </header>
 
-    <p v-if="error" class="error">{{ error }}</p>
-    <p v-else-if="loading" class="status">Cargando...</p>
+    <p v-if="loading" class="status">Cargando...</p>
 
     <template v-else>
-      <section class="resumen" aria-label="Totales">
-        <div class="dato">
-          <strong>{{ redes.length }}</strong>
-          <span>Subestaciones</span>
-        </div>
-        <div v-for="t in TIPOS_LISTA" :key="t" class="dato" :class="`tipo-${t}`">
-          <strong>{{ totales[t] }}</strong>
-          <span>{{ TIPOS[t].plural }}</span>
-        </div>
-      </section>
-
-      <div class="herramientas">
-        <input v-model="busqueda" type="search" placeholder="Buscar subestación, IP o equipo..." />
-        <button type="button" class="enlace" @click="alternarTodas">
-          {{ todasAbiertas ? 'Contraer todas' : 'Expandir todas' }}
-        </button>
-      </div>
+      <p v-if="errorDatos" class="aviso">{{ errorDatos }}</p>
 
       <p v-if="!filtradas.length" class="status">Sin resultados.</p>
 
@@ -127,39 +188,57 @@ onMounted(async () => {
             <span class="flecha" aria-hidden="true">›</span>
             <span class="alias">{{ r.alias }}</span>
             <span class="nombre">{{ r.nombre }}</span>
-            <span class="segmento">{{ r.segmento || '—' }}</span>
             <span class="conteos">
-              <span v-for="t in TIPOS_LISTA" :key="t" class="chip" :class="`tipo-${t}`" :title="TIPOS[t].plural">
-                {{ cuenta(r, t) }} {{ t === 'ap' ? 'AP' : TIPOS[t].singular }}
+              <span v-for="(s, i) in r.segmentos" :key="i" class="chip" :class="claseVlan(s.vlan)" :title="s.nombre">
+                {{ s.vlan }}
               </span>
             </span>
+            <span class="cuantos">{{ r.segmentos.length }} {{ r.segmentos.length === 1 ? 'segmento' : 'segmentos' }}</span>
           </button>
 
           <div v-if="abiertas.has(r.alias)" class="detalle">
-            <dl class="red">
-              <div>
-                <dt>Segmento de red</dt>
-                <dd>{{ r.segmento || '—' }}</dd>
-              </div>
-              <div>
-                <dt>Máscara</dt>
-                <dd>{{ r.mascara || '—' }}</dd>
-              </div>
-              <div>
-                <dt>Gateway</dt>
-                <dd>{{ r.gateway || '—' }}</dd>
-              </div>
-            </dl>
+            <h2>Segmentos de red</h2>
+            <p v-if="!r.segmentos.length" class="sin-equipos">Sin segmentos registrados.</p>
+            <div v-else class="tabla-envoltura">
+              <table>
+                <thead>
+                  <tr>
+                    <th>VLAN</th>
+                    <th>Uso</th>
+                    <th>Red</th>
+                    <th>Máscara</th>
+                    <th>Gateway</th>
+                    <th>Broadcast</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="(s, i) in r.segmentos" :key="i">
+                    <td>
+                      <span class="chip" :class="claseVlan(s.vlan)">{{ s.vlan }}</span>
+                    </td>
+                    <td class="uso">{{ s.nombre }}</td>
+                    <td class="ip">{{ s.red }}/{{ prefijoDe(s.mascara) }}</td>
+                    <td class="ip">{{ s.mascara }}</td>
+                    <td class="ip">{{ s.gateway }}</td>
+                    <td class="ip">{{ s.broadcast }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
+            <h2>Equipos</h2>
+            <p v-if="!r.dispositivos.length" class="sin-equipos">Sin equipos registrados.</p>
+            <template v-else>
             <div class="tabla-envoltura">
               <table>
                 <thead>
                   <tr>
+                    <th class="probado" title="Temporal: marca los equipos a los que ya pudiste entrar">Probado</th>
                     <th>Tipo</th>
                     <th>Equipo</th>
                     <th>Dirección IP</th>
+                    <th>Loopback 0</th>
                     <th>Loopback 1</th>
-                    <th>Loopback 2</th>
                     <th>Modelo</th>
                     <th>Usuario</th>
                     <th>Contraseña</th>
@@ -167,17 +246,27 @@ onMounted(async () => {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr v-for="d in r.dispositivos" :key="d.nombre">
+                  <tr v-for="d in r.dispositivos" :key="d.ip + d.nombre" :class="{ ok: probados.has(clave(r, d)) }">
+                    <td class="probado">
+                      <input
+                        type="checkbox"
+                        :checked="probados.has(clave(r, d))"
+                        :aria-label="`Ya pude entrar a ${d.nombre}`"
+                        @change="alternarProbado(r, d)"
+                      />
+                    </td>
                     <td>
                       <span class="chip" :class="`tipo-${d.tipo}`">{{ TIPOS[d.tipo].singular }}</span>
                     </td>
-                    <td>{{ d.nombre }}</td>
-                    <td class="ip">{{ d.ip }}</td>
+                    <td class="equipo">{{ d.nombre }}</td>
+                    <td class="ip">{{ d.ip || '—' }}</td>
+                    <td class="ip">{{ d.loopback0 || '—' }}</td>
                     <td class="ip">{{ d.loopback1 || '—' }}</td>
-                    <td class="ip">{{ d.loopback2 || '—' }}</td>
                     <td class="modelo">{{ d.modelo || '—' }}</td>
-                    <td class="usuario">{{ d.usuario }}</td>
-                    <td class="clave">
+                    <td class="usuario">{{ d.usuario || '—' }}</td>
+                    <td v-if="!desbloqueado && d.usuario" class="bloqueado" title="Desbloquea para ver la contraseña">🔒</td>
+                    <td v-else-if="!d.contrasena">—</td>
+                    <td v-else class="clave">
                       <code>{{ visibles.has(clave(r, d)) ? d.contrasena : '••••••••' }}</code>
                       <button
                         type="button"
@@ -188,8 +277,21 @@ onMounted(async () => {
                         {{ visibles.has(clave(r, d)) ? 'Ocultar' : 'Ver' }}
                       </button>
                     </td>
-                    <td>
-                      <button type="button" class="ssh" :title="`Abrir consola SSH de ${d.nombre}`" @click="abrirConsola(d)">
+                    <!-- Consola: el browser (APs) se ve siempre; el SSH solo con la página desbloqueada. -->
+                    <td v-if="!d.ip && !loopbackSalto(d)">—</td>
+                    <td v-else-if="d.acceso === 'browser'">
+                      <a
+                        class="browser"
+                        :href="`http://${d.ip}`"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        :title="`Abrir http://${d.ip} en otra pestaña`"
+                        >🌐 Browser</a
+                      >
+                    </td>
+                    <td v-else-if="!desbloqueado" class="bloqueado" title="Desbloquea para usar la consola">🔒</td>
+                    <td v-else>
+                      <button type="button" class="ssh" :title="loopbackSalto(d) ? `SSH a ${loopbackSalto(d)} pasando por el gateway` : `Abrir consola SSH de ${d.nombre}`" @click="abrirConsola(d)">
                         &gt;_ SSH
                       </button>
                     </td>
@@ -197,6 +299,7 @@ onMounted(async () => {
                 </tbody>
               </table>
             </div>
+            </template>
           </div>
         </li>
       </ul>
@@ -216,26 +319,46 @@ onMounted(async () => {
 .barra {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
 }
 
 h1 {
-  font-size: 1.3rem;
+  flex-shrink: 0;
+  font-size: 1.05rem;
   color: var(--color-heading);
 }
 
-.ejemplo {
-  padding: 0.15rem 0.6rem;
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: #8a5a00;
-  background: rgba(185, 119, 14, 0.15);
-  border-radius: 999px;
+.aviso {
+  margin-bottom: 0.75rem;
+  color: #c0392b;
 }
 
-.error {
-  color: #c0392b;
+.sin-equipos {
+  margin: 0.25rem 0 0;
+  font-size: 0.82rem;
+  opacity: 0.6;
+}
+
+.equipo {
+  white-space: nowrap;
+}
+
+.administrar {
+  flex-shrink: 0;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--cfe-green-dark);
+  text-decoration: none;
+  background: rgba(30, 130, 76, 0.1);
+  border: 1px solid rgba(30, 130, 76, 0.35);
+  border-radius: 6px;
+}
+
+.administrar:hover {
+  background: rgba(30, 130, 76, 0.18);
 }
 
 .status {
@@ -243,74 +366,46 @@ h1 {
   opacity: 0.7;
 }
 
-/* Totales */
+/* Totales (pequeños, dentro de la barra) */
 .resumen {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.6rem;
-  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.3rem;
+  flex-shrink: 0;
 }
 
 .dato {
-  display: flex;
-  flex-direction: column;
-  padding: 0.7rem 0.9rem;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.72rem;
+  white-space: nowrap;
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  border-left: 4px solid var(--cfe-green);
-  border-radius: 8px;
+  border-radius: 999px;
 }
 
 .dato strong {
-  font-size: 1.5rem;
-  line-height: 1.1;
   color: var(--color-heading);
 }
 
-.dato span {
-  font-size: 0.78rem;
-  opacity: 0.7;
-}
-
-.dato.tipo-router {
-  border-left-color: #1e824c;
-}
-
-.dato.tipo-switch {
-  border-left-color: #2f6fb5;
-}
-
-.dato.tipo-ap {
-  border-left-color: #d9822b;
-}
-
 /* Búsqueda */
-.herramientas {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.75rem;
-}
-
-.herramientas input {
+.barra input {
   flex: 1;
-  max-width: 24rem;
-  padding: 0.55rem 0.8rem;
+  min-width: 10rem;
+  padding: 0.3rem 0.6rem;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--color-background-soft);
   color: var(--color-text);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 
-.herramientas input:focus {
+.barra input:focus {
   outline: 2px solid var(--cfe-green);
   outline-offset: 1px;
 }
 
 .enlace {
-  margin-left: auto;
-  padding: 0.3rem 0.5rem;
+  flex-shrink: 0;
+  padding: 0.3rem 0.4rem;
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--cfe-green-dark);
@@ -385,12 +480,13 @@ h1 {
   opacity: 0.65;
 }
 
-.segmento {
+.cuantos {
   flex-shrink: 0;
-  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
-  font-size: 0.82rem;
+  min-width: 6.5rem;
+  text-align: right;
+  font-size: 0.8rem;
   font-weight: 600;
-  color: var(--color-heading);
+  opacity: 0.7;
 }
 
 .conteos {
@@ -423,40 +519,57 @@ h1 {
   background: rgba(217, 130, 43, 0.18);
 }
 
+/* Un color por VLAN */
+.chip.vlan-330 {
+  color: #14683c;
+  background: rgba(30, 130, 76, 0.15);
+}
+
+.chip.vlan-320 {
+  color: #5b3a8c;
+  background: rgba(111, 66, 193, 0.15);
+}
+
+.chip.vlan-360 {
+  color: #9a560d;
+  background: rgba(217, 130, 43, 0.18);
+}
+
+.chip.vlan-480,
+.chip.vlan-485 {
+  color: #214f86;
+  background: rgba(47, 111, 181, 0.15);
+}
+
+.chip.vlan-950,
+.chip.vlan-980 {
+  color: #8c2f3a;
+  background: rgba(192, 57, 43, 0.14);
+}
+
+.chip.vlan-otra {
+  color: var(--color-heading);
+  background: var(--color-border);
+}
+
 /* Detalle */
 .detalle {
   padding: 0.25rem 1rem 1rem 2.4rem;
   border-top: 1px solid var(--color-border);
 }
 
-.red {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.6rem;
-  margin: 0.75rem 0;
-}
-
-.red div {
-  padding: 0.5rem 0.75rem;
-  background: var(--color-background);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-}
-
-.red dt {
-  font-size: 0.7rem;
-  font-weight: 600;
+.detalle h2 {
+  margin: 0.9rem 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
-  opacity: 0.65;
+  letter-spacing: 0.04em;
+  color: var(--cfe-green-dark);
 }
 
-.red dd {
-  margin: 0.1rem 0 0;
-  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
-  font-size: 1rem;
+.uso {
   font-weight: 600;
-  color: var(--color-heading);
+  white-space: nowrap;
 }
 
 .tabla-envoltura {
@@ -552,31 +665,85 @@ td.ip {
   background: #1b2c4d;
 }
 
+.browser {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #214f86;
+  text-decoration: none;
+  background: rgba(47, 111, 181, 0.14);
+  border-radius: 5px;
+}
+
+.browser:hover {
+  background: rgba(47, 111, 181, 0.24);
+}
+
 @media (max-width: 860px) {
+  .barra {
+    flex-wrap: wrap;
+  }
+
+  .barra input {
+    order: 5;
+    flex-basis: 100%;
+  }
+
   .conteos {
     display: none;
   }
 }
 
 @media (max-width: 600px) {
-  .resumen {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .red {
-    grid-template-columns: 1fr;
-  }
 
   .nombre {
     display: none;
   }
 
-  .segmento {
+  .cuantos {
     margin-left: auto;
   }
 
   .detalle {
     padding-left: 1rem;
   }
+}
+
+/* TEMPORAL: columna "Probado" */
+td.probado,
+th.probado {
+  width: 1%;
+  text-align: center;
+}
+
+td.probado input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--cfe-green);
+  cursor: pointer;
+}
+
+tr.ok td {
+  background: rgba(30, 130, 76, 0.08);
+}
+
+.dato.probados strong {
+  color: #1e824c;
+}
+
+td.bloqueado {
+  font-size: 0.8rem;
+  opacity: 0.55;
+}
+
+.administrar.bloqueado-btn {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.administrar.bloqueado-btn:hover {
+  background: rgba(30, 130, 76, 0.1);
 }
 </style>

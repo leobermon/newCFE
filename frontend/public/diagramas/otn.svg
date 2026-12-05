@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1600" height="960" viewBox="0 0 1600 960" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Fondo degradado sutil -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+
+    <!-- Degradado para nodos activos -->
+    <linearGradient id="nodeActiveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+
+    <!-- Degradado para nodos frontera / externos -->
+    <linearGradient id="nodeExtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+
+    <!-- Patrón de cuadrícula técnica -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Estilos globales editables -->
+    <style type="text/css">
+      .title-main { font-family: Arial, Helvetica, sans-serif; font-size: 26px; font-weight: bold; fill: #0F172A; }
+      .subtitle-main { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; fill: #475569; }
+      .meta-label { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; fill: #64748B; }
+      .meta-val { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; fill: #0F172A; }
+      .node-code { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; fill: #0F172A; text-anchor: middle; }
+      .node-tag { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #1D4ED8; text-anchor: middle; }
+      .node-tag-ext { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #64748B; text-anchor: middle; }
+      .node-tag-proj { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #B45309; text-anchor: middle; }
+      .link-label { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #334155; text-anchor: middle; }
+      .link-label-lim { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #B91C1C; text-anchor: middle; }
+      .link-label-fut { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; font-weight: bold; fill: #B45309; text-anchor: middle; }
+      .link-label-bg { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1; }
+      .legend-title { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; fill: #FFFFFF; }
+      .legend-text { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #1E293B; }
+      .legend-sub { font-family: Arial, Helvetica, sans-serif; font-size: 10px; fill: #64748B; }
+      
+      .link-ztcnc { stroke: #F59E0B; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .link-limite { stroke: #DC2626; stroke-width: 2.5; stroke-dasharray: 6, 5; fill: none; stroke-linecap: round; }
+      .link-futuro { stroke: #D97706; stroke-width: 2.5; stroke-dasharray: 4, 5; fill: none; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- CAPA 1: FONDO Y ENCABEZADO -->
+  <g id="Layer_Background">
+    <rect width="1600" height="960" fill="url(#bgGrad)"/>
+    <rect width="1600" height="960" fill="url(#gridPattern)"/>
+    
+    <!-- Marco exterior -->
+    <rect x="24" y="24" width="1552" height="912" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+    
+    <!-- Barra superior -->
+    <rect x="24" y="24" width="1552" height="84" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="24" y="96" width="1552" height="12" fill="#FFFFFF"/>
+    <line x1="24" y1="108" x2="1576" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+    
+    <rect x="48" y="42" width="6" height="48" rx="3" fill="#DC2626"/>
+    <text x="68" y="65" class="title-main">RED DE TRANSPORTE ÓPTICO — OTN ZTCNC</text>
+    <text x="68" y="86" class="subtitle-main">TOPOLOGÍA DE ENLACES TRONCALES, FRONTERAS DE ZONA Y PROYECCIONES</text>
+
+    <!-- Cajetín de metadatos -->
+    <g transform="translate(1310, 40)">
+      <rect width="240" height="52" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="21" class="meta-label">ZONA DE TRANSMISIÓN:</text>
+      <text x="148" y="21" class="meta-val">ZTCNC</text>
+      <line x1="12" y1="28" x2="228" y2="28" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="12" y="43" class="meta-label">NODOS / ENLACES:</text>
+      <text x="148" y="43" class="meta-val" style="fill:#1D4ED8;">24 Nodos / 24 Enlaces</text>
+    </g>
+  </g>
+
+  <!-- CAPA 2: ENLACES DE RED -->
+  <g id="Layer_Links">
+    <!-- Sector Izquierdo -->
+    <path id="Link_HTGCNC_CNC" d="M 210 278 L 210 342" class="link-ztcnc"/>
+    <path id="Link_HTGCNC_NIZ" d="M 140 250 L 90 250 L 90 600 L 140 600" class="link-ztcnc"/>
+    <path id="Link_HTGCNC_BLM" d="M 280 250 L 330 250 L 330 480 L 280 480" class="link-ztcnc"/>
+    <path id="Link_BLM_NIZ" d="M 210 508 L 210 572" class="link-ztcnc"/>
+    <path id="Link_NIZ_TIN" d="M 175 628 L 110 702" class="link-ztcnc"/>
+    <path id="Link_NIZ_PTP" d="M 245 628 L 310 702" class="link-ztcnc"/>
+    <path id="Link_PTP_MPA_1" d="M 290 758 L 290 832" class="link-ztcnc"/>
+    <path id="Link_PTP_MPA_2" d="M 330 758 L 330 832" class="link-ztcnc"/>
+    <path id="Link_TIN_CEX" d="M 110 758 L 110 832" class="link-limite"/>
+
+    <!-- Troncal Horizontal NIZ - PCN 01 -->
+    <path id="Link_NIZ_PCN01" d="M 280 600 L 580 600" class="link-ztcnc"/>
+
+    <!-- Sector Central Norte -->
+    <path id="Link_KHN_LEO" d="M 550 198 L 620 232" class="link-ztcnc"/>
+    <path id="Link_KEK_LEO" d="M 750 198 L 680 232" class="link-ztcnc"/>
+    <path id="Link_YXE_LEO" d="M 520 260 L 580 260" class="link-ztcnc"/>
+    <path id="Link_LEO_DZT" d="M 720 260 L 930 260" class="link-ztcnc"/>
+    <path id="Link_LEO_RMY01" d="M 650 288 L 650 392" class="link-ztcnc"/>
+    <path id="Link_RMY02_RMY01" d="M 520 420 L 580 420" class="link-ztcnc"/>
+
+    <!-- Sector Central Sur -->
+    <path id="Link_RMY01_PCN01" d="M 650 448 L 650 572" class="link-ztcnc"/>
+    <path id="Link_PCN02_PCN01" d="M 520 520 L 595 572" class="link-ztcnc"/>
+    <path id="Link_PCN01_CHY_1" d="M 630 628 L 630 702" class="link-ztcnc"/>
+    <path id="Link_PCN01_CHY_2" d="M 670 628 L 670 702" class="link-ztcnc"/>
+    <path id="Link_CHY_TUM" d="M 650 758 L 650 832" class="link-ztcnc"/>
+    <path id="Link_TUM_AKL" d="M 720 860 L 830 860" class="link-limite"/>
+
+    <!-- Sector Este -->
+    <path id="Link_RMY01_KNT" d="M 720 432 L 945 572" class="link-ztcnc"/>
+    <path id="Link_PCN01_KNT" d="M 720 600 L 930 600" class="link-ztcnc"/>
+    <path id="Link_DZT_KNT" d="M 1000 288 L 1000 572" class="link-limite"/>
+    <path id="Link_KNT_AVP" d="M 1070 600 L 1190 600" class="link-ztcnc"/>
+    <path id="Link_AUC_AVP" d="M 1260 448 L 1260 572" class="link-ztcnc"/>
+    <path id="Link_KNT_AUC" d="M 1055 572 L 1205 448" class="link-futuro"/>
+    <path id="Link_AUC_AKD" d="M 1330 420 L 1410 420" class="link-futuro"/>
+  </g>
+
+  <!-- CAPA 3: ETIQUETAS DE ENLACE (EDITABLES) -->
+  <g id="Layer_Link_Labels">
+    <g transform="translate(90, 420)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-01</text>
+    </g>
+    <g transform="translate(210, 310)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-02</text>
+    </g>
+    <g transform="translate(330, 365)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-03</text>
+    </g>
+    <g transform="translate(210, 540)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-04</text>
+    </g>
+    <g transform="translate(132, 662)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-05</text>
+    </g>
+    <g transform="translate(110, 795)">
+      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
+    </g>
+    <g transform="translate(288, 662)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-06</text>
+    </g>
+    <g transform="translate(310, 795)">
+      <rect x="-40" y="-10" width="80" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-07 (2x)</text>
+    </g>
+    <g transform="translate(430, 600)">
+      <rect x="-48" y="-10" width="96" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">TRONCAL OESTE</text>
+    </g>
+    <g transform="translate(825, 260)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-08</text>
+    </g>
+    <g transform="translate(650, 340)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-09</text>
+    </g>
+    <g transform="translate(650, 510)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-10</text>
+    </g>
+    <g transform="translate(650, 665)">
+      <rect x="-40" y="-10" width="80" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-11 (2x)</text>
+    </g>
+    <g transform="translate(650, 795)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-12</text>
+    </g>
+    <g transform="translate(775, 860)">
+      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
+    </g>
+    <g transform="translate(835, 502)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-13</text>
+    </g>
+    <g transform="translate(825, 600)">
+      <rect x="-46" y="-10" width="92" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">TRONCAL ESTE</text>
+    </g>
+    <g transform="translate(1000, 430)">
+      <rect x="-42" y="-10" width="84" height="20" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="0" y="3" class="link-label-lim">LÍMITE ZONA</text>
+    </g>
+    <g transform="translate(1130, 510)">
+      <rect x="-44" y="-10" width="88" height="20" rx="4" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
+      <text x="0" y="3" class="link-label-fut">PROYECTADO</text>
+    </g>
+    <g transform="translate(1130, 600)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-14</text>
+    </g>
+    <g transform="translate(1260, 510)">
+      <rect x="-32" y="-10" width="64" height="20" rx="4" class="link-label-bg"/>
+      <text x="0" y="3" class="link-label">ENL-15</text>
+    </g>
+    <g transform="translate(1370, 420)">
+      <rect x="-36" y="-10" width="72" height="20" rx="4" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
+      <text x="0" y="3" class="link-label-fut">FUTURO</text>
+    </g>
+  </g>
+
+  <!-- CAPA 4: NODOS DE RED (TARJETAS EDITABLES) -->
+  <g id="Layer_Nodes">
+    <g id="Node_HTGCNC" transform="translate(140, 222)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">HTGCNC</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_CNC" transform="translate(140, 342)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">CNC</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_BLM" transform="translate(140, 452)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">BLM</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_NIZ" transform="translate(140, 572)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">NIZ</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_TIN" transform="translate(40, 702)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">TIN</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_CEX" transform="translate(40, 832)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4,2"/>
+      <rect width="140" height="5" rx="2" fill="#DC2626"/>
+      <text x="70" y="28" class="node-code">CEX</text>
+      <text x="70" y="46" class="node-tag-ext">NODO FRONTERA</text>
+    </g>
+    <g id="Node_PTP" transform="translate(240, 702)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">PTP</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_MPA" transform="translate(240, 832)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">MPA</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_KHN" transform="translate(480, 142)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">KHN</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_KEK" transform="translate(680, 142)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">KEK</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_YXE" transform="translate(380, 232)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">YXE</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_LEO" transform="translate(580, 232)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">LEO</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_DZT" transform="translate(930, 232)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">DZT</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_RMY02" transform="translate(380, 392)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">RMY 02</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_RMY01" transform="translate(580, 392)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">RMY 01</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_PCN02" transform="translate(380, 492)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">PCN 02</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_PCN01" transform="translate(580, 572)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">PCN 01</text>
+      <text x="70" y="46" class="node-tag">NODO CONCENTRADOR</text>
+    </g>
+    <g id="Node_CHY" transform="translate(580, 702)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">CHY</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_TUM" transform="translate(580, 832)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">TUM</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_AKL" transform="translate(830, 832)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4,2"/>
+      <rect width="140" height="5" rx="2" fill="#DC2626"/>
+      <text x="70" y="28" class="node-code">AKL</text>
+      <text x="70" y="46" class="node-tag-ext">NODO FRONTERA</text>
+    </g>
+    <g id="Node_KNT" transform="translate(930, 572)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">KNT</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_AUC" transform="translate(1190, 392)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">AUC</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_AVP" transform="translate(1190, 572)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeActiveGrad)" stroke="#1D4ED8" stroke-width="1.8"/>
+      <rect width="140" height="5" rx="2" fill="#1D4ED8"/>
+      <text x="70" y="28" class="node-code">AVP</text>
+      <text x="70" y="46" class="node-tag">NODO OTN • ZTCNC</text>
+    </g>
+    <g id="Node_AKD" transform="translate(1410, 392)">
+      <rect x="2" y="3" width="140" height="56" rx="8" fill="#0F172A" fill-opacity="0.06"/>
+      <rect width="140" height="56" rx="8" fill="url(#nodeExtGrad)" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4,2"/>
+      <rect width="140" height="5" rx="2" fill="#D97706"/>
+      <text x="70" y="28" class="node-code">AKD</text>
+      <text x="70" y="46" class="node-tag-proj">NODO PROYECTADO</text>
+    </g>
+  </g>
+
+  <!-- CAPA 5: SIMBOLOGÍA Y LEYENDA -->
+  <g id="Layer_Legend" transform="translate(1160, 695)">
+    <rect x="2" y="3" width="390" height="215" rx="10" fill="#0F172A" fill-opacity="0.08"/>
+    <rect width="390" height="215" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="390" height="36" rx="10" fill="#0F172A"/>
+    <rect y="26" width="390" height="10" fill="#0F172A"/>
+    <text x="20" y="23" class="legend-title">SIMBOLOGÍA DE RED</text>
+
+    <line x1="20" y1="62" x2="85" y2="62" class="link-ztcnc"/>
+    <text x="100" y="60" class="legend-text">ENLACE ZTCNC</text>
+    <text x="100" y="75" class="legend-sub">Enlace óptico activo dentro de zona</text>
+
+    <line x1="20" y1="106" x2="85" y2="106" class="link-limite"/>
+    <text x="100" y="104" class="legend-text">LÍMITE DE ZONA</text>
+    <text x="100" y="119" class="legend-sub">Frontera operativa / interconexión externa</text>
+
+    <line x1="20" y1="150" x2="85" y2="150" class="link-futuro"/>
+    <text x="100" y="148" class="legend-text">ENLACE FUTURO</text>
+    <text x="100" y="163" class="legend-sub">Ruta óptica proyectada / en expansión</text>
+
+    <line x1="20" y1="180" x2="370" y2="180" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="20" y="198" class="legend-sub">Nota: Etiquetas de nodos y enlaces editables en capas SVG.</text>
+  </g>
+</svg>

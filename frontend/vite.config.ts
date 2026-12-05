@@ -23,6 +23,10 @@ export default defineConfig({
   },
   // Sin vite-plugin-vue-devtools: no se muestra el icono flotante de Vue en la pantalla.
   plugins: [vue()],
+  // Puerto 8080 y abierto a la red (no solo localhost), para entrar desde otras computadoras
+  // con http://<ip-del-servidor>:8080. Aplica a "npm run dev" y a "npm run preview".
+  server: { host: true, port: 8080, strictPort: true },
+  preview: { host: true, port: 8080, strictPort: true },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

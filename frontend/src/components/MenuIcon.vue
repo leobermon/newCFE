@@ -95,6 +95,5 @@ defineProps<{
       <rect x="2.5" y="16" width="7" height="5" rx="1" />
       <rect x="14.5" y="16" width="7" height="5" rx="1" />
       <path d="M12 8v4M6 16v-4h12v4" />
-    </g>
-  </svg>
+    </g>  </svg>
 </template>

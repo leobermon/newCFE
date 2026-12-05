@@ -25,3 +25,9 @@ Thumbs.db
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Equipos de red con usuarios y contrasenas (Estatus equipos > Administrar equipos)
+datos/
+
+# Paquetes para copiar al servidor (pueden llevar datos/ con contrasenas)
+*.zip

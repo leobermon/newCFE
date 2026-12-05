@@ -1,19 +1,20 @@
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, onMounted, reactive, ref } from 'vue'
-import { terminalApi } from '@/services/api'
+import { API_URL, terminalApi } from '@/services/api'
+import { permisoActual } from '@/services/acceso'
 import { Terminal } from '@xterm/xterm'
 import { FitAddon } from '@xterm/addon-fit'
 import '@xterm/xterm/css/xterm.css'
 
 const props = defineProps<{
-  equipo: { nombre: string; ip: string; usuario: string; contrasena: string }
+  equipo: { nombre: string; ip: string; usuario: string; contrasena: string; salto?: boolean }
 }>()
 const emit = defineEmits<{ cerrar: [] }>()
 
 type Estado = 'formulario' | 'conectando' | 'conectado' | 'cerrado'
 
 const CLAVE_GUARDADA = 'terminal_clave'
-const URL_WS = `${String(import.meta.env.VITE_API_URL ?? 'http://localhost:3000').replace(/^http/, 'ws')}/terminal`
+const URL_WS = `${API_URL.replace(/^http/, 'ws')}/terminal`
 
 function leerClaveGuardada() {
   try {
@@ -25,10 +26,14 @@ function leerClaveGuardada() {
 
 // El backend dice si hay que pedir la clave de acceso (por defecto sí, hasta que responda).
 const requiereClave = ref(true)
+// Gateway por el que se brinca a los equipos de la RDO (28.0.x); lo dice el backend.
+const gatewaySalto = ref('')
 
 onMounted(async () => {
   try {
-    requiereClave.value = (await terminalApi.config()).requiereClave
+    const config = await terminalApi.config()
+    requiereClave.value = config.requiereClave
+    gatewaySalto.value = config.gatewaySalto ?? ''
   } catch {
     // Si no responde, se deja el campo visible; el error real saldrá al conectar.
   }
@@ -99,7 +104,11 @@ async function conectar() {
   await nextTick()
   iniciarTerminal()
   term?.reset()
-  term?.writeln(`Conectando a ${form.ip.trim()}:${form.puerto || 22} ...`)
+  term?.writeln(
+    props.equipo.salto
+      ? `Conectando al gateway ${gatewaySalto.value || ''} y brincando a ${form.ip.trim()} ...`
+      : `Conectando a ${form.ip.trim()}:${form.puerto || 22} ...`,
+  )
   fit?.fit()
 
   ws?.close()
@@ -116,6 +125,8 @@ async function conectar() {
         usuario: form.usuario.trim(),
         contrasena: form.contrasena,
         equipo: props.equipo.nombre,
+        salto: props.equipo.salto ? true : undefined,
+        acceso: permisoActual(),
         cols: term?.cols ?? 100,
         rows: term?.rows ?? 30,
       }),
@@ -182,7 +193,7 @@ onBeforeUnmount(() => {
       <header class="cabecera">
         <h2>
           Consola SSH · {{ equipo.nombre }}
-          <small v-if="estado === 'conectado'">{{ form.usuario }}@{{ form.ip }}</small>
+          <small v-if="estado === 'conectado'">{{ form.usuario }}@{{ form.ip }}<template v-if="equipo.salto"> vía {{ gatewaySalto || 'gateway' }}</template></small>
         </h2>
         <div class="acciones">
           <button v-if="estado === 'conectado'" type="button" class="secundario" @click="desconectar">
@@ -200,7 +211,11 @@ onBeforeUnmount(() => {
           Dirección IP
           <input v-model="form.ip" inputmode="decimal" autocomplete="off" />
         </label>
-        <label>
+        <p v-if="equipo.salto" class="salto ancho">
+          Se entra primero al gateway <strong>{{ gatewaySalto || '(sin configurar)' }}</strong> y de ahí se brinca con
+          <code>ssh -l {{ form.usuario || 'usuario' }} {{ form.ip || '28.0.x.x' }}</code>.
+        </p>
+        <label v-if="!equipo.salto">
           Puerto
           <input v-model="form.puerto" inputmode="numeric" autocomplete="off" />
         </label>
@@ -412,5 +427,19 @@ onBeforeUnmount(() => {
   .formulario {
     grid-template-columns: 1fr;
   }
+}
+
+.salto {
+  margin: 0;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.8rem;
+  background: rgba(30, 130, 76, 0.1);
+  border: 1px solid rgba(30, 130, 76, 0.3);
+  border-radius: 6px;
+}
+
+.salto code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-weight: 600;
 }
 </style>

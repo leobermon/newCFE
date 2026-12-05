@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
-   width="903.93939"
-   height="799.00598"
-   viewBox="0 0 230.292 203.55865"
+   viewBox="0 0 1600 1020"
+   width="100%"
+   height="100%"
    version="1.1"
-   id="svg1"
-   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   id="svg203"
    sodipodi:docname="eci.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
-     id="namedview1"
+     id="namedview203"
      pagecolor="#ffffff"
      bordercolor="#000000"
      borderopacity="0.25"
@@ -22,885 +21,3231 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:document-units="mm"
-     showgrid="true"
-     inkscape:zoom="1"
-     inkscape:cx="464"
-     inkscape:cy="311.5"
+     inkscape:zoom="0.54835438"
+     inkscape:cx="980.20554"
+     inkscape:cy="589.94696"
      inkscape:window-width="1920"
-     inkscape:window-height="1009"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
+     inkscape:window-height="1000"
+     inkscape:window-x="1911"
+     inkscape:window-y="-9"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1">
-    <inkscape:grid
-       id="grid22"
-       units="mm"
-       originx="-5.1799269"
-       originy="-10.390999"
-       spacingx="0.99999998"
-       spacingy="1"
-       empcolor="#0099e5"
-       empopacity="0.30196078"
-       color="#0099e5"
-       opacity="0.14901961"
-       empspacing="5"
-       enabled="true"
-       visible="true" />
-  </sodipodi:namedview>
+     inkscape:current-layer="capa-fondo" />
+  <title
+     id="title1">Enlace ECI MPLS — Diagrama de topología</title>
   <defs
-     id="defs1" />
+     id="defs1">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#puntos"
+       id="pattern203"
+       patternTransform="matrix(0.9999949,0,0,1.0151608,-12.305477,-4.0939838)" />
+    <filter
+       id="sombra"
+       x="-0.03"
+       y="-0.03"
+       width="1.06"
+       height="1.06">
+      <feDropShadow
+         dx="0"
+         dy="2"
+         stdDeviation="2.5"
+         flood-color="#1B2638"
+         flood-opacity="0.25" />
+    </filter>
+    <pattern
+       id="puntos"
+       width="24"
+       height="24"
+       patternUnits="userSpaceOnUse">
+      <circle
+         cx="1.2"
+         cy="1.2"
+         r="1.2"
+         style="fill:#DCE3EC"
+         id="circle1" />
+    </pattern>
+    <filter
+       id="sombra-9"
+       x="-0.03"
+       y="-0.03"
+       width="1.06"
+       height="1.06">
+      <feDropShadow
+         dx="0"
+         dy="2"
+         stdDeviation="2.5"
+         flood-color="#1B2638"
+         flood-opacity="0.25" />
+    </filter>
+    <filter
+       id="sombra-1"
+       x="-0.03"
+       y="-0.03"
+       width="1.06"
+       height="1.06">
+      <feDropShadow
+         dx="0"
+         dy="2"
+         stdDeviation="2.5"
+         flood-color="#1B2638"
+         flood-opacity="0.25" />
+    </filter>
+    <filter
+       id="sombra-2"
+       x="-0.03"
+       y="-0.03"
+       width="1.06"
+       height="1.06">
+      <feDropShadow
+         dx="0"
+         dy="2"
+         stdDeviation="2.5"
+         flood-color="#1B2638"
+         flood-opacity="0.25" />
+    </filter>
+    <filter
+       id="sombra-4"
+       x="-0.03"
+       y="-0.03"
+       width="1.06"
+       height="1.06">
+      <feDropShadow
+         dx="0"
+         dy="2"
+         stdDeviation="2.5"
+         flood-color="#1B2638"
+         flood-opacity="0.25" />
+    </filter>
+  </defs>
   <g
-     inkscape:label="Capa 1"
+     id="capa-fondo"
      inkscape:groupmode="layer"
-     id="layer1"
-     transform="translate(-5.1799266,-10.391003)">
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1"
-       cx="52.645863"
-       cy="39.259605"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-8"
-       cx="68.857719"
-       cy="63.696861"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-1"
-       cx="68.263855"
-       cy="103.5089"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-2"
-       cx="33.973003"
-       cy="103.93235"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47982064;stroke:#50a4ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.93721974"
-       id="path1-23"
-       cx="208.83704"
-       cy="38.625523"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#d16902;fill-opacity:0.5156951;stroke:#d16902;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-85"
-       cx="208.86301"
-       cy="103.73592"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-9"
-       cx="178.83896"
-       cy="63.190308"
-       rx="5.5204458"
-       ry="5.7044611"
-       inkscape:transform-center-x="-0.18708867"
-       inkscape:transform-center-y="0.18708867" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-4"
-       cx="163.07549"
-       cy="88.708237"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-4-8"
-       cx="166.47269"
-       cy="116.86073"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-3"
-       cx="134.38422"
-       cy="73.974098"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-87"
-       cx="134.40018"
-       cy="127.59399"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#d16902;fill-opacity:0.51764709;stroke:#d16902;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-93"
-       cx="134.31364"
-       cy="158.83853"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#d16902;fill-opacity:0.51764709;stroke:#d16902;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-5"
-       cx="80.402084"
-       cy="182.61697"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-0"
-       cx="209.05846"
-       cy="159.10312"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-50"
-       cx="79.241516"
-       cy="158.5493"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-13"
-       cx="79.215607"
-       cy="133.86246"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <ellipse
-       style="fill:#50a2ff;fill-opacity:0.47843137;stroke:#50a2ff;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-46"
-       cx="35.635937"
-       cy="134.16905"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 58.166175,38.218135 203.31672,37.628873"
-       id="path2"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 208.83931,44.329969 0.0214,53.701508"
-       id="path3"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-23"
-       inkscape:connection-end="#path1-85" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 208.88314,109.44026 0.15518,43.95853"
-       id="path4"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-85"
-       inkscape:connection-end="#path1-0" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 203.53813,159.08358 -63.70416,-0.22551"
-       id="path5"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-0"
-       inkscape:connection-end="#path1-93" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.956305;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 129.23785,161.07474 85.732647,180.22153"
-       id="path6"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 134.32944,153.13417 0.0549,-19.83582"
-       id="path7"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-93"
-       inkscape:connection-end="#path1-87" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 129.25832,156.54694 84.270929,136.15405"
-       id="path8"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-93"
-       inkscape:connection-end="#path1-13" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 73.695391,133.90129 -32.539239,0.22893"
-       id="path9"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-13"
-       inkscape:connection-end="#path1-46" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 79.235529,152.84488 -0.01394,-13.278"
-       id="path10"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-50"
-       inkscape:connection-end="#path1-13" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 84.76179,158.57829 44.03158,0.23125"
-       id="path11"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-50"
-       inkscape:connection-end="#path1-93" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 130.0254,155.24629 72.552101,107.10115"
-       id="path12"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-93"
-       inkscape:connection-end="#path1-1" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 62.743814,103.57707 -23.25077,0.28711"
-       id="path13"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-1"
-       inkscape:connection-end="#path1-2" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 74.378014,63.671436 173.31866,63.215733"
-       id="path16"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-8"
-       inkscape:connection-end="#path1-9" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 182.19363,67.720587 23.3147,31.485058"
-       id="path17"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-9"
-       inkscape:connection-end="#path1-85" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 203.6016,102.0091 168.33689,90.435057"
-       id="path18"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-85"
-       inkscape:connection-end="#path1-4" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 158.13197,86.16954 139.32773,76.512794"
-       id="path19"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-4"
-       inkscape:connection-end="#path1-3" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.855086;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 72.133401,99.606707 157.6402,89.473333"
-       id="path20"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 203.34261,103.72701 73.784248,103.51782"
-       id="path21"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-85"
-       inkscape:connection-end="#path1-1" />
-    <path
-       style="fill:#50a2ff;fill-opacity:1;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.962891;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 171.76077,115.22345 31.81415,-9.85024"
-       id="path22"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0"
-       inkscape:connection-start="#path1-4-8"
-       inkscape:connection-end="#path1-85" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.01181px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="47.039696"
-       y="41.522606"
-       id="text23"
-       transform="scale(0.81877242,1.2213406)"><tspan
-         sodipodi:role="line"
-         id="tspan23"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.01181px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="47.039696"
-         y="41.522606">PE.CDCKEK.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.25263px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.34473;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="31.575951"
-       y="79.94622"
-       id="text23-7"
-       transform="scale(0.67621097,1.4788284)"><tspan
-         sodipodi:role="line"
-         id="tspan23-8"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.25263px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.34473;stroke-dasharray:none;stroke-opacity:1"
-         x="31.575951"
-         y="79.94622">PE.CTGNIZ.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="36.75877"
-       y="122.8322"
-       id="text23-3-8-0"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="36.75877"
-         y="122.8322">1015</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.89622px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="72.636024"
-       y="90.868416"
-       id="text23-76"
-       transform="scale(0.77750298,1.2861687)"><tspan
-         sodipodi:role="line"
-         id="tspan23-3"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.89622px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="72.636024"
-         y="90.868416">PE.NIZ.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.00516px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="150.63515"
-       y="67.98436"
-       id="text23-2"
-       transform="scale(0.80666511,1.2396718)"><tspan
-         sodipodi:role="line"
-         id="tspan23-0"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.00516px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="150.63515"
-         y="67.98436">PE.CCDCNC.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.02829px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="182.25958"
-       y="80.690514"
-       id="text23-26"
-       transform="scale(0.81173609,1.2319275)"><tspan
-         sodipodi:role="line"
-         id="tspan23-01"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02829px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="182.25958"
-         y="80.690514">PE.SACCNC.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.01678px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="203.69221"
-       y="59.524879"
-       id="text23-4"
-       transform="scale(0.80921142,1.235771)"><tspan
-         sodipodi:role="line"
-         id="tspan23-1"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.01678px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="203.69221"
-         y="59.524879">PE.CTGCNC.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.61242px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="208.68431"
-       y="45.704998"
-       id="text23-46"
-       transform="scale(0.9297803,1.0755229)"><tspan
-         sodipodi:role="line"
-         id="tspan23-07"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.61242px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="208.68431"
-         y="45.704998">PE.BLM.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.01678px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="239.42725"
-       y="92.312782"
-       id="text23-73"
-       transform="scale(0.80921089,1.2357718)"><tspan
-         sodipodi:role="line"
-         id="tspan23-35"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.01678px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="239.42725"
-         y="92.312782">PE.HTGCNC.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.03528px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.293448;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="81.465927"
-       y="156.31975"
-       id="text23-8"
-       transform="scale(0.80641642,1.2400541)"><tspan
-         sodipodi:role="line"
-         id="tspan23-2"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.03528px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.293448;stroke-dasharray:none;stroke-opacity:1"
-         x="81.465927"
-         y="156.31975">PE.HTMCOZ.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.12536px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="185.92073"
-       y="111.74789"
-       id="text23-8-1"
-       transform="scale(0.65495451,1.5268236)"><tspan
-         sodipodi:role="line"
-         id="tspan23-2-2"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.12536px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="185.92073"
-         y="111.74789">PE.HTMPCN.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="240.16942"
-       y="137.53508"
-       id="text23-80"
-       transform="scale(0.81002048,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="240.16942"
-         y="137.53508">PE.CDCRMY.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.18477px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="144.67879"
-       y="115.4203"
-       id="text23-78"
-       transform="scale(0.83558573,1.1967653)"><tspan
-         sodipodi:role="line"
-         id="tspan23-351"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.18477px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="144.67879"
-         y="115.4203">PE.ZDDRIV.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.04px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="187.37074"
-       y="103.91617"
-       id="text23-40"
-       transform="scale(0.81430724,1.2280377)"><tspan
-         sodipodi:role="line"
-         id="tspan23-6"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.04px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="187.37074"
-         y="103.91617">PE.SUBKHN.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.01668px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.325603;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="28.314255"
-       y="117.20835"
-       id="text23-41"
-       transform="scale(0.80918903,1.2358052)"><tspan
-         sodipodi:role="line"
-         id="tspan23-4"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.01668px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.325603;stroke-dasharray:none;stroke-opacity:1"
-         x="28.314255"
-         y="117.20835">PE.AGETUM.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.02839px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="82.069252"
-       y="117.5846"
-       id="text23-0"
-       transform="scale(0.81175882,1.231893)"><tspan
-         sodipodi:role="line"
-         id="tspan23-87"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02839px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="82.069252"
-         y="117.5846">PE.SUBTUM.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.56779px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="71.059631"
-       y="157.80019"
-       id="text23-37"
-       transform="scale(0.93154,1.0734912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-10"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.56779px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="71.059631"
-         y="157.80019">PE.PCN.MTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 48.098626,39.853643 c -0.04764,-0.0723 -0.06505,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.382232 4.38223 v 1.551489 1.551491 l -4.343524,0.02675 -4.343527,0.02675 z m 3.016604,-0.728725 c 0,-0.278737 -0.06688,-0.432262 -0.171853,-0.394476 -0.09451,0.03403 -0.171852,0.239376 -0.171852,0.456338 0,0.216963 0.07734,0.394478 0.171852,0.394478 0.09451,0 0.171853,-0.205353 0.171853,-0.45634 z m -1.2787,0.146447 c 0.06402,-0.06034 0.01058,-0.171316 -0.118741,-0.246621 -0.298125,-0.173586 -0.755798,-0.0263 -0.60929,0.196075 0.120783,0.183324 0.555146,0.213481 0.728035,0.05055 z m 2.997221,-0.07381 c 0,-0.236143 -0.144446,-0.316813 -0.44643,-0.249317 -0.38016,0.08497 -0.297599,0.432827 0.102718,0.432827 0.218721,0 0.343704,-0.06673 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.190131 -0.392326,-0.349408 -0.584682,-0.23737 -0.246588,0.143627 -0.0867,0.426854 0.240976,0.426854 0.222663,0 0.343706,-0.06673 0.343706,-0.189484 z m 1.338317,-0.02429 c 0.06283,-0.190017 -0.327811,-0.302921 -0.648571,-0.187456 -0.31192,0.112286 -0.07104,0.423611 0.29591,0.382451 0.164608,-0.01846 0.323305,-0.106208 0.352661,-0.194995 z m 0.793818,-1.537911 -0.01602,-0.400384 -3.807696,-0.02693 -3.807694,-0.02693 v 0.454264 0.454262 l 3.823712,-0.02693 3.82371,-0.02695 z m -5.025696,0.262411 c -0.126418,-0.04668 -0.203752,-0.192373 -0.171852,-0.32378 l 0.058,-0.238919 h 0.42963 0.429631 l 0.058,0.238919 c 0.04959,0.204277 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.03818 -0.315776,-0.08486 z m 2.23408,0 c -0.126418,-0.04668 -0.203752,-0.192373 -0.171852,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.04958,0.204277 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.03818 -0.315777,-0.08486 z m 1.29949,-0.02564 c -0.361797,-0.117924 -0.381482,-0.321236 -0.04676,-0.483034 0.338458,-0.163608 0.953434,-0.03497 0.953434,0.199429 0,0.249043 -0.516775,0.41069 -0.906662,0.283605 z m -2.326983,-0.239892 c 0.0299,-0.139344 0.131711,-0.253351 0.22623,-0.253351 0.09451,0 0.196323,0.114009 0.226229,0.253351 l 0.05438,0.253353 h -0.280608 -0.280608 z"
-       id="path1-34" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 64.050399,64.11345 c -0.04764,-0.0723 -0.06505,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.382232 4.38223 v 1.551489 1.551491 l -4.343524,0.02675 -4.343527,0.02675 z m 3.016604,-0.728725 c 0,-0.278737 -0.06688,-0.432262 -0.171853,-0.394476 -0.09451,0.03403 -0.171852,0.239376 -0.171852,0.456338 0,0.216963 0.07734,0.394478 0.171852,0.394478 0.09451,0 0.171853,-0.205353 0.171853,-0.45634 z m -1.2787,0.146447 c 0.06402,-0.06034 0.01058,-0.171316 -0.118741,-0.246621 -0.298125,-0.173586 -0.755798,-0.0263 -0.60929,0.196075 0.120783,0.183324 0.555146,0.213481 0.728035,0.05055 z m 2.997221,-0.07381 c 0,-0.236143 -0.144446,-0.316813 -0.44643,-0.249317 -0.38016,0.08497 -0.297599,0.432827 0.102718,0.432827 0.218721,0 0.343704,-0.06673 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.190131 -0.392326,-0.349408 -0.584682,-0.23737 -0.246588,0.143627 -0.0867,0.426854 0.240976,0.426854 0.222663,0 0.343706,-0.06673 0.343706,-0.189484 z m 1.338317,-0.02429 c 0.06283,-0.190017 -0.327811,-0.302921 -0.648571,-0.187456 -0.31192,0.112286 -0.07104,0.423611 0.29591,0.382451 0.164608,-0.01846 0.323305,-0.106208 0.352661,-0.194995 z m 0.793818,-1.537911 -0.01602,-0.400384 -3.807696,-0.02693 -3.807694,-0.02693 v 0.454264 0.454262 l 3.823712,-0.02693 3.82371,-0.02695 z m -5.025696,0.262411 c -0.126418,-0.04668 -0.203752,-0.192373 -0.171852,-0.32378 l 0.058,-0.238919 h 0.42963 0.429631 l 0.058,0.238919 c 0.04959,0.204277 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.03818 -0.315776,-0.08486 z m 2.23408,0 c -0.126418,-0.04668 -0.203752,-0.192373 -0.171852,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.04958,0.204277 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.03818 -0.315778,-0.08486 z m 1.29949,-0.02564 c -0.361797,-0.117924 -0.381482,-0.321236 -0.04676,-0.483034 0.338458,-0.163608 0.953434,-0.03497 0.953434,0.199429 0,0.249043 -0.516775,0.41069 -0.906662,0.283605 z M 68.473369,61.88604 c 0.0299,-0.139344 0.131711,-0.253351 0.22623,-0.253351 0.09451,0 0.196323,0.114009 0.226229,0.253351 l 0.05438,0.253353 H 68.6996 68.418992 Z"
-       id="path1-34-2" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 129.72195,74.774275 c -0.0476,-0.0723 -0.065,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.38226 4.38226 v 1.551489 1.551491 l -4.34355,0.02675 -4.34355,0.02675 z m 3.01663,-0.728725 c 0,-0.278737 -0.0669,-0.432262 -0.17186,-0.394476 -0.0945,0.03403 -0.17185,0.239376 -0.17185,0.456338 0,0.216963 0.0773,0.394478 0.17185,0.394478 0.0945,0 0.17186,-0.205353 0.17186,-0.45634 z m -1.27871,0.146447 c 0.064,-0.06034 0.0106,-0.171316 -0.11874,-0.246621 -0.29813,-0.173586 -0.7558,-0.0263 -0.6093,0.196075 0.12079,0.183324 0.55515,0.213481 0.72804,0.05055 z m 2.99724,-0.07381 c 0,-0.236143 -0.14445,-0.316813 -0.44644,-0.249317 -0.38016,0.08497 -0.2976,0.432827 0.10272,0.432827 0.21873,0 0.34371,-0.06673 0.34371,-0.18351 z m 1.37483,-0.006 c 0,-0.190131 -0.39233,-0.349408 -0.58469,-0.23737 -0.24659,0.143627 -0.0867,0.426854 0.24098,0.426854 0.22266,0 0.34371,-0.06673 0.34371,-0.189484 z m 1.33831,-0.02429 c 0.0628,-0.190017 -0.32781,-0.302921 -0.64857,-0.187456 -0.31192,0.112286 -0.071,0.423611 0.29591,0.382451 0.16461,-0.01846 0.32331,-0.106208 0.35266,-0.194995 z m 0.79384,-1.537911 -0.016,-0.400384 -3.80773,-0.02693 -3.80771,-0.02693 v 0.454264 0.454262 l 3.82373,-0.02693 3.82374,-0.02695 z m -5.02573,0.262411 c -0.12642,-0.04668 -0.20376,-0.192373 -0.17186,-0.32378 l 0.058,-0.238919 h 0.42964 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 2.2341,0 c -0.12643,-0.04668 -0.20377,-0.192373 -0.17187,-0.32378 l 0.058,-0.238919 h 0.42964 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19427,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31577,-0.08486 z m 1.29949,-0.02564 c -0.3618,-0.117924 -0.38149,-0.321236 -0.0468,-0.483034 0.33845,-0.163608 0.95344,-0.03497 0.95344,0.199429 0,0.249043 -0.51679,0.41069 -0.90667,0.283605 z m -2.327,-0.239892 c 0.0299,-0.139344 0.13171,-0.253351 0.22623,-0.253351 0.0945,0 0.19632,0.114009 0.22623,0.253351 l 0.0544,0.253353 h -0.2806 -0.28061 z"
-       id="path1-34-3" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 64.071954,103.95596 c -0.04764,-0.0723 -0.06505,-0.78251 -0.0387,-1.57824 l 0.0479,-1.44679 h 4.382232 4.38223 v 1.55149 1.55149 l -4.343524,0.0267 -4.343527,0.0268 z m 3.016604,-0.72873 c 0,-0.27874 -0.06688,-0.43226 -0.171853,-0.39448 -0.09451,0.034 -0.171852,0.23938 -0.171852,0.45634 0,0.21697 0.07734,0.39448 0.171852,0.39448 0.09451,0 0.171853,-0.20535 0.171853,-0.45634 z m -1.2787,0.14645 c 0.06402,-0.0603 0.01058,-0.17132 -0.118741,-0.24662 -0.298125,-0.17359 -0.755798,-0.0263 -0.60929,0.19607 0.120783,0.18333 0.555146,0.21348 0.728035,0.0506 z m 2.997221,-0.0738 c 0,-0.23615 -0.144446,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.297599,0.43283 0.102718,0.43283 0.218721,0 0.343704,-0.0667 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.19013 -0.392326,-0.34941 -0.584682,-0.23737 -0.246588,0.14362 -0.0867,0.42685 0.240976,0.42685 0.222663,0 0.343706,-0.0667 0.343706,-0.18948 z m 1.338317,-0.0243 c 0.06283,-0.19002 -0.327811,-0.30292 -0.648571,-0.18746 -0.31192,0.11229 -0.07104,0.42361 0.29591,0.38245 0.164608,-0.0185 0.323305,-0.10621 0.352661,-0.19499 z m 0.793818,-1.53791 -0.01602,-0.40039 -3.807696,-0.0269 -3.807694,-0.0269 v 0.45427 0.45426 l 3.823712,-0.0269 3.82371,-0.0269 z m -5.025696,0.26241 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.429631 l 0.058,0.23892 c 0.04959,0.20427 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.0382 -0.315776,-0.0849 z m 2.23408,0 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.04958,0.20427 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.0382 -0.315778,-0.0849 z m 1.29949,-0.0256 c -0.361797,-0.11793 -0.381482,-0.32124 -0.04676,-0.48304 0.338458,-0.1636 0.953434,-0.035 0.953434,0.19943 0,0.24905 -0.516775,0.41069 -0.906662,0.28361 z m -2.326983,-0.23989 c 0.0299,-0.13935 0.131711,-0.25336 0.22623,-0.25336 0.09451,0 0.196323,0.11401 0.226229,0.25336 l 0.05438,0.25335 h -0.280608 -0.280608 z"
-       id="path1-34-0" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 29.128162,104.17239 c -0.04764,-0.0723 -0.06505,-0.7825 -0.0387,-1.57824 l 0.0479,-1.44679 h 4.382232 4.38223 v 1.55149 1.55149 l -4.343524,0.0267 -4.343527,0.0268 z m 3.016604,-0.72873 c 0,-0.27873 -0.06688,-0.43226 -0.171853,-0.39447 -0.09451,0.034 -0.171852,0.23937 -0.171852,0.45634 0,0.21696 0.07734,0.39447 0.171852,0.39447 0.09451,0 0.171853,-0.20535 0.171853,-0.45634 z m -1.2787,0.14645 c 0.06402,-0.0603 0.01058,-0.17131 -0.118741,-0.24662 -0.298125,-0.17359 -0.755798,-0.0263 -0.60929,0.19608 0.120783,0.18332 0.555146,0.21348 0.728035,0.0506 z m 2.997221,-0.0738 c 0,-0.23614 -0.144446,-0.31681 -0.44643,-0.24932 -0.38016,0.085 -0.297599,0.43283 0.102718,0.43283 0.218721,0 0.343704,-0.0667 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.19013 -0.392326,-0.34941 -0.584682,-0.23737 -0.246588,0.14363 -0.0867,0.42686 0.240976,0.42686 0.222663,0 0.343706,-0.0667 0.343706,-0.18949 z m 1.338317,-0.0243 c 0.06283,-0.19002 -0.327811,-0.30292 -0.648571,-0.18745 -0.31192,0.11228 -0.07104,0.42361 0.29591,0.38245 0.164608,-0.0185 0.323305,-0.10621 0.352661,-0.195 z m 0.793818,-1.53791 -0.01602,-0.40038 -3.807696,-0.0269 -3.807694,-0.0269 v 0.45426 0.45426 l 3.823712,-0.0269 3.82371,-0.0269 z m -5.025696,0.26241 c -0.126418,-0.0467 -0.203752,-0.19237 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.429631 l 0.058,0.23892 c 0.04959,0.20428 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.0382 -0.315776,-0.0849 z m 2.23408,0 c -0.126418,-0.0467 -0.203752,-0.19237 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.04958,0.20428 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.0382 -0.315778,-0.0849 z m 1.29949,-0.0256 c -0.361797,-0.11792 -0.381482,-0.32123 -0.04676,-0.48303 0.338458,-0.16361 0.953434,-0.035 0.953434,0.19943 0,0.24904 -0.516775,0.41069 -0.906662,0.2836 z m -2.326983,-0.23989 c 0.0299,-0.13934 0.131711,-0.25335 0.22623,-0.25335 0.09451,0 0.196323,0.11401 0.226229,0.25335 l 0.05438,0.25335 h -0.280608 -0.280608 z"
-       id="path1-34-8" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 130.0119,128.28162 c -0.0476,-0.0723 -0.065,-0.7825 -0.0387,-1.57824 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55149 1.55149 l -4.34352,0.0268 -4.34353,0.0267 z m 3.0166,-0.72873 c 0,-0.27873 -0.0669,-0.43226 -0.17185,-0.39447 -0.0945,0.034 -0.17185,0.23937 -0.17185,0.45633 0,0.21697 0.0773,0.39448 0.17185,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24662 -0.29812,-0.17359 -0.75579,-0.0263 -0.60929,0.19607 0.12079,0.18333 0.55515,0.21349 0.72804,0.0506 z m 2.99723,-0.0738 c 0,-0.23614 -0.14445,-0.31681 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10271,0.43283 0.21872,0 0.34371,-0.0667 0.34371,-0.18351 z m 1.37481,-0.006 c 0,-0.19013 -0.39232,-0.34941 -0.58468,-0.23737 -0.24658,0.14363 -0.0867,0.42685 0.24098,0.42685 0.22266,0 0.3437,-0.0667 0.3437,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30292 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.16461,-0.0185 0.32331,-0.1062 0.35266,-0.19499 z m 0.79382,-1.53791 -0.016,-0.40039 -3.8077,-0.0269 -3.80769,-0.0269 v 0.45427 0.45426 l 3.82371,-0.0269 3.82371,-0.0269 z m -5.0257,0.26241 c -0.12641,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19427,0.40864 -0.48763,0.40864 -0.0473,0 -0.18935,-0.0382 -0.31577,-0.0849 z m 2.23408,0 c -0.12641,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31577,-0.0849 z m 1.29949,-0.0256 c -0.36179,-0.11792 -0.38148,-0.32124 -0.0468,-0.48303 0.33846,-0.16361 0.95344,-0.035 0.95344,0.19942 0,0.24905 -0.51678,0.41069 -0.90666,0.28361 z m -2.32698,-0.23989 c 0.0299,-0.13935 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25335 h -0.28061 -0.28061 z"
-       id="path1-34-7" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 161.71931,117.16637 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57824 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55149 1.55149 l -4.34353,0.0267 -4.34352,0.0268 z m 3.0166,-0.72873 c 0,-0.27873 -0.0669,-0.43226 -0.17185,-0.39447 -0.0945,0.034 -0.17185,0.23937 -0.17185,0.45633 0,0.21697 0.0773,0.39448 0.17185,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24662 -0.29813,-0.17359 -0.7558,-0.0263 -0.60929,0.19607 0.12078,0.18333 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23614 -0.14445,-0.31681 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19013 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14363 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30292 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.1062 0.35266,-0.19499 z m 0.79381,-1.53791 -0.016,-0.40039 -3.80769,-0.0269 -3.80769,-0.0269 v 0.45427 0.45426 l 3.82371,-0.0269 3.82371,-0.0269 z m -5.02569,0.26241 c -0.12642,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11792 -0.38148,-0.32124 -0.0468,-0.48303 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19942 0,0.24905 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.23989 c 0.0299,-0.13935 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22622,0.25335 l 0.0544,0.25335 h -0.28061 -0.28061 z"
-       id="path1-34-89" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 158.73537,89.123224 c -0.0476,-0.0723 -0.065,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.38223 4.38223 v 1.551489 1.551491 l -4.34353,0.02675 -4.34352,0.02675 z m 3.0166,-0.728725 c 0,-0.278737 -0.0669,-0.432262 -0.17185,-0.394476 -0.0945,0.03403 -0.17186,0.239376 -0.17186,0.456338 0,0.216963 0.0773,0.394478 0.17186,0.394478 0.0945,0 0.17185,-0.205353 0.17185,-0.45634 z m -1.2787,0.146447 c 0.064,-0.06034 0.0106,-0.171316 -0.11874,-0.246621 -0.29813,-0.173586 -0.7558,-0.0263 -0.60929,0.196075 0.12078,0.183324 0.55514,0.213481 0.72803,0.05055 z m 2.99722,-0.07381 c 0,-0.236143 -0.14445,-0.316813 -0.44643,-0.249317 -0.38016,0.08497 -0.2976,0.432827 0.10272,0.432827 0.21872,0 0.3437,-0.06673 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.190131 -0.39233,-0.349408 -0.58468,-0.23737 -0.24659,0.143627 -0.0867,0.426854 0.24097,0.426854 0.22267,0 0.34371,-0.06673 0.34371,-0.189484 z m 1.33832,-0.02429 c 0.0628,-0.190017 -0.32781,-0.302921 -0.64857,-0.187456 -0.31192,0.112286 -0.071,0.423611 0.29591,0.382451 0.1646,-0.01846 0.3233,-0.106208 0.35266,-0.194995 z m 0.79381,-1.537911 -0.016,-0.400384 -3.8077,-0.02693 -3.8077,-0.02693 v 0.454264 0.454262 l 3.82372,-0.02693 3.82371,-0.02695 z m -5.02569,0.262411 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 2.23408,0 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 1.29949,-0.02564 c -0.3618,-0.117924 -0.38148,-0.321236 -0.0468,-0.483034 0.33846,-0.163608 0.95343,-0.03497 0.95343,0.199429 0,0.249043 -0.51677,0.41069 -0.90666,0.283605 z m -2.32698,-0.239892 c 0.0299,-0.139344 0.13171,-0.253351 0.22623,-0.253351 0.0945,0 0.19632,0.114009 0.22622,0.253351 l 0.0544,0.253353 h -0.2806 -0.28061 z"
-       id="path1-34-5" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 174.85217,63.19681 c -0.0476,-0.0723 -0.065,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.38223 4.38223 v 1.551489 1.551491 l -4.34353,0.02675 -4.34352,0.02675 z m 3.0166,-0.728725 c 0,-0.278737 -0.0669,-0.432262 -0.17185,-0.394476 -0.0945,0.03403 -0.17186,0.239376 -0.17186,0.456338 0,0.216963 0.0773,0.394478 0.17186,0.394478 0.0945,0 0.17185,-0.205353 0.17185,-0.45634 z m -1.2787,0.146447 c 0.064,-0.06034 0.0106,-0.171316 -0.11874,-0.246621 -0.29813,-0.173586 -0.7558,-0.0263 -0.60929,0.196075 0.12078,0.183324 0.55514,0.213481 0.72803,0.05055 z m 2.99722,-0.07381 c 0,-0.236143 -0.14445,-0.316813 -0.44643,-0.249317 -0.38016,0.08497 -0.2976,0.432827 0.10272,0.432827 0.21872,0 0.3437,-0.06673 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.190131 -0.39233,-0.349408 -0.58468,-0.23737 -0.24659,0.143627 -0.0867,0.426854 0.24097,0.426854 0.22267,0 0.34371,-0.06673 0.34371,-0.189484 z m 1.33832,-0.02429 c 0.0628,-0.190017 -0.32781,-0.302921 -0.64857,-0.187456 -0.31192,0.112286 -0.071,0.423611 0.29591,0.382451 0.1646,-0.01846 0.3233,-0.106208 0.35266,-0.194995 z m 0.79381,-1.537911 -0.016,-0.400384 -3.8077,-0.02693 -3.8077,-0.02693 v 0.454264 0.454262 l 3.82372,-0.02693 3.82371,-0.02695 z m -5.02569,0.262411 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 2.23408,0 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 1.29949,-0.02564 c -0.3618,-0.117924 -0.38148,-0.321236 -0.0468,-0.483034 0.33846,-0.163608 0.95343,-0.03497 0.95343,0.199429 0,0.249043 -0.51677,0.41069 -0.90666,0.283605 z M 179.27514,60.9694 c 0.0299,-0.139344 0.13171,-0.253351 0.22623,-0.253351 0.0945,0 0.19632,0.114009 0.22622,0.253351 l 0.0544,0.253353 h -0.2806 -0.28061 z"
-       id="path1-34-4" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 204.27961,38.713451 c -0.0476,-0.0723 -0.065,-0.782503 -0.0387,-1.578237 l 0.0479,-1.446791 h 4.38223 4.38223 v 1.551489 1.551491 l -4.34353,0.02675 -4.34352,0.02675 z m 3.0166,-0.728725 c 0,-0.278737 -0.0669,-0.432262 -0.17185,-0.394476 -0.0945,0.03403 -0.17186,0.239376 -0.17186,0.456338 0,0.216963 0.0773,0.394478 0.17186,0.394478 0.0945,0 0.17185,-0.205353 0.17185,-0.45634 z m -1.2787,0.146447 c 0.064,-0.06034 0.0106,-0.171316 -0.11874,-0.246621 -0.29813,-0.173586 -0.7558,-0.0263 -0.60929,0.196075 0.12078,0.183324 0.55514,0.213481 0.72803,0.05055 z m 2.99722,-0.07381 c 0,-0.236143 -0.14445,-0.316813 -0.44643,-0.249317 -0.38016,0.08497 -0.2976,0.432827 0.10272,0.432827 0.21872,0 0.3437,-0.06673 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.190131 -0.39233,-0.349408 -0.58468,-0.23737 -0.24659,0.143627 -0.0867,0.426854 0.24097,0.426854 0.22267,0 0.34371,-0.06673 0.34371,-0.189484 z m 1.33832,-0.02429 c 0.0628,-0.190017 -0.32781,-0.302921 -0.64857,-0.187456 -0.31192,0.112286 -0.071,0.423611 0.29591,0.382451 0.1646,-0.01846 0.3233,-0.106208 0.35266,-0.194995 z m 0.79382,-1.537911 -0.016,-0.400384 -3.80769,-0.02693 -3.8077,-0.02693 v 0.454264 0.454262 l 3.82372,-0.02693 3.82371,-0.02695 z m -5.0257,0.262411 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 2.23408,0 c -0.12642,-0.04668 -0.20375,-0.192373 -0.17185,-0.32378 l 0.058,-0.238919 h 0.42963 0.42963 l 0.058,0.238919 c 0.0496,0.204277 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.03818 -0.31578,-0.08486 z m 1.29949,-0.02564 c -0.3618,-0.117924 -0.38148,-0.321236 -0.0468,-0.483034 0.33846,-0.163608 0.95343,-0.03497 0.95343,0.199429 0,0.249043 -0.51677,0.41069 -0.90666,0.283605 z m -2.32698,-0.239892 c 0.0299,-0.139344 0.13171,-0.253351 0.22623,-0.253351 0.0945,0 0.19632,0.114009 0.22623,0.253351 l 0.0544,0.253353 h -0.2806 -0.28061 z"
-       id="path1-34-26" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 75.623157,184.86169 c -0.0476,-0.0723 -0.065,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22622,0.25335 l 0.0544,0.25336 h -0.28061 -0.28061 z"
-       id="path1-34-46" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 130.044,159.81242 c -0.0476,-0.0723 -0.065,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38224 4.38223 v 1.55149 1.55149 l -4.34353,0.0267 -4.34352,0.0267 z m 3.01661,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0505 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32782,-0.30293 -0.64857,-0.18746 -0.31193,0.11229 -0.071,0.42361 0.2959,0.38245 0.16461,-0.0185 0.32331,-0.10621 0.35267,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32699,-0.2399 c 0.0299,-0.13934 0.13172,-0.25335 0.22624,-0.25335 0.0945,0 0.19632,0.11401 0.22622,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-1" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 74.326516,158.67417 c -0.04764,-0.0723 -0.06505,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.382232 4.38223 v 1.55148 1.5515 l -4.343524,0.0267 -4.343527,0.0268 z m 3.016604,-0.72872 c 0,-0.27874 -0.06688,-0.43226 -0.171853,-0.39448 -0.09451,0.034 -0.171852,0.23938 -0.171852,0.45634 0,0.21696 0.07734,0.39448 0.171852,0.39448 0.09451,0 0.171853,-0.20535 0.171853,-0.45634 z m -1.2787,0.14645 c 0.06402,-0.0603 0.01058,-0.17132 -0.118741,-0.24662 -0.298125,-0.17359 -0.755798,-0.0263 -0.60929,0.19607 0.120783,0.18332 0.555146,0.21348 0.728035,0.0506 z m 2.997221,-0.0738 c 0,-0.23615 -0.144446,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.297599,0.43283 0.102718,0.43283 0.218721,0 0.343704,-0.0667 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.19014 -0.392326,-0.34941 -0.584682,-0.23737 -0.246588,0.14362 -0.0867,0.42685 0.240976,0.42685 0.222663,0 0.343706,-0.0667 0.343706,-0.18948 z m 1.338317,-0.0243 c 0.06283,-0.19002 -0.327811,-0.30293 -0.648571,-0.18746 -0.31192,0.11229 -0.07104,0.42361 0.29591,0.38245 0.164608,-0.0185 0.323305,-0.10621 0.352661,-0.19499 z m 0.793818,-1.53792 -0.01602,-0.40038 -3.807696,-0.0269 -3.807694,-0.0269 v 0.45426 0.45427 l 3.823712,-0.0269 3.82371,-0.0269 z m -5.025696,0.26242 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.429631 l 0.058,0.23892 c 0.04959,0.20427 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.0382 -0.315776,-0.0849 z m 2.23408,0 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.04958,0.20427 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.0382 -0.315777,-0.0849 z m 1.29949,-0.0256 c -0.361797,-0.11793 -0.381482,-0.32124 -0.04676,-0.48304 0.338458,-0.16361 0.953434,-0.035 0.953434,0.19943 0,0.24904 -0.516775,0.41069 -0.906662,0.28361 z m -2.326983,-0.2399 c 0.0299,-0.13934 0.131711,-0.25335 0.22623,-0.25335 0.09451,0 0.196323,0.11401 0.226229,0.25335 l 0.05438,0.25336 h -0.280608 -0.280608 z"
-       id="path1-34-9" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 74.981327,133.77633 c -0.04764,-0.0723 -0.06505,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.382232 4.38223 v 1.55148 1.5515 l -4.343524,0.0268 -4.343527,0.0267 z m 3.016604,-0.72872 c 0,-0.27874 -0.06688,-0.43226 -0.171853,-0.39448 -0.09451,0.034 -0.171852,0.23938 -0.171852,0.45634 0,0.21696 0.07734,0.39448 0.171852,0.39448 0.09451,0 0.171853,-0.20535 0.171853,-0.45634 z m -1.2787,0.14645 c 0.06402,-0.0603 0.01058,-0.17132 -0.118741,-0.24663 -0.298125,-0.17358 -0.755798,-0.0263 -0.60929,0.19608 0.120783,0.18332 0.555146,0.21348 0.728035,0.0506 z m 2.997221,-0.0738 c 0,-0.23615 -0.144446,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.297599,0.43283 0.102718,0.43283 0.218721,0 0.343704,-0.0667 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.19014 -0.392326,-0.34941 -0.584682,-0.23737 -0.246588,0.14362 -0.0867,0.42685 0.240976,0.42685 0.222663,0 0.343706,-0.0667 0.343706,-0.18948 z m 1.338317,-0.0243 c 0.06283,-0.19002 -0.327811,-0.30293 -0.648571,-0.18746 -0.31192,0.11229 -0.07104,0.42361 0.29591,0.38245 0.164608,-0.0185 0.323305,-0.10621 0.352661,-0.19499 z m 0.793818,-1.53792 -0.01602,-0.40038 -3.807696,-0.0269 -3.807694,-0.0269 v 0.45426 0.45427 l 3.823712,-0.0269 3.82371,-0.0269 z m -5.025696,0.26242 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.429631 l 0.058,0.23892 c 0.04959,0.20427 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.0382 -0.315776,-0.0849 z m 2.23408,0 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.04958,0.20427 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.0382 -0.315777,-0.0849 z m 1.29949,-0.0256 c -0.361797,-0.11793 -0.381482,-0.32124 -0.04676,-0.48304 0.338458,-0.16361 0.953434,-0.035 0.953434,0.19943 0,0.24904 -0.516775,0.41069 -0.906662,0.28361 z m -2.326983,-0.2399 c 0.0299,-0.13934 0.131711,-0.25335 0.22623,-0.25335 0.09451,0 0.196323,0.11401 0.226229,0.25335 l 0.05438,0.25336 H 79.630528 79.34992 Z"
-       id="path1-34-39" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 204.66319,158.92513 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 204.64049,103.92386 c -0.0476,-0.0723 -0.0651,-0.78251 -0.0387,-1.57824 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55149 1.55149 l -4.34353,0.0267 -4.34352,0.0268 z m 3.0166,-0.72873 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39447 -0.0945,0.034 -0.17186,0.23937 -0.17186,0.45633 0,0.21697 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24662 -0.29813,-0.17359 -0.7558,-0.0263 -0.60929,0.19607 0.12078,0.18333 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23614 -0.14445,-0.31681 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19013 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14363 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30292 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.1062 0.35266,-0.19499 z m 0.79381,-1.53791 -0.016,-0.40039 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45427 0.45426 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26241 c -0.12642,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19237 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20428 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.1636 0.95343,-0.035 0.95343,0.19943 0,0.24905 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.23989 c 0.0299,-0.13935 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.114 0.22623,0.25335 l 0.0544,0.25335 h -0.2806 -0.28061 z"
-       id="path1-34-86" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 31.49289,134.13445 c -0.04764,-0.0723 -0.06505,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.382232 4.38223 v 1.55148 1.5515 l -4.343524,0.0268 -4.343527,0.0267 z m 3.016604,-0.72872 c 0,-0.27874 -0.06688,-0.43226 -0.171853,-0.39448 -0.09451,0.034 -0.171852,0.23938 -0.171852,0.45634 0,0.21696 0.07734,0.39448 0.171852,0.39448 0.09451,0 0.171853,-0.20535 0.171853,-0.45634 z m -1.2787,0.14645 c 0.06402,-0.0603 0.01058,-0.17132 -0.118741,-0.24663 -0.298125,-0.17358 -0.755798,-0.0263 -0.60929,0.19608 0.120783,0.18332 0.555146,0.21348 0.728035,0.0506 z m 2.997221,-0.0738 c 0,-0.23615 -0.144446,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.297599,0.43283 0.102718,0.43283 0.218721,0 0.343704,-0.0667 0.343704,-0.18351 z m 1.374819,-0.006 c 0,-0.19014 -0.392326,-0.34941 -0.584682,-0.23737 -0.246588,0.14362 -0.0867,0.42685 0.240976,0.42685 0.222663,0 0.343706,-0.0667 0.343706,-0.18948 z m 1.338317,-0.0243 c 0.06283,-0.19002 -0.327811,-0.30293 -0.648571,-0.18746 -0.31192,0.11229 -0.07104,0.42361 0.29591,0.38245 0.164608,-0.0185 0.323305,-0.10621 0.352661,-0.19499 z m 0.793818,-1.53792 -0.01602,-0.40038 -3.807696,-0.0269 -3.807694,-0.0269 v 0.45426 0.45427 l 3.823712,-0.0269 3.82371,-0.0269 z m -5.025696,0.26242 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.429631 l 0.058,0.23892 c 0.04959,0.20427 -0.194277,0.40864 -0.487629,0.40864 -0.04727,0 -0.189358,-0.0382 -0.315776,-0.0849 z m 2.23408,0 c -0.126418,-0.0467 -0.203752,-0.19238 -0.171852,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.04958,0.20427 -0.194278,0.40864 -0.48763,0.40864 -0.04727,0 -0.189359,-0.0382 -0.315777,-0.0849 z m 1.29949,-0.0256 c -0.361797,-0.11793 -0.381482,-0.32124 -0.04676,-0.48304 0.338458,-0.16361 0.953434,-0.035 0.953434,0.19943 0,0.24904 -0.516775,0.41069 -0.906662,0.28361 z m -2.326983,-0.2399 c 0.0299,-0.13934 0.131711,-0.25335 0.22623,-0.25335 0.09451,0 0.196323,0.11401 0.226229,0.25335 l 0.05438,0.25336 h -0.280608 -0.280608 z"
-       id="path1-34-94" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.856076;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="m 68.412544,69.123963 0.01991,28.939698"
-       id="path29"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#50a2ff;stroke-width:0.884631;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
-       d="M 74.050935,61.415475 204.21295,41.133452"
-       id="path30"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="73.603996"
-       y="60.107697"
-       id="text23-3-8"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="73.603996"
-         y="60.107697">1200</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.12592px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.30042194;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="66.055679"
-       y="61.978523"
-       id="text23-3"
-       transform="scale(0.83320461,1.2001854)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.12592px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.30042194;stroke-dasharray:none;stroke-opacity:1"
-         x="66.055679"
-         y="61.978523">PE.CDCNIZ.MTP01</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:9.02962px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.61625013;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="79.227333"
-       y="22.904215"
-       id="text23-43"
-       transform="scale(0.9827046,1.0175998)"><tspan
-         sodipodi:role="line"
-         id="tspan23-21"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.02962px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.61625013;stroke-dasharray:none;stroke-opacity:1"
-         x="79.227333"
-         y="22.904215">ENLACE ECI MPLS </tspan></text>
+     inkscape:label="Fondo">
+    <rect
+       width="1600"
+       height="1020"
+       style="fill:#ffffff"
+       id="rect1" />
+    <rect
+       x="60"
+       y="150"
+       width="1480"
+       height="765"
+       rx="12"
+       style="fill:#F6F8FB"
+       id="rect2" />
+    <rect
+       x="47.694218"
+       y="148.18013"
+       width="1479.9924"
+       height="776.59802"
+       rx="11.999939"
+       style="fill:url(#pattern203);stroke:#d5dce5;stroke-width:1.00755"
+       id="rect3" />
+    <g
+       id="nodo-CCCPCN-85"
+       inkscape:label="PE.CCCPCN.MTP01"
+       transform="translate(312.32497,-0.20267244)">
+      <title
+         id="title174-7">PE.CCCPCN.MTP01</title>
+      <circle
+         cx="1150"
+         cy="845"
+         r="31"
+         style="fill:#6e5bc7;fill-opacity:0.14"
+         id="circle174-6" />
+      <circle
+         id="circulo-CCCPCN-1"
+         cx="1150"
+         cy="845"
+         r="25"
+         style="fill:#6e5bc7;stroke:#ffffff;stroke-width:3;filter:url(#sombra-1)"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1150,845)"
+         id="g179-8">
+        <g
+           id="icono-CCCPCN-9"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect174-2" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect175-79" />
+          <rect
+             x="-5.6999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect176-5" />
+          <rect
+             x="-0.89999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect177-4" />
+          <rect
+             x="3.9000001"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect178-3" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle178-1" />
+          <rect
+             x="-10.5"
+             y="2.5999999"
+             width="21"
+             height="1.6"
+             rx="0.80000001"
+             style="opacity:0.75"
+             id="rect179-2" />
+        </g>
+      </g>
+      <g
+         id="modelo-CCCPCN-3">
+        <rect
+           x="1152"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1b2638;stroke:#ffffff;stroke-width:2"
+           id="rect180-3" />
+        <text
+           x="1169"
+           y="827.20001"
+           style="font-weight:700;font-size:11.5px;font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;fill:#ffffff"
+           id="text180-41">1015</text>
+      </g>
+      <text
+         id="etiqueta-CCCPCN-1"
+         x="1150"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke"><tspan
+           x="1150"
+           y="892"
+           style="font-weight:700;font-size:15px;letter-spacing:0.3px;fill:#1b2638"
+           id="tspan180-38">SUBCEK</tspan><tspan
+           x="1150"
+           y="909"
+           style="font-weight:400;font-size:11.5px;fill:#5b6779"
+           id="tspan181-7">PE.SUBCEK.MTP02</tspan></text>
+    </g>
+    <g
+       id="nodo-CCCPCN-7"
+       inkscape:label="PE.CCCPCN.MTP01"
+       transform="translate(159.43576,-2.4409044)">
+      <title
+         id="title174-9">PE.CCCPCN.MTP01</title>
+      <circle
+         cx="1150"
+         cy="845"
+         r="31"
+         style="fill:#6e5bc7;fill-opacity:0.14"
+         id="circle174-3" />
+      <circle
+         id="circulo-CCCPCN-19"
+         cx="1150"
+         cy="845"
+         r="25"
+         style="fill:#6e5bc7;stroke:#ffffff;stroke-width:3;filter:url(#sombra-2)"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1150,845)"
+         id="g179-86">
+        <g
+           id="icono-CCCPCN-50"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect174-28" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect175-6" />
+          <rect
+             x="-5.6999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect176-0" />
+          <rect
+             x="-0.89999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect177-2" />
+          <rect
+             x="3.9000001"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect178-4" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle178-8" />
+          <rect
+             x="-10.5"
+             y="2.5999999"
+             width="21"
+             height="1.6"
+             rx="0.80000001"
+             style="opacity:0.75"
+             id="rect179-6" />
+        </g>
+      </g>
+      <g
+         id="modelo-CCCPCN-5">
+        <rect
+           x="1152"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1b2638;stroke:#ffffff;stroke-width:2"
+           id="rect180-0" />
+        <text
+           x="1169"
+           y="827.20001"
+           style="font-weight:700;font-size:11.5px;font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;fill:#ffffff"
+           id="text180-9">1015</text>
+      </g>
+      <text
+         id="etiqueta-CCCPCN-0"
+         x="1150"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke"><tspan
+           x="1150"
+           y="892"
+           style="font-weight:700;font-size:15px;letter-spacing:0.3px;fill:#1b2638"
+           id="tspan180-0">SUBCEK</tspan><tspan
+           x="1150"
+           y="909"
+           style="font-weight:400;font-size:11.5px;fill:#5b6779"
+           id="tspan181-6">PE.SUBCEK.MTP01</tspan></text>
+    </g>
   </g>
   <g
+     id="capa-encabezado"
      inkscape:groupmode="layer"
-     id="layer2"
-     inkscape:label="ECI 1015"
-     style="display:inline"
-     transform="translate(-5.1799266,-10.391003)">
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.50980395;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.698039"
-       id="path1-0-9"
-       cx="134.63849"
-       cy="188.33975"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="149.27509"
-       y="160.78864"
-       id="text23-80-9"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="149.27509"
-         y="160.78864">PE.AGEPCN.MTP01</tspan></text>
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.50980395;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.698039"
-       id="path1-0-9-1-5"
-       cx="101.48325"
-       cy="74.433479"
-       rx="5.8244648"
-       ry="6.0552526" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.922163;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="m 106.93911,73.465394 21.84662,-0.11663"
-       id="path31"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="106.82997"
-       y="68.742493"
-       id="text23-80-9-61-2"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7-6-0"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="106.82997"
-         y="68.742493">PE.AGECUN.MTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 97.017715,74.933489 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.382235 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.343525,0.0267 z m 3.016605,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.171855,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.171855,-0.20535 0.171855,-0.45634 z m -1.278705,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.997225,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.807705,-0.0269 v 0.45426 0.45427 l 3.823725,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6-3-3" />
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="110.39839"
-       y="69.345573"
-       id="text23-3-8-0-93-7"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-0-2"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="110.39839"
-         y="69.345573">1015</tspan></text>
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.51121074;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       id="path1-0-9-1"
-       cx="34.205708"
-       cy="62.464546"
-       rx="5.8244648"
-       ry="6.0552526" />
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 130.24311,188.16159 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6" />
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.50980395;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.698039"
-       id="path1-0-9-6"
-       cx="175.7812"
-       cy="187.14932"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="198.92403"
-       y="160.89583"
-       id="text23-80-9-6"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7-5"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="198.92403"
-         y="160.89583">PE.CCCPCNMTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 171.38582,186.97086 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6-8" />
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="147.62361"
-       y="171.02452"
-       id="text23-3-8-0-5"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-8"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="147.62361"
-         y="171.02452">1015</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="193.69519"
-       y="169.84573"
-       id="text23-3-8-0-4"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-4"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="193.69519"
-         y="169.84573">1015</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.854692;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="m 134.41664,164.89052 0.17826,17.74143"
-       id="path27"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.944313;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="m 139.7487,186.76124 30.51234,0.32998"
-       id="path28"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.50980395;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.698039"
-       id="path1-0-9-2"
-       cx="36.4888"
-       cy="194.60997"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="27.12579"
-       y="166.29628"
-       id="text23-80-9-8"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7-2"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="27.12579"
-         y="166.29628">PE.AGECOZ.MTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 32.09343,194.4318 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6-5" />
-    <ellipse
-       style="fill:#877bea;fill-opacity:0.50980395;stroke:#877bea;stroke-width:0.48144542;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:0.698039"
-       id="path1-0-9-62"
-       cx="34.402901"
-       cy="159.43207"
-       rx="5.5204458"
-       ry="5.7044611" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="24.550667"
-       y="137.80145"
-       id="text23-80-9-1"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7-4"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="24.550667"
-         y="137.80145">PE.MODCOZ.MTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 30.007525,159.2539 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6-6" />
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="35.3512"
-       y="145.45189"
-       id="text23-3-8-0-9"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-3"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="35.3512"
-         y="145.45189">1015</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="37.425518"
-       y="176.81233"
-       id="text23-3-8-0-96"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-34"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="37.425518"
-         y="176.81233">1015</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.937089;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="m 41.841583,193.24518 33.047726,-8.39619"
-       id="path23"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.892137;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="M 39.303573,161.98612 75.179618,179.8443"
-       id="path24"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
-    <text
-       xml:space="preserve"
-       style="font-size:4.02047px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="27.511917"
-       y="59.274734"
-       id="text23-80-9-61"
-       transform="scale(0.81002047,1.2345367)"><tspan
-         sodipodi:role="line"
-         id="tspan23-12-7-6"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.02047px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#8a8a8a;fill-opacity:1;stroke:#8a8a8a;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
-         x="27.511917"
-         y="59.274734">PE.YUM.MTP01</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:0.131156"
-       d="m 29.833724,62.871021 c -0.0476,-0.0723 -0.0651,-0.7825 -0.0387,-1.57823 l 0.0479,-1.44679 h 4.38223 4.38223 v 1.55148 1.5515 l -4.34353,0.0268 -4.34352,0.0267 z m 3.0166,-0.72872 c 0,-0.27874 -0.0669,-0.43226 -0.17185,-0.39448 -0.0945,0.034 -0.17186,0.23938 -0.17186,0.45634 0,0.21696 0.0773,0.39448 0.17186,0.39448 0.0945,0 0.17185,-0.20535 0.17185,-0.45634 z m -1.2787,0.14645 c 0.064,-0.0603 0.0106,-0.17132 -0.11874,-0.24663 -0.29813,-0.17358 -0.7558,-0.0263 -0.60929,0.19608 0.12078,0.18332 0.55514,0.21348 0.72803,0.0506 z m 2.99722,-0.0738 c 0,-0.23615 -0.14445,-0.31682 -0.44643,-0.24932 -0.38016,0.085 -0.2976,0.43283 0.10272,0.43283 0.21872,0 0.3437,-0.0667 0.3437,-0.18351 z m 1.37482,-0.006 c 0,-0.19014 -0.39233,-0.34941 -0.58468,-0.23737 -0.24659,0.14362 -0.0867,0.42685 0.24097,0.42685 0.22267,0 0.34371,-0.0667 0.34371,-0.18948 z m 1.33832,-0.0243 c 0.0628,-0.19002 -0.32781,-0.30293 -0.64857,-0.18746 -0.31192,0.11229 -0.071,0.42361 0.29591,0.38245 0.1646,-0.0185 0.3233,-0.10621 0.35266,-0.19499 z m 0.79381,-1.53792 -0.016,-0.40038 -3.80769,-0.0269 -3.8077,-0.0269 v 0.45426 0.45427 l 3.82372,-0.0269 3.82371,-0.0269 z m -5.02569,0.26242 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 2.23408,0 c -0.12642,-0.0467 -0.20375,-0.19238 -0.17185,-0.32378 l 0.058,-0.23892 h 0.42963 0.42963 l 0.058,0.23892 c 0.0496,0.20427 -0.19428,0.40864 -0.48763,0.40864 -0.0473,0 -0.18936,-0.0382 -0.31578,-0.0849 z m 1.29949,-0.0256 c -0.3618,-0.11793 -0.38148,-0.32124 -0.0468,-0.48304 0.33846,-0.16361 0.95343,-0.035 0.95343,0.19943 0,0.24904 -0.51677,0.41069 -0.90666,0.28361 z m -2.32698,-0.2399 c 0.0299,-0.13934 0.13171,-0.25335 0.22623,-0.25335 0.0945,0 0.19632,0.11401 0.22623,0.25335 l 0.0544,0.25336 h -0.2806 -0.28061 z"
-       id="path1-34-53-6-3" />
-    <text
-       xml:space="preserve"
-       style="font-size:2.75932px;line-height:0;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-miterlimit:3.4;stroke-dasharray:none;stroke-opacity:1"
-       x="35.04818"
-       y="58.82597"
-       id="text23-3-8-0-93"
-       transform="scale(0.89286416,1.1199912)"><tspan
-         sodipodi:role="line"
-         id="tspan23-5-2-3-0"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.75932px;line-height:0;font-family:Arial;-inkscape-font-specification:Arial;fill:#150202;fill-opacity:1;stroke:#001002;stroke-width:0.223678;stroke-dasharray:none;stroke-opacity:1"
-         x="35.04818"
-         y="58.82597">1015</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#877bea;stroke-width:0.947928;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.698039"
-       d="m 40.030485,62.498881 23.213152,0.141842"
-       id="path26"
-       inkscape:connector-type="polyline"
-       inkscape:connector-curvature="0" />
+     inkscape:label="Encabezado">
     <rect
-       style="fill:none;fill-opacity:0.698039;stroke:#497eea;stroke-width:0.86412;stroke-miterlimit:3.4;stroke-dasharray:5.18472, 0.86412;stroke-dashoffset:0;stroke-opacity:0.698039"
-       id="rect31"
-       width="229.42787"
-       height="202.69443"
-       x="5.6119866"
-       y="10.823063" />
+       x="0"
+       y="0"
+       width="1600"
+       height="8"
+       style="fill:#0F6B3C"
+       id="rect4" />
+    <rect
+       x="60"
+       y="48"
+       width="6"
+       height="64"
+       rx="3"
+       style="fill:#1E8C52"
+       id="rect5" />
+    <text
+       x="84"
+       y="84"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:34px;font-weight:700;fill:#1B2638"
+       id="text5">ENLACE ECI MPLS</text>
+    <text
+       x="86"
+       y="110"
+       style="font-size:16px;font-family:'Segoe UI', Arial, sans-serif;fill:#5b6779"
+       id="text6">Diagrama de topología de la red de transporte ·EquipoECI-Ribbon</text>
+  </g>
+  <g
+     id="capa-enlaces"
+     inkscape:groupmode="layer"
+     inkscape:label="Enlaces">
+    <path
+       id="enlace-CDCKEK-BLM"
+       d="M 325,205 H 1355"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-BLM"
+       inkscape:connection-start="#circulo-CDCKEK">
+      <title
+         id="title8">CDCKEK ↔ BLM</title>
+    </path>
+    <path
+       id="enlace-BLM-HTGCNC"
+       d="M 1380,230 V 470"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTGCNC"
+       inkscape:connection-start="#circulo-BLM">
+      <title
+         id="title9">BLM ↔ HTGCNC</title>
+    </path>
+    <path
+       id="enlace-HTGCNC-CDCRMY"
+       d="m 1369.7972,517.82289 -70.7494,158.26073"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CDCRMY"
+       inkscape:connection-start="#circulo-HTGCNC">
+      <title
+         id="title10">HTGCNC ↔ CDCRMY</title>
+    </path>
+    <path
+       id="enlace-CDCRMY-HTMPCN"
+       d="M 1263.9249,700.8992 924.91998,728.0073"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTMPCN"
+       inkscape:connection-start="#circulo-CDCRMY">
+      <title
+         id="title11">CDCRMY ↔ HTMPCN</title>
+    </path>
+    <path
+       id="enlace-HTMPCN-HTMCOZ"
+       d="M 875.7465,736.06337 464.2535,838.93662"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTMCOZ"
+       inkscape:connection-start="#circulo-HTMPCN">
+      <title
+         id="title12">HTMPCN ↔ HTMCOZ</title>
+    </path>
+    <path
+       id="enlace-HTMPCN-ZDDRIV"
+       d="M 900,705 V 600"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-ZDDRIV"
+       inkscape:connection-start="#circulo-HTMPCN">
+      <title
+         id="title13">HTMPCN ↔ ZDDRIV</title>
+    </path>
+    <path
+       id="enlace-HTMPCN-SUBTUM"
+       d="M 875.7465,723.93662 464.2535,621.06337"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-SUBTUM"
+       inkscape:connection-start="#circulo-HTMPCN">
+      <title
+         id="title14">HTMPCN ↔ SUBTUM</title>
+    </path>
+    <path
+       id="enlace-SUBTUM-AGETUM"
+       d="M 415,615 H 195"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-AGETUM"
+       inkscape:connection-start="#circulo-SUBTUM">
+      <title
+         id="title15">SUBTUM ↔ AGETUM</title>
+    </path>
+    <path
+       id="enlace-PCN-SUBTUM"
+       d="M 440,705 V 640"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-SUBTUM"
+       inkscape:connection-start="#circulo-PCN">
+      <title
+         id="title16">PCN ↔ SUBTUM</title>
+    </path>
+    <path
+       id="enlace-PCN-HTMPCN"
+       d="M 465,730 H 875"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTMPCN"
+       inkscape:connection-start="#circulo-PCN">
+      <title
+         id="title17">PCN ↔ HTMPCN</title>
+    </path>
+    <path
+       id="enlace-HTMPCN-NIZ"
+       d="M 877.73737,718.6267 462.26263,506.3733"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-NIZ"
+       inkscape:connection-start="#circulo-HTMPCN">
+      <title
+         id="title18">HTMPCN ↔ NIZ</title>
+    </path>
+    <path
+       id="enlace-NIZ-CTGNIZ"
+       d="M 415,495 H 195"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CTGNIZ"
+       inkscape:connection-start="#circulo-NIZ">
+      <title
+         id="title19">NIZ ↔ CTGNIZ</title>
+    </path>
+    <path
+       id="enlace-CDCNIZ-CTGCNC"
+       d="m 465,300 h 730"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CTGCNC"
+       inkscape:connection-start="#circulo-CDCNIZ">
+      <title
+         id="title20">CDCNIZ ↔ CTGCNC</title>
+    </path>
+    <path
+       id="enlace-CTGCNC-HTGCNC"
+       d="m 1235.8579,319.32682 128.2842,156.34636"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTGCNC"
+       inkscape:connection-start="#circulo-CTGCNC">
+      <title
+         id="title21">CTGCNC ↔ HTGCNC</title>
+    </path>
+    <path
+       id="enlace-HTGCNC-SACCNC"
+       d="M 1356.2832,487.09441 1133.7168,412.90559"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-SACCNC"
+       inkscape:connection-start="#circulo-HTGCNC">
+      <title
+         id="title22">HTGCNC ↔ SACCNC</title>
+    </path>
+    <path
+       id="enlace-SACCNC-CCDCNC"
+       d="M 1085.113,402.62981 924.88702,387.37019"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CCDCNC"
+       inkscape:connection-start="#circulo-SACCNC">
+      <title
+         id="title23">SACCNC ↔ CCDCNC</title>
+    </path>
+    <path
+       id="enlace-NIZ-SACCNC"
+       d="M 464.77726,491.67171 1085.2227,408.32829"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-SACCNC"
+       inkscape:connection-start="#circulo-NIZ">
+      <title
+         id="title24">NIZ ↔ SACCNC</title>
+    </path>
+    <path
+       id="enlace-HTGCNC-NIZ"
+       d="M 1355,495 H 465"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-NIZ"
+       inkscape:connection-start="#circulo-HTGCNC">
+      <title
+         id="title25">HTGCNC ↔ NIZ</title>
+    </path>
+    <path
+       id="enlace-SUBKHN-HTGCNC"
+       d="m 1173.6121,566.78711 182.7758,-63.57422"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTGCNC"
+       inkscape:connection-start="#circulo-SUBKHN">
+      <title
+         id="title26">SUBKHN ↔ HTGCNC</title>
+    </path>
+    <path
+       id="enlace-CDCNIZ-NIZ"
+       d="M 440,325 V 470"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-NIZ"
+       inkscape:connection-start="#circulo-CDCNIZ">
+      <title
+         id="title27">CDCNIZ ↔ NIZ</title>
+    </path>
+    <path
+       id="enlace-CDCNIZ-BLM"
+       d="M 464.87299,297.48624 1355.127,207.51376"
+       style="fill:none;stroke:#2563a8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-BLM"
+       inkscape:connection-start="#circulo-CDCNIZ">
+      <title
+         id="title28">CDCNIZ ↔ BLM</title>
+    </path>
+    <path
+       id="enlace-AGECUN-CCDCNC"
+       d="M 685,385 H 875"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CCDCNC"
+       inkscape:connection-start="#circulo-AGECUN">
+      <title
+         id="title29">AGECUN ↔ CCDCNC</title>
+    </path>
+    <path
+       id="enlace-HTMPCN-AGEPCN"
+       d="m 900,755 v 65"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-AGEPCN"
+       inkscape:connection-start="#circulo-HTMPCN">
+      <title
+         id="title30">HTMPCN ↔ AGEPCN</title>
+    </path>
+    <path
+       id="enlace-AGEPCN-CCCPCN"
+       d="m 924.99878,845.19854 193.55492,1.53718"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CCCPCN"
+       inkscape:connection-start="#circulo-AGEPCN">
+      <title
+         id="title31">AGEPCN ↔ CCCPCN</title>
+    </path>
+    <path
+       id="enlace-AGEPCN-CCCPCN-8"
+       d="m 1335.6538,844.08819 h 100.3971"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0">
+      <title
+         id="title31-9">AGEPCN ↔ CCCPCN</title>
+    </path>
+    <path
+       id="enlace-AGEPCN-CCCPCN-8-1"
+       d="m 1462.6632,656.69264 -0.091,157.1062"
+       style="display:inline;fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#nodo-CCCPCN-85"
+       inkscape:connection-start="#nodo-CCCPCN-8">
+      <title
+         id="title31-9-8">AGEPCN ↔ CCCPCN</title>
+    </path>
+    <path
+       id="enlace-AGEPCN-CCCPCN-8-1-6"
+       d="m 1393.2596,515.63371 48.1529,88.02323"
+       style="display:inline;fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#nodo-CCCPCN-8">
+      <title
+         id="title31-9-8-0">AGEPCN ↔ CCCPCN</title>
+    </path>
+    <path
+       id="enlace-AGECOZ-HTMCOZ"
+       d="m 195,845 220,0"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTMCOZ"
+       inkscape:connection-start="#circulo-AGECOZ">
+      <title
+         id="title32">AGECOZ ↔ HTMCOZ</title>
+    </path>
+    <path
+       id="enlace-MODCOZ-HTMCOZ"
+       d="m 193.00033,739.79644 223.99934,95.40712"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-HTMCOZ"
+       inkscape:connection-start="#circulo-MODCOZ">
+      <title
+         id="title33">MODCOZ ↔ HTMCOZ</title>
+    </path>
+    <path
+       id="enlace-YUM-CDCNIZ"
+       d="m 195,300 220,0"
+       style="fill:none;stroke:#6e5bc7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.85"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#circulo-CDCNIZ"
+       inkscape:connection-start="#circulo-YUM">
+      <title
+         id="title34">YUM ↔ CDCNIZ</title>
+    </path>
+  </g>
+  <g
+     id="capa-nodos"
+     inkscape:groupmode="layer"
+     inkscape:label="Nodos">
+    <g
+       id="nodo-CDCKEK"
+       inkscape:label="PE.CDCKEK.MTP01">
+      <title
+         id="title35">PE.CDCKEK.MTP01</title>
+      <circle
+         cx="300"
+         cy="205"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle35" />
+      <circle
+         id="circulo-CDCKEK"
+         cx="300"
+         cy="205"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(300 205)"
+         id="g40">
+        <g
+           id="icono-CDCKEK"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect35" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect36" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect37" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect38" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect39" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle39" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect40" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-CDCKEK"
+         x="300"
+         y="252"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="300"
+           y="252"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan40">CDCKEK</tspan><tspan
+           x="300"
+           y="269"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan41">PE.CDCKEK.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-BLM"
+       inkscape:label="PE.BLM.MTP01">
+      <title
+         id="title41">PE.BLM.MTP01</title>
+      <circle
+         cx="1380"
+         cy="205"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle41" />
+      <circle
+         id="circulo-BLM"
+         cx="1380"
+         cy="205"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1380 205)"
+         id="g46">
+        <g
+           id="icono-BLM"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect41" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect42" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect43" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect44" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect45" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle45" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect46" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-BLM"
+         x="1419"
+         y="203"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="1419"
+           y="203"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan46">BLM</tspan><tspan
+           x="1419"
+           y="220"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan47">PE.BLM.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-YUM"
+       inkscape:label="PE.YUM.MTP01">
+      <title
+         id="title47">PE.YUM.MTP01</title>
+      <circle
+         cx="170"
+         cy="300"
+         r="31"
+         style="fill:#6E5BC7;fill-opacity:0.14"
+         id="circle47" />
+      <circle
+         id="circulo-YUM"
+         cx="170"
+         cy="300"
+         r="25"
+         style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(170 300)"
+         id="g52">
+        <g
+           id="icono-YUM"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect47" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect48" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect49" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect50" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect51" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle51" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect52" />
+        </g>
+      </g>
+      <g
+         id="modelo-YUM">
+        <rect
+           x="172"
+           y="268"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect53" />
+        <text
+           x="189"
+           y="282.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text53">1015</text>
+      </g>
+      <text
+         id="etiqueta-YUM"
+         x="170"
+         y="347"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="170"
+           y="347"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan53">YUM</tspan><tspan
+           x="170"
+           y="364"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan54">PE.YUM.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CDCNIZ"
+       inkscape:label="PE.CDCNIZ.MTP01">
+      <title
+         id="title54">PE.CDCNIZ.MTP01</title>
+      <circle
+         cx="440"
+         cy="300"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle54" />
+      <circle
+         id="circulo-CDCNIZ"
+         cx="440"
+         cy="300"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(440 300)"
+         id="g59">
+        <g
+           id="icono-CDCNIZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect54" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect55" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect56" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect57" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect58" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle58" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect59" />
+        </g>
+      </g>
+      <g
+         id="modelo-CDCNIZ">
+        <rect
+           x="442"
+           y="268"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect60" />
+        <text
+           x="459"
+           y="282.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text60">1200</text>
+      </g>
+      <text
+         id="etiqueta-CDCNIZ"
+         x="454"
+         y="345"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="454"
+           y="345"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan60">CDCNIZ</tspan><tspan
+           x="454"
+           y="362"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan61">PE.CDCNIZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CTGCNC"
+       inkscape:label="PE.CTGCNC.MTP01">
+      <title
+         id="title61">PE.CTGCNC.MTP01</title>
+      <circle
+         cx="1220"
+         cy="300"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle61" />
+      <circle
+         id="circulo-CTGCNC"
+         cx="1220"
+         cy="300"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1220 300)"
+         id="g66">
+        <g
+           id="icono-CTGCNC"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect61" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect62" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect63" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect64" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect65" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle65" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect66" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-CTGCNC"
+         x="1206"
+         y="345"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:end;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="1206"
+           y="345"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan66">CTGCNC</tspan><tspan
+           x="1206"
+           y="362"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan67">PE.CTGCNC.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-AGECUN"
+       inkscape:label="PE.AGECUN.MTP01">
+      <title
+         id="title67">PE.AGECUN.MTP01</title>
+      <circle
+         cx="660"
+         cy="385"
+         r="31"
+         style="fill:#6E5BC7;fill-opacity:0.14"
+         id="circle67" />
+      <circle
+         id="circulo-AGECUN"
+         cx="660"
+         cy="385"
+         r="25"
+         style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(660 385)"
+         id="g72">
+        <g
+           id="icono-AGECUN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect67" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect68" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect69" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect70" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect71" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle71" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect72" />
+        </g>
+      </g>
+      <g
+         id="modelo-AGECUN">
+        <rect
+           x="662"
+           y="353"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect73" />
+        <text
+           x="679"
+           y="367.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text73">1015</text>
+      </g>
+      <text
+         id="etiqueta-AGECUN"
+         x="660"
+         y="432"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="660"
+           y="432"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan73">AGECUN</tspan><tspan
+           x="660"
+           y="449"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan74">PE.AGECUN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CCDCNC"
+       inkscape:label="PE.CCDCNC.MTP01">
+      <title
+         id="title74">PE.CCDCNC.MTP01</title>
+      <circle
+         cx="900"
+         cy="385"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle74" />
+      <circle
+         id="circulo-CCDCNC"
+         cx="900"
+         cy="385"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(900 385)"
+         id="g79">
+        <g
+           id="icono-CCDCNC"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect74" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect75" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect76" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect77" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect78" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle78" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect79" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-CCDCNC"
+         x="900"
+         y="330"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="900"
+           y="330"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan79">CCDCNC</tspan><tspan
+           x="900"
+           y="347"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan80">PE.CCDCNC.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-SACCNC"
+       inkscape:label="PE.SACCNC.MTP01">
+      <title
+         id="title80">PE.SACCNC.MTP01</title>
+      <circle
+         cx="1110"
+         cy="405"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle80" />
+      <circle
+         id="circulo-SACCNC"
+         cx="1110"
+         cy="405"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1110 405)"
+         id="g85">
+        <g
+           id="icono-SACCNC"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect80" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect81" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect82" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect83" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect84" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle84" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect85" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-SACCNC"
+         x="1110"
+         y="452"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="1110"
+           y="452"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan85">SACCNC</tspan><tspan
+           x="1110"
+           y="469"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan86">PE.SACCNC.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CTGNIZ"
+       inkscape:label="PE.CTGNIZ.MTP01">
+      <title
+         id="title86">PE.CTGNIZ.MTP01</title>
+      <circle
+         cx="170"
+         cy="495"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle86" />
+      <circle
+         id="circulo-CTGNIZ"
+         cx="170"
+         cy="495"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(170 495)"
+         id="g91">
+        <g
+           id="icono-CTGNIZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect86" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect87" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect88" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect89" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect90" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle90" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect91" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-CTGNIZ"
+         x="170"
+         y="542"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="170"
+           y="542"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan91">CTGNIZ</tspan><tspan
+           x="170"
+           y="559"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan92">PE.CTGNIZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-NIZ"
+       inkscape:label="PE.NIZ.MTP01">
+      <title
+         id="title92">PE.NIZ.MTP01</title>
+      <circle
+         cx="440"
+         cy="495"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle92" />
+      <circle
+         id="circulo-NIZ"
+         cx="440"
+         cy="495"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(440 495)"
+         id="g97">
+        <g
+           id="icono-NIZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect92" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect93" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect94" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect95" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect96" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle96" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect97" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-NIZ"
+         x="440"
+         y="542"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="440"
+           y="542"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan97">NIZ</tspan><tspan
+           x="440"
+           y="559"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan98">PE.NIZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-HTGCNC"
+       inkscape:label="PE.HTGCNC.MTP01">
+      <title
+         id="title98">PE.HTGCNC.MTP01</title>
+      <circle
+         cx="1380"
+         cy="495"
+         r="31"
+         style="fill:#C9671A;fill-opacity:0.14"
+         id="circle98" />
+      <circle
+         id="circulo-HTGCNC"
+         cx="1380"
+         cy="495"
+         r="25"
+         style="fill:#C9671A;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1380 495)"
+         id="g103">
+        <g
+           id="icono-HTGCNC"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect98" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect99" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect100" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect101" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect102" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle102" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect103" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-HTGCNC"
+         x="1419"
+         y="493"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="1419"
+           y="493"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan103">HTGCNC</tspan><tspan
+           x="1419"
+           y="510"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan104">PE.HTGCNC.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-SUBKHN"
+       inkscape:label="PE.SUBKHN.MTP01">
+      <title
+         id="title104">PE.SUBKHN.MTP01</title>
+      <circle
+         cx="1150"
+         cy="575"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle104" />
+      <circle
+         id="circulo-SUBKHN"
+         cx="1150"
+         cy="575"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1150 575)"
+         id="g109">
+        <g
+           id="icono-SUBKHN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect104" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect105" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect106" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect107" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect108" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle108" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect109" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-SUBKHN"
+         x="1150"
+         y="622"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="1150"
+           y="622"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan109">SUBKHN</tspan><tspan
+           x="1150"
+           y="639"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan110">PE.SUBKHN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-ZDDRIV"
+       inkscape:label="PE.ZDDRIV.MTP01">
+      <title
+         id="title110">PE.ZDDRIV.MTP01</title>
+      <circle
+         cx="900"
+         cy="575"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle110" />
+      <circle
+         id="circulo-ZDDRIV"
+         cx="900"
+         cy="575"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(900 575)"
+         id="g115">
+        <g
+           id="icono-ZDDRIV"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect110" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect111" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect112" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect113" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect114" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle114" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect115" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-ZDDRIV"
+         x="939"
+         y="573"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="939"
+           y="573"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan115">ZDDRIV</tspan><tspan
+           x="939"
+           y="590"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan116">PE.ZDDRIV.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-AGETUM"
+       inkscape:label="PE.AGETUM.MTP01">
+      <title
+         id="title116">PE.AGETUM.MTP01</title>
+      <circle
+         cx="170"
+         cy="615"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle116" />
+      <circle
+         id="circulo-AGETUM"
+         cx="170"
+         cy="615"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(170 615)"
+         id="g121">
+        <g
+           id="icono-AGETUM"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect116" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect117" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect118" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect119" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect120" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle120" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect121" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-AGETUM"
+         x="170"
+         y="662"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="170"
+           y="662"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan122">AGETUM</tspan><tspan
+           x="170"
+           y="679"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan123">PE.AGETUM.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-SUBTUM"
+       inkscape:label="PE.SUBTUM.MTP01">
+      <title
+         id="title123">PE.SUBTUM.MTP01</title>
+      <circle
+         cx="440"
+         cy="615"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle123" />
+      <circle
+         id="circulo-SUBTUM"
+         cx="440"
+         cy="615"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(440 615)"
+         id="g128">
+        <g
+           id="icono-SUBTUM"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect123" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect124" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect125" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect126" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect127" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle127" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect128" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-SUBTUM"
+         x="454"
+         y="660"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="454"
+           y="660"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan128">SUBTUM</tspan><tspan
+           x="454"
+           y="677"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan129">PE.SUBTUM.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-MODCOZ"
+       inkscape:label="PE.MODCOZ.MTP01">
+      <title
+         id="title129">PE.MODCOZ.MTP01</title>
+      <circle
+         cx="170"
+         cy="730"
+         r="31"
+         style="fill:#6E5BC7;fill-opacity:0.14"
+         id="circle129" />
+      <circle
+         id="circulo-MODCOZ"
+         cx="170"
+         cy="730"
+         r="25"
+         style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(170 730)"
+         id="g134">
+        <g
+           id="icono-MODCOZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect129" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect130" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect131" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect132" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect133" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle133" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect134" />
+        </g>
+      </g>
+      <g
+         id="modelo-MODCOZ">
+        <rect
+           x="172"
+           y="698"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect135" />
+        <text
+           x="189"
+           y="712.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text135">1015</text>
+      </g>
+      <text
+         id="etiqueta-MODCOZ"
+         x="170"
+         y="777"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="170"
+           y="777"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan135">MODCOZ</tspan><tspan
+           x="170"
+           y="794"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan136">PE.MODCOZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-PCN"
+       inkscape:label="PE.PCN.MTP01">
+      <title
+         id="title136">PE.PCN.MTP01</title>
+      <circle
+         cx="440"
+         cy="730"
+         r="31"
+         style="fill:#2563A8;fill-opacity:0.14"
+         id="circle136" />
+      <circle
+         id="circulo-PCN"
+         cx="440"
+         cy="730"
+         r="25"
+         style="fill:#2563A8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(440 730)"
+         id="g141">
+        <g
+           id="icono-PCN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect136" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect137" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect138" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect139" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect140" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle140" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect141" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-PCN"
+         x="440"
+         y="777"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="440"
+           y="777"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan141">PCN</tspan><tspan
+           x="440"
+           y="794"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan142">PE.PCN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-HTMPCN"
+       inkscape:label="PE.HTMPCN.MTP01">
+      <title
+         id="title142">PE.HTMPCN.MTP01</title>
+      <circle
+         cx="900"
+         cy="730"
+         r="31"
+         style="fill:#C9671A;fill-opacity:0.14"
+         id="circle142" />
+      <circle
+         id="circulo-HTMPCN"
+         cx="900"
+         cy="730"
+         r="25"
+         style="fill:#C9671A;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(900 730)"
+         id="g147">
+        <g
+           id="icono-HTMPCN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect142" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect143" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect144" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect145" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect146" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle146" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect147" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-HTMPCN"
+         x="914"
+         y="775"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="914"
+           y="775"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan147">HTMPCN</tspan><tspan
+           x="914"
+           y="792"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan148">PE.HTMPCN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CDCRMY"
+       inkscape:label="PE.CDCRMY.MTP01"
+       transform="translate(-91.155071,-31.093492)">
+      <title
+         id="title148">PE.CDCRMY.MTP01</title>
+      <circle
+         cx="1380"
+         cy="730"
+         r="31"
+         style="fill:#2563a8;fill-opacity:0.14"
+         id="circle148" />
+      <circle
+         id="circulo-CDCRMY"
+         cx="1380"
+         cy="730"
+         r="25"
+         style="fill:#2563a8;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1380,730)"
+         id="g153">
+        <g
+           id="icono-CDCRMY"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect148" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect149" />
+          <rect
+             x="-5.6999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect150" />
+          <rect
+             x="-0.89999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect151" />
+          <rect
+             x="3.9000001"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect152" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle152" />
+          <rect
+             x="-10.5"
+             y="2.5999999"
+             width="21"
+             height="1.6"
+             rx="0.80000001"
+             style="opacity:0.75"
+             id="rect153" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-CDCRMY"
+         x="1380"
+         y="777"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke"><tspan
+           x="1380"
+           y="777"
+           style="font-weight:700;font-size:15px;letter-spacing:0.3px;fill:#1b2638"
+           id="tspan153">CDCRMY</tspan><tspan
+           x="1380"
+           y="794"
+           style="font-weight:400;font-size:11.5px;fill:#5b6779"
+           id="tspan154">PE.CDCRMY.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-HTMCOZ"
+       inkscape:label="PE.HTMCOZ.MTP01">
+      <title
+         id="title154">PE.HTMCOZ.MTP01</title>
+      <circle
+         cx="440"
+         cy="845"
+         r="31"
+         style="fill:#C9671A;fill-opacity:0.14"
+         id="circle154" />
+      <circle
+         id="circulo-HTMCOZ"
+         cx="440"
+         cy="845"
+         r="25"
+         style="fill:#C9671A;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(440 845)"
+         id="g159">
+        <g
+           id="icono-HTMCOZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect154" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect155" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect156" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect157" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect158" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle158" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect159" />
+        </g>
+      </g>
+      <text
+         id="etiqueta-HTMCOZ"
+         x="440"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="440"
+           y="892"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan159">HTMCOZ</tspan><tspan
+           x="440"
+           y="909"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan160">PE.HTMCOZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-AGECOZ"
+       inkscape:label="PE.AGECOZ.MTP01">
+      <title
+         id="title160">PE.AGECOZ.MTP01</title>
+      <circle
+         cx="170"
+         cy="845"
+         r="31"
+         style="fill:#6E5BC7;fill-opacity:0.14"
+         id="circle160" />
+      <circle
+         id="circulo-AGECOZ"
+         cx="170"
+         cy="845"
+         r="25"
+         style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(170 845)"
+         id="g165">
+        <g
+           id="icono-AGECOZ"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect160" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect161" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect162" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect163" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect164" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle164" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect165" />
+        </g>
+      </g>
+      <g
+         id="modelo-AGECOZ">
+        <rect
+           x="172"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect166" />
+        <text
+           x="189"
+           y="827.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text166">1015</text>
+      </g>
+      <text
+         id="etiqueta-AGECOZ"
+         x="170"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="170"
+           y="892"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan166">AGECOZ</tspan><tspan
+           x="170"
+           y="909"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan167">PE.AGECOZ.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-AGEPCN"
+       inkscape:label="PE.AGEPCN.MTP01">
+      <title
+         id="title167">PE.AGEPCN.MTP01</title>
+      <circle
+         cx="900"
+         cy="845"
+         r="31"
+         style="fill:#6E5BC7;fill-opacity:0.14"
+         id="circle167" />
+      <circle
+         id="circulo-AGEPCN"
+         cx="900"
+         cy="845"
+         r="25"
+         style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(900 845)"
+         id="g172">
+        <g
+           id="icono-AGEPCN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect167" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect168" />
+          <rect
+             x="-5.7"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect169" />
+          <rect
+             x="-0.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect170" />
+          <rect
+             x="3.9"
+             y="-4.5"
+             width="3.6"
+             height="3.4"
+             rx="0.5"
+             id="rect171" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle171" />
+          <rect
+             x="-10.5"
+             y="2.6"
+             width="21"
+             height="1.6"
+             rx="0.8"
+             style="opacity:0.75"
+             id="rect172" />
+        </g>
+      </g>
+      <g
+         id="modelo-AGEPCN">
+        <rect
+           x="902"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1B2638;stroke:#ffffff;stroke-width:2"
+           id="rect173" />
+        <text
+           x="919"
+           y="827.2"
+           style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+           id="text173">1015</text>
+      </g>
+      <text
+         id="etiqueta-AGEPCN"
+         x="900"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round"><tspan
+           x="900"
+           y="892"
+           style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px"
+           id="tspan173">AGEPCN</tspan><tspan
+           x="900"
+           y="909"
+           style="font-size:11.5px;font-weight:400;fill:#5B6779"
+           id="tspan174">PE.AGEPCN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CCCPCN"
+       inkscape:label="PE.CCCPCN.MTP01"
+       transform="translate(-6.4475348,1.9342604)">
+      <title
+         id="title174">PE.CCCPCN.MTP01</title>
+      <circle
+         cx="1150"
+         cy="845"
+         r="31"
+         style="fill:#6e5bc7;fill-opacity:0.14"
+         id="circle174" />
+      <circle
+         id="circulo-CCCPCN"
+         cx="1150"
+         cy="845"
+         r="25"
+         style="fill:#6e5bc7;stroke:#ffffff;stroke-width:3"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1150,845)"
+         id="g179">
+        <g
+           id="icono-CCCPCN"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect174" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect175" />
+          <rect
+             x="-5.6999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect176" />
+          <rect
+             x="-0.89999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect177" />
+          <rect
+             x="3.9000001"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect178" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle178" />
+          <rect
+             x="-10.5"
+             y="2.5999999"
+             width="21"
+             height="1.6"
+             rx="0.80000001"
+             style="opacity:0.75"
+             id="rect179" />
+        </g>
+      </g>
+      <g
+         id="modelo-CCCPCN">
+        <rect
+           x="1152"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1b2638;stroke:#ffffff;stroke-width:2"
+           id="rect180" />
+        <text
+           x="1169"
+           y="827.20001"
+           style="font-weight:700;font-size:11.5px;font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;fill:#ffffff"
+           id="text180">1015</text>
+      </g>
+      <text
+         id="etiqueta-CCCPCN"
+         x="1150"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke"><tspan
+           x="1150"
+           y="892"
+           style="font-weight:700;font-size:15px;letter-spacing:0.3px;fill:#1b2638"
+           id="tspan180">CCCPCN</tspan><tspan
+           x="1150"
+           y="909"
+           style="font-weight:400;font-size:11.5px;fill:#5b6779"
+           id="tspan181">PE.CCCPCN.MTP01</tspan></text>
+    </g>
+    <g
+       id="nodo-CCCPCN-8"
+       inkscape:label="PE.CCCPCN.MTP01"
+       transform="translate(313.21048,-219.30195)">
+      <title
+         id="title174-8">PE.CCCPCN.MTP01</title>
+      <circle
+         cx="1150"
+         cy="845"
+         r="31"
+         style="fill:#6e5bc7;fill-opacity:0.14"
+         id="circle174-2" />
+      <circle
+         id="circulo-CCCPCN-4"
+         cx="1150"
+         cy="845"
+         r="25"
+         style="fill:#6e5bc7;stroke:#ffffff;stroke-width:3;filter:url(#sombra-9)"
+         filter="url(#sombra)" />
+      <g
+         transform="translate(1150,845)"
+         id="g179-5">
+        <g
+           id="icono-CCCPCN-5"
+           style="fill:#ffffff">
+          <rect
+             x="-14"
+             y="-8.5"
+             width="28"
+             height="17"
+             rx="2.5"
+             style="fill:none;stroke:#ffffff;stroke-width:2"
+             id="rect174-1" />
+          <rect
+             x="-10.5"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect175-7" />
+          <rect
+             x="-5.6999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect176-1" />
+          <rect
+             x="-0.89999998"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect177-1" />
+          <rect
+             x="3.9000001"
+             y="-4.5"
+             width="3.5999999"
+             height="3.4000001"
+             rx="0.5"
+             id="rect178-5" />
+          <circle
+             cx="10.2"
+             cy="-2.8"
+             r="1.3"
+             id="circle178-2" />
+          <rect
+             x="-10.5"
+             y="2.5999999"
+             width="21"
+             height="1.6"
+             rx="0.80000001"
+             style="opacity:0.75"
+             id="rect179-7" />
+        </g>
+      </g>
+      <g
+         id="modelo-CCCPCN-6">
+        <rect
+           x="1152"
+           y="813"
+           width="34"
+           height="20"
+           rx="10"
+           style="fill:#1b2638;stroke:#ffffff;stroke-width:2"
+           id="rect180-1" />
+        <text
+           x="1169"
+           y="827.20001"
+           style="font-weight:700;font-size:11.5px;font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;fill:#ffffff"
+           id="text180-4">1015</text>
+      </g>
+      <text
+         id="etiqueta-CCCPCN-2"
+         x="1150"
+         y="892"
+         style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round;paint-order:stroke"><tspan
+           x="1150"
+           y="892"
+           style="font-weight:700;font-size:15px;letter-spacing:0.3px;fill:#1b2638"
+           id="tspan180-3">MODPAM</tspan><tspan
+           x="1150"
+           y="909"
+           style="font-weight:400;font-size:11.5px;fill:#5b6779"
+           id="tspan181-2">PE.MODPAM.MTP01</tspan></text>
+    </g>
+  </g>
+  <g
+     id="capa-simbologia"
+     inkscape:groupmode="layer"
+     inkscape:label="Simbología"
+     transform="translate(60 965)">
+    <rect
+       x="0"
+       y="-34"
+       width="1480"
+       height="68"
+       rx="10"
+       style="fill:#ffffff;stroke:#D5DCE5;stroke-width:1"
+       id="rect181" />
+    <text
+       x="24"
+       y="5"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638;font-size:12px;font-weight:700;fill:#5B6779;letter-spacing:1.4px"
+       id="text181">SIMBOLOGÍA</text>
+    <circle
+       cx="175"
+       cy="0"
+       r="14"
+       style="fill:#2563A8;stroke:#ffffff;stroke-width:2"
+       id="circle181" />
+    <g
+       transform="translate(175 0) scale(0.6)"
+       id="g187">
+      <g
+         id="icono-leyenda-175"
+         style="fill:#ffffff">
+        <rect
+           x="-14"
+           y="-8.5"
+           width="28"
+           height="17"
+           rx="2.5"
+           style="fill:none;stroke:#ffffff;stroke-width:2"
+           id="rect182" />
+        <rect
+           x="-10.5"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect183" />
+        <rect
+           x="-5.7"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect184" />
+        <rect
+           x="-0.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect185" />
+        <rect
+           x="3.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect186" />
+        <circle
+           cx="10.2"
+           cy="-2.8"
+           r="1.3"
+           id="circle186" />
+        <rect
+           x="-10.5"
+           y="2.6"
+           width="21"
+           height="1.6"
+           rx="0.8"
+           style="opacity:0.75"
+           id="rect187" />
+      </g>
+    </g>
+    <text
+       x="197"
+       y="5"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638"
+       id="text187">Nodo PE (14)</text>
+    <circle
+       cx="335"
+       cy="0"
+       r="14"
+       style="fill:#C9671A;stroke:#ffffff;stroke-width:2"
+       id="circle187" />
+    <g
+       transform="translate(335 0) scale(0.6)"
+       id="g193">
+      <g
+         id="icono-leyenda-335"
+         style="fill:#ffffff">
+        <rect
+           x="-14"
+           y="-8.5"
+           width="28"
+           height="17"
+           rx="2.5"
+           style="fill:none;stroke:#ffffff;stroke-width:2"
+           id="rect188" />
+        <rect
+           x="-10.5"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect189" />
+        <rect
+           x="-5.7"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect190" />
+        <rect
+           x="-0.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect191" />
+        <rect
+           x="3.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect192" />
+        <circle
+           cx="10.2"
+           cy="-2.8"
+           r="1.3"
+           id="circle192" />
+        <rect
+           x="-10.5"
+           y="2.6"
+           width="21"
+           height="1.6"
+           rx="0.8"
+           style="opacity:0.75"
+           id="rect193" />
+      </g>
+    </g>
+    <text
+       x="357"
+       y="5"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638"
+       id="text193">Nodo concentrador (3)</text>
+    <circle
+       cx="550"
+       cy="0"
+       r="14"
+       style="fill:#6E5BC7;stroke:#ffffff;stroke-width:2"
+       id="circle193" />
+    <g
+       transform="translate(550 0) scale(0.6)"
+       id="g199">
+      <g
+         id="icono-leyenda-550"
+         style="fill:#ffffff">
+        <rect
+           x="-14"
+           y="-8.5"
+           width="28"
+           height="17"
+           rx="2.5"
+           style="fill:none;stroke:#ffffff;stroke-width:2"
+           id="rect194" />
+        <rect
+           x="-10.5"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect195" />
+        <rect
+           x="-5.7"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect196" />
+        <rect
+           x="-0.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect197" />
+        <rect
+           x="3.9"
+           y="-4.5"
+           width="3.6"
+           height="3.4"
+           rx="0.5"
+           id="rect198" />
+        <circle
+           cx="10.2"
+           cy="-2.8"
+           r="1.3"
+           id="circle198" />
+        <rect
+           x="-10.5"
+           y="2.6"
+           width="21"
+           height="1.6"
+           rx="0.8"
+           style="opacity:0.75"
+           id="rect199" />
+      </g>
+    </g>
+    <text
+       x="572"
+       y="5"
+       style="font-size:13px;font-family:'Segoe UI', Arial, sans-serif;fill:#1b2638"
+       id="text199">Nodo de acceso (9)</text>
+    <rect
+       x="728"
+       y="-10"
+       width="34"
+       height="20"
+       rx="10"
+       style="fill:#1B2638"
+       id="rect200" />
+    <text
+       x="745"
+       y="4.2"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle"
+       id="text200">1015</text>
+    <text
+       x="771"
+       y="5"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638"
+       id="text201">Modelo del equipo</text>
+    <path
+       d="M 940,0 L 986,0"
+       style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round"
+       id="path201" />
+    <text
+       x="998"
+       y="5"
+       style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638"
+       id="text202">Enlace troncal MPLS (21)</text>
+    <path
+       d="M 1190,0 L 1236,0"
+       style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-dasharray:none"
+       id="path202" />
+    <text
+       x="1248"
+       y="5"
+       style="font-size:13px;font-family:'Segoe UI', Arial, sans-serif;fill:#1b2638"
+       id="text203">Enlace de acceso (9)</text>
   </g>
 </svg>

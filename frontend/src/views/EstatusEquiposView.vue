@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { estatusEquiposApi, type EstatusEquiposResponse } from '@/services/api'
 
 const data = ref<EstatusEquiposResponse | null>(null)
@@ -8,8 +8,12 @@ const error = ref('')
 const search = ref('')
 const filtro = ref<'todos' | 'sin-respuesta'>('todos')
 
-async function load() {
-  loading.value = true
+// El backend hace ping a todos los equipos cada minuto; la página se refresca al mismo ritmo.
+const REFRESCO_MS = 60_000
+let temporizador: ReturnType<typeof setInterval> | undefined
+
+async function load(silencioso = false) {
+  if (!silencioso) loading.value = true
   error.value = ''
   try {
     data.value = await estatusEquiposApi.list()
@@ -19,6 +23,27 @@ async function load() {
     loading.value = false
   }
 }
+
+// "Actualizar ping": el backend vuelve a hacer ping a todas las IPs en ese momento.
+const actualizando = ref(false)
+
+async function actualizarPing() {
+  actualizando.value = true
+  error.value = ''
+  try {
+    data.value = await estatusEquiposApi.actualizarPing()
+  } catch {
+    error.value = 'No se pudo actualizar el ping. ¿Está corriendo el backend?'
+  } finally {
+    actualizando.value = false
+  }
+}
+
+const revisado = computed(() =>
+  data.value?.revisado
+    ? new Date(data.value.revisado).toLocaleTimeString('es-MX', { hour: '2-digit', minute: '2-digit' })
+    : '',
+)
 
 const gruposFiltrados = computed(() => {
   if (!data.value) return []
@@ -37,7 +62,11 @@ const gruposFiltrados = computed(() => {
     .filter((grupo) => grupo.equipos.length > 0)
 })
 
-onMounted(load)
+onMounted(() => {
+  void load()
+  temporizador = setInterval(() => void load(true), REFRESCO_MS)
+})
+onUnmounted(() => clearInterval(temporizador))
 </script>
 
 <template>
@@ -45,8 +74,20 @@ onMounted(load)
     <div class="header-bar">
       <h1>
         Estatus Equipos
-        <span class="info-icon" title="Datos de ejemplo (IPs y estado de ping generados aleatoriamente) mientras se conecta el origen real.">i</span>
+        <span v-if="revisado" class="revisado">Último echo a las {{ revisado }}</span>
       </h1>
+
+      <button
+        v-if="data"
+        type="button"
+        class="actualizar"
+        :disabled="actualizando"
+        title="Hacer ping de nuevo a todas las direcciones"
+        @click="actualizarPing"
+      >
+        <span class="giro" :class="{ activo: actualizando }" aria-hidden="true">↻</span>
+        {{ actualizando ? 'Haciendo ping...' : 'Actualizar ping' }}
+      </button>
 
       <input
         v-if="data"
@@ -70,6 +111,8 @@ onMounted(load)
           Sin respuesta
         </button>
       </div>
+
+      <RouterLink :to="{ name: 'administrar-equipos' }" class="administrar">Administrar equipos</RouterLink>
 
       <div v-if="data" class="summary">
         <div class="tile">
@@ -97,10 +140,16 @@ onMounted(load)
         <section v-for="grupo in gruposFiltrados" :key="grupo.subestacion" class="grupo">
           <h2>
             {{ grupo.subestacion }}
+            <span v-if="grupo.subestacion !== grupo.alias" class="grupo-alias">{{ grupo.alias }}</span>
             <span class="grupo-count">{{ grupo.pingOk }}/{{ grupo.total }}</span>
           </h2>
           <ul class="lista">
-            <li v-for="e in grupo.equipos" :key="e.id" class="row">
+            <li
+              v-for="e in grupo.equipos"
+              :key="e.id"
+              class="row"
+              :title="[e.comentario, e.version && `Versión ${e.version}`].filter(Boolean).join(' · ')"
+            >
               <div class="info">
                 <span class="ip">{{ e.ip }}</span>
                 <span class="nombre">{{ e.nombre }}</span>
@@ -125,9 +174,10 @@ onMounted(load)
 
 .header-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
 }
 
 h1 {
@@ -135,25 +185,50 @@ h1 {
   align-items: center;
   gap: 0.5rem;
   flex-shrink: 0;
-  font-size: 1.6rem;
+  font-size: 1.2rem;
   color: var(--color-heading);
   white-space: nowrap;
 }
 
-.info-icon {
+.actualizar {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 1.05rem;
-  height: 1.05rem;
+  gap: 0.3rem;
   flex-shrink: 0;
-  border-radius: 50%;
-  border: 1px solid var(--color-border);
-  font-size: 0.7rem;
-  font-style: normal;
-  font-weight: 700;
-  opacity: 0.55;
-  cursor: help;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #fff;
+  background: var(--cfe-green-dark);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actualizar:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+
+.actualizar:disabled {
+  opacity: 0.75;
+  cursor: wait;
+}
+
+.giro {
+  display: inline-block;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.giro.activo {
+  animation: girar 0.9s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .header-divider {
@@ -167,20 +242,50 @@ h1 {
   color: #c0392b;
 }
 
+.administrar {
+  flex-shrink: 0;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--cfe-green-dark);
+  text-decoration: none;
+  background: rgba(30, 130, 76, 0.1);
+  border: 1px solid rgba(30, 130, 76, 0.35);
+  border-radius: 6px;
+}
+
+.administrar:hover {
+  background: rgba(30, 130, 76, 0.18);
+}
+
+.revisado {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1e824c;
+}
+
+.grupo-alias {
+  margin-left: 0.35rem;
+  font-size: 0.75em;
+  font-weight: 600;
+  opacity: 0.55;
+}
+
 .status {
   opacity: 0.7;
 }
 
 .search-input {
-  flex: 0 1 14rem;
-  min-width: 8rem;
+  flex: 0 1 12rem;
+  min-width: 7rem;
   margin-left: auto;
-  padding: 0.55rem 0.8rem;
-  border-radius: 8px;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   color: var(--color-text);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 
 .search-input:focus {
@@ -192,13 +297,13 @@ h1 {
   display: flex;
   flex-shrink: 0;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 6px;
   overflow: hidden;
 }
 
 .filtro-group button {
-  padding: 0.55rem 0.9rem;
-  font-size: 0.85rem;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.76rem;
   border: none;
   background: var(--color-background-soft);
   color: var(--color-text);
@@ -217,7 +322,7 @@ h1 {
 
 .summary {
   display: flex;
-  gap: 0.5rem;
+  gap: 0.35rem;
   flex-shrink: 0;
 }
 
@@ -225,15 +330,16 @@ h1 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.1rem;
-  padding: 0.4rem 0.7rem;
+  gap: 0;
+  padding: 0.15rem 0.5rem;
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 6px;
 }
 
 .tile-value {
-  font-size: 1.15rem;
+  font-size: 0.9rem;
+  line-height: 1.2;
   font-weight: 700;
   color: var(--color-heading);
 }
@@ -247,7 +353,7 @@ h1 {
 }
 
 .tile-label {
-  font-size: 0.7rem;
+  font-size: 0.62rem;
   opacity: 0.65;
 }
 
@@ -402,12 +508,6 @@ h1 {
   h1 {
     font-size: 1.05rem;
     gap: 0.3rem;
-  }
-
-  .info-icon {
-    width: 0.85rem;
-    height: 0.85rem;
-    font-size: 0.55rem;
   }
 
   .header-divider {

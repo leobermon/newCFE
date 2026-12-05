@@ -3,8 +3,8 @@ import MenuButton from '@/components/MenuButton.vue'
 
 const options = [
   { to: '/subestaciones', title: 'SUBESTACIONES', icon: 'subestaciones' },
-  { to: '/directorio-telefonico', title: 'DIRECTORIO TELEFONICO', icon: 'directorio' },
-  { to: '/enlaces-otn', title: 'ENLACES OTN', icon: 'otn' },
+  { to: '/directorio', title: 'DIRECTORIO TELEFONICO', icon: 'directorio' },
+  { href: '/diagramas/otn.svg', title: 'ENLACES OTN', icon: 'otn' },
   { href: '/diagramas/eci.svg', title: 'ENLACES ECI', icon: 'eci' },
   { to: '/enlaces-oplat', title: 'ENLACES OPLAT', icon: 'oplat' },
   { to: '/equipos-r3', title: 'EQUIPOS R3', icon: 'r3' },
@@ -13,8 +13,7 @@ const options = [
   { to: '/ultima-milla', title: 'ULTIMA MILLA', icon: 'ultima-milla' },
   { to: '/estatus-equipos', title: 'ESTATUS EQUIPOS', icon: 'estatus' },
   { to: '/redes', title: 'REDES POR SUBESTACIÓN', icon: 'redes' },
-  { to: '/agregar-equipos', title: 'AGREGAR EQUIPOS', icon: 'r3' },
-] as const
+  { to: '/agregar-equipos', title: 'AGREGAR EQUIPOS', icon: 'r3' },] as const
 
 const version = __APP_VERSION__
 const commit = __APP_COMMIT__

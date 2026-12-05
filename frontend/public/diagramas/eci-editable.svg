@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 1600 1020" width="1600px" height="1020px">
+  <title>Enlace ECI MPLS — Diagrama de topología</title>
+  <defs>
+    <filter id="sombra" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1B2638" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" style="fill:#DCE3EC"/>
+    </pattern>
+  </defs>
+
+  <g id="capa-fondo" inkscape:groupmode="layer" inkscape:label="Fondo">
+    <rect width="1600" height="1020" style="fill:#ffffff"/>
+    <rect x="60" y="150" width="1480" height="765" rx="12" style="fill:#F6F8FB"/>
+    <rect x="60" y="150" width="1480" height="765" rx="12" style="fill:url(#puntos);stroke:#D5DCE5;stroke-width:1"/>
+  </g>
+
+  <g id="capa-encabezado" inkscape:groupmode="layer" inkscape:label="Encabezado">
+    <rect x="0" y="0" width="1600" height="8" style="fill:#0F6B3C"/>
+    <rect x="60" y="48" width="6" height="64" rx="3" style="fill:#1E8C52"/>
+    <text x="84" y="84" style="font-family:'Segoe UI', Arial, sans-serif;font-size:34px;font-weight:700;fill:#1B2638">ENLACE ECI MPLS</text>
+    <text x="86" y="110" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#5B6779">Diagrama de topología de la red de transporte · equipos PE (MTP01)</text>
+    <text x="1540" y="76" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;font-weight:700;fill:#5B6779;letter-spacing:1.5px;text-anchor:end">RESUMEN</text>
+    <text x="1540" y="102" style="font-family:'Segoe UI', Arial, sans-serif;font-size:16px;fill:#1B2638;text-anchor:end"><tspan style="font-weight:700">23</tspan> nodos · <tspan style="font-weight:700">27</tspan> enlaces</text>
+  </g>
+
+  <g id="capa-enlaces" inkscape:groupmode="layer" inkscape:label="Enlaces">
+    <path id="enlace-CDCKEK-BLM" d="M 300,205 L 1380,205" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CDCKEK" inkscape:connection-end="#circulo-BLM"><title>CDCKEK ↔ BLM</title></path>
+    <path id="enlace-BLM-HTGCNC" d="M 1380,205 L 1380,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-BLM" inkscape:connection-end="#circulo-HTGCNC"><title>BLM ↔ HTGCNC</title></path>
+    <path id="enlace-HTGCNC-CDCRMY" d="M 1380,495 L 1380,730" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTGCNC" inkscape:connection-end="#circulo-CDCRMY"><title>HTGCNC ↔ CDCRMY</title></path>
+    <path id="enlace-CDCRMY-HTMPCN" d="M 1380,730 L 900,730" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CDCRMY" inkscape:connection-end="#circulo-HTMPCN"><title>CDCRMY ↔ HTMPCN</title></path>
+    <path id="enlace-HTMPCN-HTMCOZ" d="M 900,730 L 440,845" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTMPCN" inkscape:connection-end="#circulo-HTMCOZ"><title>HTMPCN ↔ HTMCOZ</title></path>
+    <path id="enlace-HTMPCN-ZDDRIV" d="M 900,730 L 900,575" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTMPCN" inkscape:connection-end="#circulo-ZDDRIV"><title>HTMPCN ↔ ZDDRIV</title></path>
+    <path id="enlace-HTMPCN-SUBTUM" d="M 900,730 L 440,615" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTMPCN" inkscape:connection-end="#circulo-SUBTUM"><title>HTMPCN ↔ SUBTUM</title></path>
+    <path id="enlace-SUBTUM-AGETUM" d="M 440,615 L 170,615" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-SUBTUM" inkscape:connection-end="#circulo-AGETUM"><title>SUBTUM ↔ AGETUM</title></path>
+    <path id="enlace-PCN-SUBTUM" d="M 440,730 L 440,615" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-PCN" inkscape:connection-end="#circulo-SUBTUM"><title>PCN ↔ SUBTUM</title></path>
+    <path id="enlace-PCN-HTMPCN" d="M 440,730 L 900,730" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-PCN" inkscape:connection-end="#circulo-HTMPCN"><title>PCN ↔ HTMPCN</title></path>
+    <path id="enlace-HTMPCN-NIZ" d="M 900,730 L 440,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTMPCN" inkscape:connection-end="#circulo-NIZ"><title>HTMPCN ↔ NIZ</title></path>
+    <path id="enlace-NIZ-CTGNIZ" d="M 440,495 L 170,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-CTGNIZ"><title>NIZ ↔ CTGNIZ</title></path>
+    <path id="enlace-CDCNIZ-CTGCNC" d="M 440,300 L 1220,300" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CDCNIZ" inkscape:connection-end="#circulo-CTGCNC"><title>CDCNIZ ↔ CTGCNC</title></path>
+    <path id="enlace-CTGCNC-HTGCNC" d="M 1220,300 L 1380,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CTGCNC" inkscape:connection-end="#circulo-HTGCNC"><title>CTGCNC ↔ HTGCNC</title></path>
+    <path id="enlace-HTGCNC-SACCNC" d="M 1380,495 L 1110,405" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTGCNC" inkscape:connection-end="#circulo-SACCNC"><title>HTGCNC ↔ SACCNC</title></path>
+    <path id="enlace-SACCNC-CCDCNC" d="M 1110,405 L 900,385" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-SACCNC" inkscape:connection-end="#circulo-CCDCNC"><title>SACCNC ↔ CCDCNC</title></path>
+    <path id="enlace-NIZ-SACCNC" d="M 440,495 L 1110,405" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-NIZ" inkscape:connection-end="#circulo-SACCNC"><title>NIZ ↔ SACCNC</title></path>
+    <path id="enlace-HTGCNC-NIZ" d="M 1380,495 L 440,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTGCNC" inkscape:connection-end="#circulo-NIZ"><title>HTGCNC ↔ NIZ</title></path>
+    <path id="enlace-SUBKHN-HTGCNC" d="M 1150,575 L 1380,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-SUBKHN" inkscape:connection-end="#circulo-HTGCNC"><title>SUBKHN ↔ HTGCNC</title></path>
+    <path id="enlace-CDCNIZ-NIZ" d="M 440,300 L 440,495" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CDCNIZ" inkscape:connection-end="#circulo-NIZ"><title>CDCNIZ ↔ NIZ</title></path>
+    <path id="enlace-CDCNIZ-BLM" d="M 440,300 L 1380,205" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round;stroke-opacity:0.9" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-CDCNIZ" inkscape:connection-end="#circulo-BLM"><title>CDCNIZ ↔ BLM</title></path>
+    <path id="enlace-AGECUN-CCDCNC" d="M 660,385 L 900,385" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-AGECUN" inkscape:connection-end="#circulo-CCDCNC"><title>AGECUN ↔ CCDCNC</title></path>
+    <path id="enlace-HTMPCN-AGEPCN" d="M 900,730 L 900,845" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-HTMPCN" inkscape:connection-end="#circulo-AGEPCN"><title>HTMPCN ↔ AGEPCN</title></path>
+    <path id="enlace-AGEPCN-CCCPCN" d="M 900,845 L 1150,845" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-AGEPCN" inkscape:connection-end="#circulo-CCCPCN"><title>AGEPCN ↔ CCCPCN</title></path>
+    <path id="enlace-AGECOZ-HTMCOZ" d="M 170,845 L 440,845" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-AGECOZ" inkscape:connection-end="#circulo-HTMCOZ"><title>AGECOZ ↔ HTMCOZ</title></path>
+    <path id="enlace-MODCOZ-HTMCOZ" d="M 170,730 L 440,845" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-MODCOZ" inkscape:connection-end="#circulo-HTMCOZ"><title>MODCOZ ↔ HTMCOZ</title></path>
+    <path id="enlace-YUM-CDCNIZ" d="M 170,300 L 440,300" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-opacity:0.85;stroke-dasharray:9,7" inkscape:connector-type="polyline" inkscape:connector-curvature="0" inkscape:connection-start="#circulo-YUM" inkscape:connection-end="#circulo-CDCNIZ"><title>YUM ↔ CDCNIZ</title></path>
+  </g>
+
+  <g id="capa-nodos" inkscape:groupmode="layer" inkscape:label="Nodos">
+    <g id="nodo-CDCKEK" inkscape:label="PE.CDCKEK.MTP01">
+      <title>PE.CDCKEK.MTP01</title>
+      <circle cx="300" cy="205" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CDCKEK" cx="300" cy="205" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(300 205)">
+      <g id="icono-CDCKEK" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CDCKEK" x="300" y="252" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="300" y="252" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CDCKEK</tspan>
+        <tspan x="300" y="269" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CDCKEK.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-BLM" inkscape:label="PE.BLM.MTP01">
+      <title>PE.BLM.MTP01</title>
+      <circle cx="1380" cy="205" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-BLM" cx="1380" cy="205" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1380 205)">
+      <g id="icono-BLM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-BLM" x="1419" y="203" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1419" y="203" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">BLM</tspan>
+        <tspan x="1419" y="220" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.BLM.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-YUM" inkscape:label="PE.YUM.MTP01">
+      <title>PE.YUM.MTP01</title>
+      <circle cx="170" cy="300" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-YUM" cx="170" cy="300" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(170 300)">
+      <g id="icono-YUM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-YUM">
+        <rect x="172" y="268" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="189" y="282.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-YUM" x="170" y="347" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="170" y="347" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">YUM</tspan>
+        <tspan x="170" y="364" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.YUM.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CDCNIZ" inkscape:label="PE.CDCNIZ.MTP01">
+      <title>PE.CDCNIZ.MTP01</title>
+      <circle cx="440" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CDCNIZ" cx="440" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(440 300)">
+      <g id="icono-CDCNIZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-CDCNIZ">
+        <rect x="442" y="268" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="459" y="282.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1200</text>
+      </g>
+      <text id="etiqueta-CDCNIZ" x="454" y="345" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="454" y="345" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CDCNIZ</tspan>
+        <tspan x="454" y="362" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CDCNIZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CTGCNC" inkscape:label="PE.CTGCNC.MTP01">
+      <title>PE.CTGCNC.MTP01</title>
+      <circle cx="1220" cy="300" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CTGCNC" cx="1220" cy="300" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1220 300)">
+      <g id="icono-CTGCNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CTGCNC" x="1206" y="345" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:end;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1206" y="345" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CTGCNC</tspan>
+        <tspan x="1206" y="362" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CTGCNC.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-AGECUN" inkscape:label="PE.AGECUN.MTP01">
+      <title>PE.AGECUN.MTP01</title>
+      <circle cx="660" cy="385" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-AGECUN" cx="660" cy="385" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(660 385)">
+      <g id="icono-AGECUN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-AGECUN">
+        <rect x="662" y="353" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="679" y="367.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-AGECUN" x="660" y="432" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="660" y="432" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AGECUN</tspan>
+        <tspan x="660" y="449" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.AGECUN.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CCDCNC" inkscape:label="PE.CCDCNC.MTP01">
+      <title>PE.CCDCNC.MTP01</title>
+      <circle cx="900" cy="385" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CCDCNC" cx="900" cy="385" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(900 385)">
+      <g id="icono-CCDCNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CCDCNC" x="900" y="330" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="900" y="330" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CCDCNC</tspan>
+        <tspan x="900" y="347" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CCDCNC.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-SACCNC" inkscape:label="PE.SACCNC.MTP01">
+      <title>PE.SACCNC.MTP01</title>
+      <circle cx="1110" cy="405" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-SACCNC" cx="1110" cy="405" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1110 405)">
+      <g id="icono-SACCNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-SACCNC" x="1110" y="452" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1110" y="452" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">SACCNC</tspan>
+        <tspan x="1110" y="469" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.SACCNC.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CTGNIZ" inkscape:label="PE.CTGNIZ.MTP01">
+      <title>PE.CTGNIZ.MTP01</title>
+      <circle cx="170" cy="495" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CTGNIZ" cx="170" cy="495" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(170 495)">
+      <g id="icono-CTGNIZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CTGNIZ" x="170" y="542" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="170" y="542" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CTGNIZ</tspan>
+        <tspan x="170" y="559" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CTGNIZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-NIZ" inkscape:label="PE.NIZ.MTP01">
+      <title>PE.NIZ.MTP01</title>
+      <circle cx="440" cy="495" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-NIZ" cx="440" cy="495" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(440 495)">
+      <g id="icono-NIZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-NIZ" x="440" y="542" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="440" y="542" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">NIZ</tspan>
+        <tspan x="440" y="559" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.NIZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-HTGCNC" inkscape:label="PE.HTGCNC.MTP01">
+      <title>PE.HTGCNC.MTP01</title>
+      <circle cx="1380" cy="495" r="31" style="fill:#C9671A;fill-opacity:0.14"/>
+      <circle id="circulo-HTGCNC" cx="1380" cy="495" r="25" style="fill:#C9671A;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1380 495)">
+      <g id="icono-HTGCNC" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-HTGCNC" x="1419" y="493" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1419" y="493" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">HTGCNC</tspan>
+        <tspan x="1419" y="510" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.HTGCNC.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-SUBKHN" inkscape:label="PE.SUBKHN.MTP01">
+      <title>PE.SUBKHN.MTP01</title>
+      <circle cx="1150" cy="575" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-SUBKHN" cx="1150" cy="575" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1150 575)">
+      <g id="icono-SUBKHN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-SUBKHN" x="1150" y="622" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1150" y="622" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">SUBKHN</tspan>
+        <tspan x="1150" y="639" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.SUBKHN.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-ZDDRIV" inkscape:label="PE.ZDDRIV.MTP01">
+      <title>PE.ZDDRIV.MTP01</title>
+      <circle cx="900" cy="575" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-ZDDRIV" cx="900" cy="575" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(900 575)">
+      <g id="icono-ZDDRIV" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-ZDDRIV" x="939" y="573" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="939" y="573" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">ZDDRIV</tspan>
+        <tspan x="939" y="590" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.ZDDRIV.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-AGETUM" inkscape:label="PE.AGETUM.MTP01">
+      <title>PE.AGETUM.MTP01</title>
+      <circle cx="170" cy="615" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-AGETUM" cx="170" cy="615" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(170 615)">
+      <g id="icono-AGETUM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-AGETUM">
+        <rect x="172" y="583" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="189" y="597.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-AGETUM" x="170" y="662" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="170" y="662" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AGETUM</tspan>
+        <tspan x="170" y="679" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.AGETUM.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-SUBTUM" inkscape:label="PE.SUBTUM.MTP01">
+      <title>PE.SUBTUM.MTP01</title>
+      <circle cx="440" cy="615" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-SUBTUM" cx="440" cy="615" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(440 615)">
+      <g id="icono-SUBTUM" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-SUBTUM" x="454" y="660" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="454" y="660" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">SUBTUM</tspan>
+        <tspan x="454" y="677" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.SUBTUM.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-MODCOZ" inkscape:label="PE.MODCOZ.MTP01">
+      <title>PE.MODCOZ.MTP01</title>
+      <circle cx="170" cy="730" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-MODCOZ" cx="170" cy="730" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(170 730)">
+      <g id="icono-MODCOZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-MODCOZ">
+        <rect x="172" y="698" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="189" y="712.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-MODCOZ" x="170" y="777" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="170" y="777" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">MODCOZ</tspan>
+        <tspan x="170" y="794" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.MODCOZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-PCN" inkscape:label="PE.PCN.MTP01">
+      <title>PE.PCN.MTP01</title>
+      <circle cx="440" cy="730" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-PCN" cx="440" cy="730" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(440 730)">
+      <g id="icono-PCN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-PCN" x="440" y="777" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="440" y="777" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">PCN</tspan>
+        <tspan x="440" y="794" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.PCN.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-HTMPCN" inkscape:label="PE.HTMPCN.MTP01">
+      <title>PE.HTMPCN.MTP01</title>
+      <circle cx="900" cy="730" r="31" style="fill:#C9671A;fill-opacity:0.14"/>
+      <circle id="circulo-HTMPCN" cx="900" cy="730" r="25" style="fill:#C9671A;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(900 730)">
+      <g id="icono-HTMPCN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-HTMPCN" x="914" y="775" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:start;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="914" y="775" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">HTMPCN</tspan>
+        <tspan x="914" y="792" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.HTMPCN.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CDCRMY" inkscape:label="PE.CDCRMY.MTP01">
+      <title>PE.CDCRMY.MTP01</title>
+      <circle cx="1380" cy="730" r="31" style="fill:#2563A8;fill-opacity:0.14"/>
+      <circle id="circulo-CDCRMY" cx="1380" cy="730" r="25" style="fill:#2563A8;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1380 730)">
+      <g id="icono-CDCRMY" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-CDCRMY" x="1380" y="777" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1380" y="777" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CDCRMY</tspan>
+        <tspan x="1380" y="794" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CDCRMY.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-HTMCOZ" inkscape:label="PE.HTMCOZ.MTP01">
+      <title>PE.HTMCOZ.MTP01</title>
+      <circle cx="440" cy="845" r="31" style="fill:#C9671A;fill-opacity:0.14"/>
+      <circle id="circulo-HTMCOZ" cx="440" cy="845" r="25" style="fill:#C9671A;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(440 845)">
+      <g id="icono-HTMCOZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <text id="etiqueta-HTMCOZ" x="440" y="892" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="440" y="892" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">HTMCOZ</tspan>
+        <tspan x="440" y="909" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.HTMCOZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-AGECOZ" inkscape:label="PE.AGECOZ.MTP01">
+      <title>PE.AGECOZ.MTP01</title>
+      <circle cx="170" cy="845" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-AGECOZ" cx="170" cy="845" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(170 845)">
+      <g id="icono-AGECOZ" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-AGECOZ">
+        <rect x="172" y="813" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="189" y="827.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-AGECOZ" x="170" y="892" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="170" y="892" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AGECOZ</tspan>
+        <tspan x="170" y="909" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.AGECOZ.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-AGEPCN" inkscape:label="PE.AGEPCN.MTP01">
+      <title>PE.AGEPCN.MTP01</title>
+      <circle cx="900" cy="845" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-AGEPCN" cx="900" cy="845" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(900 845)">
+      <g id="icono-AGEPCN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-AGEPCN">
+        <rect x="902" y="813" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="919" y="827.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-AGEPCN" x="900" y="892" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="900" y="892" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">AGEPCN</tspan>
+        <tspan x="900" y="909" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.AGEPCN.MTP01</tspan>
+      </text>
+    </g>
+    <g id="nodo-CCCPCN" inkscape:label="PE.CCCPCN.MTP01">
+      <title>PE.CCCPCN.MTP01</title>
+      <circle cx="1150" cy="845" r="31" style="fill:#6E5BC7;fill-opacity:0.14"/>
+      <circle id="circulo-CCCPCN" cx="1150" cy="845" r="25" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:3" filter="url(#sombra)"/>
+      <g transform="translate(1150 845)">
+      <g id="icono-CCCPCN" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+      </g>
+      <g id="modelo-CCCPCN">
+        <rect x="1152" y="813" width="34" height="20" rx="10" style="fill:#1B2638;stroke:#ffffff;stroke-width:2"/>
+        <text x="1169" y="827.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+      </g>
+      <text id="etiqueta-CCCPCN" x="1150" y="892" style="font-family:'Segoe UI', Arial, sans-serif;text-anchor:middle;paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round">
+        <tspan x="1150" y="892" style="font-size:15px;font-weight:700;fill:#1B2638;letter-spacing:0.3px">CCCPCN</tspan>
+        <tspan x="1150" y="909" style="font-size:11.5px;font-weight:400;fill:#5B6779">PE.CCCPCN.MTP01</tspan>
+      </text>
+    </g>
+  </g>
+
+  <g id="capa-simbologia" inkscape:groupmode="layer" inkscape:label="Simbología" transform="translate(60 965)">
+    <rect x="0" y="-34" width="1480" height="68" rx="10" style="fill:#ffffff;stroke:#D5DCE5;stroke-width:1"/>
+    <text x="24" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638;font-size:12px;font-weight:700;fill:#5B6779;letter-spacing:1.4px">SIMBOLOGÍA</text>
+    
+    <circle cx="175" cy="0" r="14" style="fill:#2563A8;stroke:#ffffff;stroke-width:2"/>
+    <g transform="translate(175 0) scale(0.6)">
+      <g id="icono-leyenda-175" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+    </g>
+    <text x="197" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Nodo PE (14)</text>
+    
+    <circle cx="335" cy="0" r="14" style="fill:#C9671A;stroke:#ffffff;stroke-width:2"/>
+    <g transform="translate(335 0) scale(0.6)">
+      <g id="icono-leyenda-335" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+    </g>
+    <text x="357" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Nodo concentrador (3)</text>
+    
+    <circle cx="550" cy="0" r="14" style="fill:#6E5BC7;stroke:#ffffff;stroke-width:2"/>
+    <g transform="translate(550 0) scale(0.6)">
+      <g id="icono-leyenda-550" style="fill:#ffffff">
+        <rect x="-14" y="-8.5" width="28" height="17" rx="2.5" style="fill:none;stroke:#ffffff;stroke-width:2"/>
+        <rect x="-10.5" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-5.7" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="-0.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <rect x="3.9" y="-4.5" width="3.6" height="3.4" rx="0.5"/>
+        <circle cx="10.2" cy="-2.8" r="1.3"/>
+        <rect x="-10.5" y="2.6" width="21" height="1.6" rx="0.8" style="opacity:0.75"/>
+      </g>
+    </g>
+    <text x="572" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Nodo de acceso (6)</text>
+    <rect x="728" y="-10" width="34" height="20" rx="10" style="fill:#1B2638"/>
+    <text x="745" y="4.2" style="font-family:'Segoe UI', Arial, sans-serif;font-size:11.5px;font-weight:700;fill:#ffffff;text-anchor:middle">1015</text>
+    <text x="771" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Modelo del equipo</text>
+    <path d="M 940,0 L 986,0" style="fill:none;stroke:#2563A8;stroke-width:4.5;stroke-linecap:round"/>
+    <text x="998" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace troncal MPLS (21)</text>
+    <path d="M 1190,0 L 1236,0" style="fill:none;stroke:#6E5BC7;stroke-width:3;stroke-linecap:round;stroke-dasharray:9,7"/>
+    <text x="1248" y="5" style="font-family:'Segoe UI', Arial, sans-serif;font-size:13px;fill:#1B2638">Enlace de acceso (6)</text>
+  </g>
+</svg>

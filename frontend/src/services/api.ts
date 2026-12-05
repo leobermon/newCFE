@@ -1,7 +1,16 @@
 import axios from 'axios'
 
+/**
+ * Dirección del backend. Si VITE_API_URL no está puesta, se usa la misma computadora con la que se
+ * abrió la página, puerto 3000 (localhost, 192.168.x, 10.28.x...). Así funciona en cualquier red sin
+ * tocar el .env.
+ */
+export const API_URL = String(
+  import.meta.env.VITE_API_URL || `${window.location.protocol}//${window.location.hostname}:3000`,
+).replace(/\/+$/, '')
+
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
+  baseURL: API_URL,
 })
 
 export interface Item {
@@ -54,6 +63,9 @@ export interface EquipoEstatus {
   nombre: string
   ip: string
   ping: boolean
+  /** Columna COMENTARIOS del Excel. */
+  comentario: string
+  version: string
 }
 
 export interface GrupoEstatus {
@@ -67,10 +79,87 @@ export interface GrupoEstatus {
 export interface EstatusEquiposResponse {
   grupos: GrupoEstatus[]
   totales: { total: number; pingOk: number }
+  /** Fecha (ISO) del último ping a todos los equipos. */
+  revisado: string | null
 }
 
 export const estatusEquiposApi = {
   list: () => api.get<EstatusEquiposResponse>('/estatus-equipos').then((res) => res.data),
+  /** Vuelve a hacer ping a todas las IPs ahora mismo. */
+  actualizarPing: () => api.post<EstatusEquiposResponse>('/estatus-equipos/ping').then((res) => res.data),
+}
+
+/** Un equipo de la lista de Estatus equipos (se guarda en datos/equipos-red.json). */
+export interface EquipoRed {
+  id: number
+  /** Alias de la subestación (BLM, NIZ...). */
+  sitio: string
+  subestacion: string
+  nombre: string
+  ip: string
+  usuario: string
+  contrasena: string
+  loopback1: string
+  loopback2: string
+  modelo: string
+  acceso: 'ssh' | 'browser'
+  comentario: string
+  version: string
+}
+
+export type EquipoRedDatos = Omit<EquipoRed, 'id'>
+
+export const equiposRedApi = {
+  list: () => api.get<EquipoRed[]>('/estatus-equipos/equipos').then((res) => res.data),
+  create: (datos: EquipoRedDatos) => api.post<EquipoRed>('/estatus-equipos/equipos', datos).then((res) => res.data),
+  update: (id: number, datos: EquipoRedDatos) =>
+    api.put<EquipoRed>(`/estatus-equipos/equipos/${id}`, datos).then((res) => res.data),
+  remove: (id: number) => api.delete(`/estatus-equipos/equipos/${id}`),
+}
+
+/** Un segmento de red de una subestación (se guarda en datos/segmentos-red.json). */
+export interface SegmentoRedApi {
+  id: number
+  /** Alias de la subestación (AKD, KNT-STAT...). */
+  sitio: string
+  /** Nombre largo; opcional, solo se usa si la base no lo tiene. */
+  subestacion: string
+  vlan: string
+  /** Uso: INTRANET, RADIO, SCADA-ZOTCNC... */
+  nombre: string
+  red: string
+  mascara: string
+  gateway: string
+  broadcast: string
+}
+
+export type SegmentoRedDatos = Omit<SegmentoRedApi, 'id'>
+
+export const segmentosRedApi = {
+  list: () => api.get<SegmentoRedApi[]>('/redes/segmentos').then((res) => res.data),
+  create: (datos: SegmentoRedDatos) => api.post<SegmentoRedApi>('/redes/segmentos', datos).then((res) => res.data),
+  update: (id: number, datos: SegmentoRedDatos) =>
+    api.put<SegmentoRedApi>(`/redes/segmentos/${id}`, datos).then((res) => res.data),
+  remove: (id: number) => api.delete(`/redes/segmentos/${id}`),
+}
+
+/** Router o switch de la RDO (datos/ip-rdo-gestion.json); solo se muestra en Redes. */
+export interface EquipoRdo {
+  id: number
+  sitio: string
+  subestacion: string
+  nombre: string
+  tipo: 'router' | 'switch'
+  ip: string
+  loopback0: string
+  loopback1: string
+  modelo: string
+  usuario: string
+  contrasena: string
+}
+
+export const rdoApi = {
+  list: () => api.get<EquipoRdo[]>('/redes/rdo').then((res) => res.data),
 }
 
 export interface Subestacion {
@@ -212,5 +301,5 @@ export const agregarEquiposApi = {
 }
 
 export const terminalApi = {
-  config: () => api.get<{ requiereClave: boolean }>('/terminal/config').then((res) => res.data),
+  config: () => api.get<{ requiereClave: boolean; gatewaySalto: string | null }>('/terminal/config').then((res) => res.data),
 }

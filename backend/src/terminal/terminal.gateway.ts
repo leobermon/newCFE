@@ -7,6 +7,7 @@ import type { IncomingMessage } from 'node:http';
 import path from 'node:path';
 import { StringDecoder } from 'node:string_decoder';
 import ssh2 from 'ssh2';
+import { AccesoService } from '../acceso/acceso.service.js';
 import type { ClientChannel, ConnectConfig } from 'ssh2';
 import type { WebSocket } from 'ws';
 
@@ -44,6 +45,18 @@ interface MensajeConectar {
   equipo?: string;
   cols?: number;
   rows?: number;
+  /** Equipo de la RDO (loopback 28.0.x): se entra primero al gateway y de ahí se brinca con ssh. */
+  salto?: boolean;
+  /** Permiso de la página desbloqueada (candado de Redes, 1 hora). */
+  acceso?: string;
+}
+
+const ESPERA_SALTO_MS = 30_000;
+
+/** Solo loopbacks de la RDO: 28.0.x.x (loopback 0 de routers) y 28.1.x.x (loopback 1 de switches). */
+export function esLoopbackRdo(host: string): boolean {
+  const m = /^28\.[01]\.(\d{1,3})\.(\d{1,3})$/.exec(host);
+  return !!m && Number(m[1]) <= 255 && Number(m[2]) <= 255;
 }
 
 /** Solo se permiten direcciones IPv4 de redes privadas (y loopback): la terminal no sirve para salir a Internet. */
@@ -70,7 +83,10 @@ export function esOrigenLocal(origen: string): boolean {
 export class TerminalGateway {
   private sesiones = 0;
 
-  constructor(private readonly config: ConfigService) {}
+  constructor(
+    private readonly config: ConfigService,
+    private readonly acceso: AccesoService,
+  ) {}
 
   /** Con TERMINAL_REQUIERE_CLAVE=false no se pide clave, pero solo se acepta gente de esta misma computadora. */
   get requiereClave(): boolean {
@@ -124,6 +140,14 @@ export class TerminalGateway {
   private async conectar(cliente: WebSocket, sesion: Sesion, origen: string, msg: MensajeConectar) {
     if (sesion.conectando || sesion.canal) return;
 
+    // Candado de Redes: sin la página desbloqueada no se abre ninguna consola.
+    if (!this.acceso.valido(msg.acceso)) {
+      await this.registrar(`SIN_DESBLOQUEAR origen=${origen}`);
+      this.enviar(cliente, { type: 'error', mensaje: 'Desbloquea la página con la clave para usar la consola.' });
+      cliente.close();
+      return;
+    }
+
     if (this.requiereClave) {
       if (!this.config.get<string>('TERMINAL_CLAVE')) {
         this.enviar(cliente, { type: 'error', mensaje: 'La terminal no está activada: falta TERMINAL_CLAVE en backend/.env.' });
@@ -146,11 +170,35 @@ export class TerminalGateway {
       return;
     }
 
-    const host = String(msg.host ?? '').trim();
-    const puerto = msg.puerto === undefined ? 22 : Number(msg.puerto);
+    const salto = msg.salto === true;
+    const destino = String(msg.host ?? '').trim();
     const usuario = String(msg.usuario ?? '').trim();
     const contrasena = String(msg.contrasena ?? '');
     const equipo = String(msg.equipo ?? '').slice(0, 60);
+    const gateway = this.salto;
+
+    // Con salto, el backend se conecta al gateway (datos de backend/.env) y el destino es la loopback.
+    if (salto) {
+      if (!gateway) {
+        this.enviar(cliente, { type: 'error', mensaje: 'Falta configurar el gateway (TERMINAL_SALTO_*) en backend/.env.' });
+        cliente.close();
+        return;
+      }
+      if (!esLoopbackRdo(destino)) {
+        this.enviar(cliente, { type: 'error', mensaje: 'Por el gateway solo se puede brincar a loopbacks 28.0.x o 28.1.x.' });
+        cliente.close();
+        return;
+      }
+      // El usuario va dentro del comando "ssh -l usuario ip": nada de espacios ni símbolos raros.
+      if (!/^[\w.@-]{1,64}$/.test(usuario)) {
+        this.enviar(cliente, { type: 'error', mensaje: 'Usuario inválido.' });
+        cliente.close();
+        return;
+      }
+    }
+
+    const host = salto && gateway ? gateway.host : destino;
+    const puerto = salto && gateway ? gateway.puerto : msg.puerto === undefined ? 22 : Number(msg.puerto);
 
     if (!esIpPermitida(host)) {
       this.enviar(cliente, { type: 'error', mensaje: 'Solo se permiten direcciones IP de redes privadas (10.x, 172.16-31.x, 192.168.x).' });
@@ -175,7 +223,7 @@ export class TerminalGateway {
 
     sesion.conectando = true;
     sesion.equipo = equipo;
-    sesion.destino = `${host}:${puerto}`;
+    sesion.destino = salto ? `${host}:${puerto}->${destino}` : `${host}:${puerto}`;
     sesion.usuario = usuario;
     this.sesiones++;
 
@@ -200,7 +248,12 @@ export class TerminalGateway {
         this.reiniciarInactividad(cliente, sesion, origen);
 
         const decodificador = new StringDecoder('utf8');
-        canal.on('data', (d: Buffer) => this.enviar(cliente, { type: 'data', data: decodificador.write(d) }));
+        const brincar = salto ? this.brincar(cliente, sesion, origen, canal, destino, usuario, contrasena) : undefined;
+        canal.on('data', (d: Buffer) => {
+          const texto = decodificador.write(d);
+          this.enviar(cliente, { type: 'data', data: texto });
+          brincar?.(texto);
+        });
         canal.stderr.on('data', (d: Buffer) => this.enviar(cliente, { type: 'data', data: d.toString('utf8') }));
         canal.on('close', () => this.cerrar(cliente, sesion, origen, 'el equipo cerró la sesión', true));
       });
@@ -218,14 +271,15 @@ export class TerminalGateway {
     });
 
     // Algunos equipos piden la contraseña por "keyboard-interactive" en lugar de "password".
-    ssh.on('keyboard-interactive', (_n, _i, _l, prompts, terminar) => terminar(prompts.map(() => contrasena)));
+    const contrasenaSsh = salto && gateway ? gateway.contrasena : contrasena;
+    ssh.on('keyboard-interactive', (_n, _i, _l, prompts, terminar) => terminar(prompts.map(() => contrasenaSsh)));
 
     try {
       ssh.connect({
         host,
         port: puerto,
-        username: usuario,
-        password: contrasena,
+        username: salto && gateway ? gateway.usuario : usuario,
+        password: salto && gateway ? gateway.contrasena : contrasena,
         tryKeyboard: true,
         readyTimeout: 15000,
         keepaliveInterval: 15000,
@@ -243,6 +297,76 @@ export class TerminalGateway {
       this.enviar(cliente, { type: 'error', mensaje: `No se pudo conectar: ${(e as Error).message}` });
       this.cerrar(cliente, sesion, origen, 'error al iniciar', true);
     }
+  }
+
+  /** Gateway para brincar a la RDO (backend/.env); null si no está configurado. */
+  get salto(): { host: string; puerto: number; usuario: string; contrasena: string } | null {
+    const host = this.config.get<string>('TERMINAL_SALTO_HOST')?.trim();
+    const usuario = this.config.get<string>('TERMINAL_SALTO_USUARIO')?.trim();
+    const contrasena = this.config.get<string>('TERMINAL_SALTO_CONTRASENA') ?? '';
+    const puerto = Number(this.config.get<string>('TERMINAL_SALTO_PUERTO') ?? 22) || 22;
+    return host && usuario ? { host, puerto, usuario, contrasena } : null;
+  }
+
+  /**
+   * Ya dentro del gateway, escribe solo "ssh -l usuario 28.0.x.x" y la contraseña, como se haría a mano.
+   * Devuelve una función que recibe lo que va mostrando la consola. Si el salto falla (no responde,
+   * contraseña mala, vuelve el prompt del gateway) se avisa y se cierra; al salir del equipo con
+   * "exit" también se cierra la ventana.
+   */
+  private brincar(
+    cliente: WebSocket,
+    sesion: Sesion,
+    origen: string,
+    canal: ClientChannel,
+    destino: string,
+    usuario: string,
+    contrasena: string,
+  ) {
+    let paso: 'prompt' | 'password' | 'dentro' = 'prompt';
+    let reciente = '';
+    let confirmado = false;
+    const PROMPT = /[\w.()-]+[>#] ?$/;
+    const fallar = (motivo: string) => {
+      clearTimeout(limite);
+      this.enviar(cliente, { type: 'error', mensaje: motivo });
+      this.cerrar(cliente, sesion, origen, `salto fallido: ${motivo}`, true);
+    };
+    const limite = setTimeout(() => {
+      if (paso !== 'dentro') fallar(`El equipo ${destino} no respondió desde el gateway.`);
+    }, ESPERA_SALTO_MS);
+
+    return (texto: string) => {
+      reciente = (reciente + texto).slice(-400);
+      const limpio = reciente.replace(/\r/g, '').trimEnd();
+
+      if (paso === 'prompt' && PROMPT.test(limpio)) {
+        paso = 'password';
+        reciente = '';
+        canal.write(`ssh -l ${usuario} ${destino}\r`);
+      } else if (paso === 'password') {
+        if (/password:\s*$/i.test(limpio)) {
+          paso = 'dentro';
+          reciente = '';
+          clearTimeout(limite);
+          canal.write(`${contrasena}\r`);
+          void this.registrar(`SALTO equipo="${sesion.equipo}" destino=${sesion.destino} usuario=${usuario} origen=${origen}`);
+        } else if (/% ?(Connection|Destination|Host|Unknown|Invalid|Unable|timed out)/i.test(limpio)) {
+          const linea = limpio.split('\n').reverse().find((l) => l.includes('%')) ?? 'error';
+          fallar(`El gateway no pudo conectar con ${destino}: ${linea.trim()}`);
+        }
+      } else if (paso === 'dentro') {
+        // Hasta ver el prompt del equipo se revisa si rechazó la contraseña (la vuelve a pedir o da error).
+        if (!confirmado && (/password:\s*$/i.test(limpio) || /% ?(Authentication failed|Login invalid)|Permission denied/i.test(limpio))) {
+          fallar(`Usuario o contraseña incorrectos en ${destino}.`);
+        } else if (!confirmado && PROMPT.test(limpio)) {
+          confirmado = true;
+          reciente = '';
+        } else if (/Connection to \S+ closed|closed by (foreign|remote) host/i.test(limpio)) {
+          this.cerrar(cliente, sesion, origen, `saliste de ${destino}`, true);
+        }
+      }
+    };
   }
 
   private cerrando = new WeakSet<Sesion>();
